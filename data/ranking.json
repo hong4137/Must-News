@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 18:06",
+ "updated": "2026-12-02 07:09",
  "window_hours": 36,
  "articles": [
   {
@@ -9,13 +9,19 @@
    "source": "디지털데일리",
    "sources": [
     "디지털데일리",
+    "아이뉴스24",
+    "ZDNet Korea",
     "연합뉴스IT",
     "AI타임스",
-    "디지털타임스"
+    "디지털타임스",
+    "IT데일리",
+    "SBS",
+    "한겨레",
+    "이데일리"
    ],
-   "outlets": 21,
-   "naverN": 21,
-   "ownN": 4,
+   "outlets": 24,
+   "naverN": 24,
+   "ownN": 10,
    "members": [
     {
      "title": "모두의 AI' 15일 출시...\"해외 유료 AI 성능 90%, 추론은 아직\"",
@@ -23,14 +29,54 @@
      "source": "AI타임스"
     },
     {
+     "title": "국민 누구나 쓰는 ‘모두의 AI’ 15일 공개…배경훈 “해외 유료 AI 90% 수준”",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243365",
+     "source": "IT데일리"
+    },
+    {
+     "title": "모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
+     "url": "https://n.news.naver.com/mnews/article/055/0001407190",
+     "source": "SBS"
+    },
+    {
+     "title": "李대통령 \"모두의 AI 무료 제공 반대\"…데이터 배당 제안",
+     "url": "https://zdnet.co.kr/view/?no=20261201171313",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "李대통령 “모두의AI 많이 쓰면 혜택 주자”…유인책으로 ‘데이터 배당’ 제안",
+     "url": "https://n.news.naver.com/article/138/0002250508",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "李대통령 “모두의 AI 많이 쓰면 혜택 주자”…유인책으로 ‘데이터 배당...",
+     "url": "https://www.ddaily.co.kr/page/view/2026120112224324165",
+     "source": "디지털데일리"
+    },
+    {
      "title": "배경훈 부총리 “유료상품 90% 성능 ‘모두의 AI’ 이달 15일 출시”",
      "url": "https://www.dt.co.kr/article/12098335?ref=naver",
      "source": "디지털타임스"
     },
     {
+     "title": "이재명 대통령 \"모두의 AI, 많이 쓰면 혜택 주는 '데이터배당' 어떤가\"",
+     "url": "http://www.inews24.com/view/2032628",
+     "source": "아이뉴스24"
+    },
+    {
      "title": "모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
      "url": "https://www.yna.co.kr/view/AKR20261201099700017?input=1195m",
      "source": "연합뉴스IT"
+    },
+    {
+     "title": "모두의 AI' 15일 출격…바우처·데이터 배당 검토",
+     "url": "https://n.news.naver.com/mnews/article/018/0006418480",
+     "source": "이데일리"
+    },
+    {
+     "title": "“해외 유료 AI 90% 성능을 무료로”…정부, ‘모두의 AI’ 15일 출시",
+     "url": "https://n.news.naver.com/mnews/article/028/0002834833",
+     "source": "한겨레"
     }
    ],
    "scoop": null,
@@ -38,7 +84,7 @@
    "placement": "home-hero",
    "unconf": {
     "sources": 0,
-    "items": 5,
+    "items": 10,
     "applied": false
    },
    "vs": 7.6,
@@ -46,29 +92,135 @@
   },
   {
    "rank": 2,
+   "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+   "source": "AI타임스",
+   "sources": [
+    "벤처스퀘어",
+    "한국경제IT",
+    "AI타임스",
+    "IT조선",
+    "조선비즈",
+    "파이낸셜뉴스",
+    "IT데일리",
+    "매일경제IT",
+    "테크M",
+    "ZDNet Korea",
+    "디지털데일리",
+    "블로터",
+    "아이뉴스24",
+    "전자신문",
+    "서울경제",
+    "디일렉",
+    "데일리안"
+   ],
+   "outlets": 32,
+   "naverN": 32,
+   "ownN": 17,
+   "members": [
+    {
+     "title": "[AI리더의 서가] 피지컬 AI 시스템 설계",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217876",
+     "source": "AI타임스"
+    },
+    {
+     "title": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
+     "source": "AI타임스"
+    },
+    {
+     "title": "“AI 투자, 매출·수익으로 증명”…베스핀글로벌, 2027년 AI 시장 전망",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243353",
+     "source": "IT데일리"
+    },
+    {
+     "title": "Aero Robotics Innovation Targets Real-Time Decision-Making and Movement with AI Framework Powered by an AI Brain [Seoul AI Hub 2027]",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002176",
+     "source": "IT조선"
+    },
+    {
+     "title": "W.AI, Supporting Breast Implant Ultrasound Diagnostics and Aftercare via AI [Seoul AI Hub 2027]",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002168",
+     "source": "IT조선"
+    },
+    {
+     "title": "Onoma AI Accelerates Webtoon and Animation Production with Generative AI [Seoul AI Hub 2027]",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002221",
+     "source": "IT조선"
+    },
+    {
+     "title": "베스핀글로벌 “2027년 AI 투자, 재무 성과 증명이 핵심”",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002266",
+     "source": "IT조선"
+    },
+    {
+     "title": "크래프톤, AI 인프라에 5270억원… 데이터센터 자회사 신설",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002299",
+     "source": "IT조선"
+    },
+    {
+     "title": "크래프톤, AI 신사업에 5270억원 투자…데이터센터 자회사 설립",
+     "url": "https://zdnet.co.kr/view/?no=20261201162004",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "크래프톤, AI에 5270억 투입…데이터센터 자회사 세운다",
+     "url": "https://n.news.naver.com/mnews/article/119/0003161629",
+     "source": "데일리안"
+    },
+    {
+     "title": "크래프톤, AI에 5270억원 추가 베팅…자체 데이터센터도 구축",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=66148",
+     "source": "디일렉"
+    },
+    {
+     "title": "AI에 5270억 베팅한 크래프톤…데이터센터 직접 구축한다",
+     "url": "https://n.news.naver.com/article/138/0002250583",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612011600_00000013",
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 27,
+    "applied": false
+   },
+   "vs": 7,
+   "publishedAt": "2026-12-01 16:37"
+  },
+  {
+   "rank": 3,
    "title": "KT, 월 5만5000원 5G 무제한 요금제 발표…요금경쟁 점화?",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66110",
    "source": "디일렉",
    "sources": [
-    "IT데일리",
-    "디지털데일리",
     "조선비즈",
     "블로터",
+    "IT데일리",
     "파이낸셜뉴스",
+    "KBS",
+    "뉴스1",
+    "데일리안",
+    "부산일보",
+    "서울경제",
+    "뉴시스",
     "디일렉",
     "디지털타임스",
+    "한국경제IT",
     "IT조선",
-    "테크M"
+    "디지털데일리",
+    "테크M",
+    "매일경제IT",
+    "문화일보",
+    "한국경제TV",
+    "이데일리"
    ],
-   "outlets": 52,
-   "naverN": 52,
-   "ownN": 9,
+   "outlets": 61,
+   "naverN": 61,
+   "ownN": 20,
    "members": [
-    {
-     "title": "“원하는 시간대 데이터 무제한”…KT, 외국인 전용 요금제 혜택 확대",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243300",
-     "source": "IT데일리"
-    },
     {
      "title": "“하나의 요금제로 데이터 자유롭게 이용” KT, 신규 브랜드 ‘냅냅’ 출시",
      "url": "https://www.itdaily.kr/news/articleView.html?idxno=243328",
@@ -80,9 +232,24 @@
      "source": "IT조선"
     },
     {
-     "title": "KT, 외국인 전용 '웰컴 요금제' 혜택 강화…매일 2시간 데이터 무료",
-     "url": "https://n.news.naver.com/article/138/0002250396",
-     "source": "디지털데일리"
+     "title": "KT, 덜 쓰면 포인트 지급하는 ‘냅냅’ 요금제 출시",
+     "url": "https://n.news.naver.com/mnews/article/056/0012304572",
+     "source": "KBS"
+    },
+    {
+     "title": "\"남은 데이터 포인트로 돌려준다\"…KT, 새 통신 브랜드 '냅냅' 출범",
+     "url": "https://n.news.naver.com/mnews/article/421/0009319228",
+     "source": "뉴스1"
+    },
+    {
+     "title": "\"5G 데이터 마음껏 쓰고, 적게 쓰면 포인트로 돌려받고\"…KT '냅냅' 출시",
+     "url": "https://n.news.naver.com/mnews/article/003/0014355115",
+     "source": "뉴시스"
+    },
+    {
+     "title": "데이터 덜 쓰면 현금처럼 돌려받는다…KT, 새 통신 브랜드 ‘냅냅’ 출범",
+     "url": "https://n.news.naver.com/mnews/article/119/0003161325",
+     "source": "데일리안"
     },
     {
      "title": "KT, 5G 요금제 하나로 합친 ‘냅냅’ 출시",
@@ -100,29 +267,19 @@
      "source": "디지털데일리"
     },
     {
+     "title": "[일문일답] KT \"냅냅, 기존 통신 요금제 선택 공식 바꾼다\"",
+     "url": "https://n.news.naver.com/article/138/0002250518",
+     "source": "디지털데일리"
+    },
+    {
      "title": "5만5000원에 무제한, 적게쓰면 포인트로…KT, ‘단순함’ 살린 새 요금제...",
      "url": "https://www.dt.co.kr/article/12098275?ref=naver",
      "source": "디지털타임스"
     },
     {
-     "title": "\"데이터 덜 쓰면 포인트 준다\"…KT, 신규 통신 브랜드 '냅냅' 출시",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680075",
-     "source": "블로터"
-    },
-    {
-     "title": "위약금 환급 털어낸 KT…신규 브랜드 '냅냅' 앞세워 고객 신뢰 찾을까",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680093",
-     "source": "블로터"
-    },
-    {
-     "title": "“데이터 덜 쓰면 포인트 많이 돌려줘”… KT, 신규 통신 브랜드 ‘냅냅’ 출시",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/5VFLPZ5DVJCZ7B52E5BKXHF6RE/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "KT, 무선 성장 정체 반등 '승부수'...데이터 무제한 요금제 '냅냅' 선봬",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157948",
-     "source": "테크M"
+     "title": "데이터 무제한인데 덜 쓰면 돌려준다…KT의 야심찬 새 요금제, 가격은?",
+     "url": "https://www.mk.co.kr/article/12223440",
+     "source": "매일경제IT"
     }
    ],
    "scoop": null,
@@ -130,374 +287,118 @@
    "placement": "home-featured",
    "unconf": {
     "sources": 0,
-    "items": 13,
+    "items": 14,
     "applied": false
    },
    "vs": 6.45,
    "publishedAt": "2026-12-01 10:16"
   },
   {
-   "rank": 3,
-   "title": "한국거래소도 뚫렸다...악성코드 감염돼 138명 정보 유출",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66097",
-   "source": "디일렉",
-   "sources": [
-    "전자신문",
-    "디지털타임스",
-    "IT조선",
-    "데일리시큐",
-    "디지털데일리",
-    "디일렉",
-    "IT데일리",
-    "조선비즈",
-    "아이뉴스24",
-    "매일경제IT",
-    "머니투데이",
-    "뉴스1",
-    "더팩트",
-    "헤럴드경제",
-    "서울경제",
-    "연합뉴스IT",
-    "데일리안",
-    "아시아경제"
-   ],
-   "outlets": 23,
-   "naverN": 23,
-   "ownN": 17,
-   "members": [
-    {
-     "title": "KT스카이라이프, 해킹으로 고객 개인정보 7만여 건 유출",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243315",
-     "source": "IT데일리"
-    },
-    {
-     "title": "SK쉴더스·법무법인 동인, 정보 유출 원인 조사부터 소송 대응까지 협력",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243317",
-     "source": "IT데일리"
-    },
-    {
-     "title": "인터넷우체국 해킹에 73만여 명 이름·주소·전화번호 유출",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243331",
-     "source": "IT데일리"
-    },
-    {
-     "title": "한국거래소 상장공시시스템 뚫렸다… 138명 개인정보 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002109",
-     "source": "IT조선"
-    },
-    {
-     "title": "거래소 이어 금투협·FN가이드도 해킹 피해… 개인정보 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002191",
-     "source": "IT조선"
-    },
-    {
-     "title": "KT스카이라이프, 고객 개인정보 7만여건 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002156",
-     "source": "IT조선"
-    },
-    {
-     "title": "25억 해킹 피해 이나인페이 “고객 돈 아닌 운영자금”",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002178",
-     "source": "IT조선"
-    },
-    {
-     "title": "NH투자증권도 해킹 피해… 고객·임직원 등 5102명 정보 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002274",
-     "source": "IT조선"
-    },
-    {
-     "title": "한화생명 홈페이지 해킹… 고객·설계사 288명 정보 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002305",
-     "source": "IT조선"
-    },
-    {
-     "title": "KT스카이라이프도 털렸다…가입자 전화번호 등 7만 건 유출",
-     "url": "https://n.news.naver.com/mnews/article/421/0009317353",
-     "source": "뉴스1"
-    },
-    {
-     "title": "KT스카이라이프, 고객 개인정보 유출…관리번호·전화번호 등 노출",
-     "url": "https://n.news.naver.com/mnews/article/629/0000556624",
-     "source": "더팩트"
-    },
-    {
-     "title": "한국거래소 해킹…상장공시시스템에 악성코드 삽입, 138명 개인정보 유출",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209837",
-     "source": "데일리시큐"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611300950_00000093",
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 5,
-    "items": 44,
-    "applied": false
-   },
-   "vs": 6.45,
-   "publishedAt": "2026-11-30 18:26"
-  },
-  {
    "rank": 4,
-   "title": "\"메모리 올인 韓반도체, 메모리도 위험하다\"",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66092",
-   "source": "디일렉",
-   "sources": [
-    "조선비즈",
-    "아이뉴스24",
-    "디일렉",
-    "IT데일리"
-   ],
-   "outlets": 6,
-   "naverN": 6,
-   "ownN": 4,
-   "members": [
-    {
-     "title": "메모리 공급난에 중남미 스마트폰 출하량 26% 감소",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243352",
-     "source": "IT데일리"
-    },
-    {
-     "title": "반도체 '집중형 호황'⋯삼전닉스 매출 3배 뛸 때 고용 6% 늘었다",
-     "url": "http://www.inews24.com/view/2031789",
-     "source": "아이뉴스24"
-    },
-    {
-     "title": "삼전닉스·메모리 반도체 에 쏠린 ‘집중형 호황’… “온기늦게 퍼지고...",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/11/30/FGU7HXOWMRETJIZCPPXSBWBJXM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "source": "조선비즈"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611301730_00000085",
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
-    "items": 4,
-    "applied": false
-   },
-   "vs": 6.45,
-   "publishedAt": "2026-11-30 17:31"
-  },
-  {
-   "rank": 5,
-   "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
-   "source": "AI타임스",
-   "sources": [
-    "AI타임스",
-    "전자신문",
-    "ZDNet Korea",
-    "IT조선",
-    "조선비즈"
-   ],
-   "outlets": 23,
-   "naverN": 23,
-   "ownN": 5,
-   "members": [
-    {
-     "title": "오픈AI·앤트로픽, AI 개발 경쟁에 제동",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002227",
-     "source": "IT조선"
-    },
-    {
-     "title": "앤트로픽, AI 속도 조절론 실천…차세대 모델 개발 연기",
-     "url": "https://zdnet.co.kr/view/?no=20261201081256",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "앤트로픽, 차기 AI 모델 학습 6주 연기…인간 통제 상실 우려",
-     "url": "https://www.etnews.com/20261201000002",
-     "source": "전자신문"
-    },
-    {
-     "title": "앤트로픽, AI 개발 속도 제한 나선다…차기 모델 훈련 최소 6주 연기",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/NUNJCU3XA5HLBCCDUQSAY5P3RU/",
-     "source": "조선비즈"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202612010210_00000027",
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
-    "items": 5,
-    "applied": false
-   },
-   "vs": 6,
-   "publishedAt": "2026-12-01 06:04"
-  },
-  {
-   "rank": 6,
-   "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217955",
-   "source": "AI타임스",
-   "sources": [
-    "ZDNet Korea",
-    "디지털데일리",
-    "AI타임스",
-    "벤처스퀘어",
-    "IT조선",
-    "조선비즈",
-    "아이뉴스24",
-    "이데일리",
-    "뉴스1",
-    "데일리시큐",
-    "KBS",
-    "서울경제"
-   ],
-   "outlets": 17,
-   "naverN": 17,
-   "ownN": 12,
-   "members": [
-    {
-     "title": "보이스루, 크리에이터 채널 운영 대신하는 'AI 매니저' 출시",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217941",
-     "source": "AI타임스"
-    },
-    {
-     "title": "챗GPT 4주년…韓, AI 에이전트 ‘닷츠’ 이용자 세계 3위",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002152",
-     "source": "IT조선"
-    },
-    {
-     "title": "국내 챗GPT 주간이용자 수 1년 만에 40%↑…유료 요금제 구독 ‘세계 5위’",
-     "url": "https://n.news.naver.com/mnews/article/056/0012303895",
-     "source": "KBS"
-    },
-    {
-     "title": "태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착",
-     "url": "https://zdnet.co.kr/view/?no=20261130115529",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "韓, 오픈AI '닷츠' 이용자 세계 3위…챗GPT 프로 구독 5위권",
-     "url": "https://n.news.naver.com/mnews/article/421/0009318383",
-     "source": "뉴스1"
-    },
-    {
-     "title": "출시 4주년 맞은 챗GPT, 질문 답변 넘어 업무 처리하는 에이전트로 진화",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209853",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "\"기업 내 모든 AI 관리\"…태니엄, '에이전트사이트' 출시",
-     "url": "https://n.news.naver.com/article/138/0002250315",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "韓, AI 에이전트 ‘닷츠’ 이용자 세계 3위… 프로 구독 5위",
-     "url": "https://n.news.naver.com/article/138/0002250406",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "보이스루, 크리에이터에게 AI 매니저를…채널 운영부터 콘텐츠 기획까지 맡는 ‘포스트림 AI 에이전트’ 출시",
-     "url": "https://www.venturesquare.net/1132534/",
-     "source": "벤처스퀘어"
-    },
-    {
-     "title": "韓 챗GPT 주간이용자, 1년 만에 40% 넘게 늘어",
-     "url": "https://n.news.naver.com/mnews/article/011/0004687860",
-     "source": "서울경제"
-    },
-    {
-     "title": "챗GPT 4주년⋯한국 이용자, '답변' 넘어 AI 에이전트에 일 맡겼다",
-     "url": "http://www.inews24.com/view/2032101",
-     "source": "아이뉴스24"
-    },
-    {
-     "title": "챗GPT 출시 4년…韓 닷츠 이용 세계 3위, 질문 넘어 업무로",
-     "url": "https://n.news.naver.com/mnews/article/018/0006417675",
-     "source": "이데일리"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611301530_00000030",
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
-    "items": 10,
-    "applied": false
-   },
-   "vs": 6,
-   "publishedAt": "2026-12-01 11:24"
-  },
-  {
-   "rank": 7,
-   "title": "네이버 밴드, 해외 월 이용자 1050만명… 미국·일본이 92%",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002240",
-   "source": "IT조선",
-   "sources": [
-    "조선비즈",
-    "IT조선",
-    "아이뉴스24",
-    "바이라인네트워크",
-    "한국경제IT"
-   ],
-   "outlets": 10,
-   "naverN": 10,
-   "ownN": 5,
-   "members": [
-    {
-     "title": "네이버 밴드, 해외 월간 이용자 1050만명 돌파…스포츠팀 넘어 가족·친...",
-     "url": "https://byline.network/?p=9004111222629924",
-     "source": "바이라인네트워크"
-    },
-    {
-     "title": "네이버 밴드, 해외 월 이용자 1000만명 돌파⋯4년 만에 2배",
-     "url": "http://www.inews24.com/view/2032312",
-     "source": "아이뉴스24"
-    },
-    {
-     "title": "네이버 밴드 해외 이용자 1000만명 돌파… 미국 스포츠팀서 가족·직장으로 확산",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/QSQ3HORNGREXVIDS7ZLT46WRHE/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "네이버 밴드, 해외 1050만명 이용…미국서 통했다",
-     "url": "https://www.hankyung.com/article/202612011118i",
-     "source": "한국경제IT"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202612010940_00000020",
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
-    "items": 5,
-    "applied": false
-   },
-   "vs": 6,
-   "publishedAt": "2026-12-01 10:22"
-  },
-  {
-   "rank": 8,
-   "title": "[글로벌] 테슬라·스페이스X 합병 협상 속도...일론 머스크, 3조4000억달러 'AI 제국' 구축하나",
-   "url": "https://www.techm.kr/news/articleView.html?idxno=157917",
+   "title": "[테크M 이슈] K콘텐츠 수출 주역 '게임' 세액공제 길 열렸다...내년부터 중소 게임사 제작비 10% 세제 혜택",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=157963",
    "source": "테크M",
    "sources": [
+    "매일경제IT",
     "테크M",
-    "한국경제IT",
-    "IT조선",
-    "매일경제IT"
+    "ZDNet Korea",
+    "IT조선"
    ],
    "outlets": 4,
    "naverN": 0,
    "ownN": 4,
    "members": [
     {
-     "title": "스페이스X·테슬라, 이르면 연내 합병…머스크 제국 하나로 통합하나",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002162",
+     "title": "내년부터 중소 게임사 제작비 10% 세액공제… 국회 상임위 통과",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002301",
      "source": "IT조선"
     },
     {
-     "title": "테슬라·스페이스X 합병 속도",
-     "url": "https://www.mk.co.kr/article/12221901",
-     "source": "매일경제IT"
+     "title": "게임 제작비 세액공제 길 열렸다…중소기업 10% 공제안 상임위 통과",
+     "url": "https://zdnet.co.kr/view/?no=20261201152223",
+     "source": "ZDNet Korea"
     },
     {
-     "title": "테슬라·스페이스X 연내 합병 속도…역대급 빅딜 눈앞에",
-     "url": "https://www.hankyung.com/article/2026113081581",
+     "title": "내년부터 중소 게임 기업 제작비 세액공제",
+     "url": "https://www.mk.co.kr/article/12222826",
+     "source": "매일경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 6.2,
+   "publishedAt": "2026-12-01 16:20"
+  },
+  {
+   "rank": 5,
+   "title": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217992",
+   "source": "AI타임스",
+   "sources": [
+    "조선비즈",
+    "IT조선",
+    "IT데일리",
+    "디지털데일리",
+    "아이뉴스24",
+    "테크M",
+    "디일렉",
+    "AI타임스",
+    "한국경제IT",
+    "디지털타임스"
+   ],
+   "outlets": 9,
+   "naverN": 0,
+   "ownN": 9,
+   "members": [
+    {
+     "title": "LG전자, CES서 ‘피지컬 AI’ 전면에…휴머노이드 ‘클로이드’ 이족보행 첫선",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243329",
+     "source": "IT데일리"
+    },
+    {
+     "title": "LG전자, CES서 휴머노이드 ‘클로이드’ 공개",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002235",
+     "source": "IT조선"
+    },
+    {
+     "title": "LG전자, CES서 이족보행 휴머노이드 '클로이드' 첫 공개",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=66103",
+     "source": "디일렉"
+    },
+    {
+     "title": "두 다리로 선 '클로이드'…LG전자, CES 2027서 피지컬 AI 비전 제시",
+     "url": "https://n.news.naver.com/article/138/0002250461",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "LG전자, 두 발로 걷는 ‘클로이드’ 첫 공개… CES서 피지컬 AI 비전 제시",
+     "url": "https://www.dt.co.kr/article/12098366?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "LG전자, CES서 두 발로 걷는 '클로이드' 첫 공개",
+     "url": "http://www.inews24.com/view/2032314",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "LG전자, 두 발로 선 휴머노이드 ‘클로이드’ 모습 첫 공개… CES서 피지컬 AI 비전 발표",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "LG전자, 이족보행 클로이드 'LG 월드 프리미어' 공개...피지컬 AI 선점",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=157953",
+     "source": "테크M"
+    },
+    {
+     "title": "두발로 걷는 'LG 클로이드', CES서 신형 휴머노이드 공개",
+     "url": "https://www.hankyung.com/article/2026120126351",
      "source": "한국경제IT"
     }
    ],
@@ -505,206 +406,176 @@
    "naverCluster": null,
    "placement": "home-featured",
    "unconf": {
-    "sources": 2,
-    "items": 4,
+    "sources": 0,
+    "items": 10,
     "applied": false
    },
    "vs": 6,
-   "publishedAt": "2026-11-30 14:41"
+   "publishedAt": "2026-12-01 16:19"
   },
   {
-   "rank": 9,
-   "title": "11월 수출 1216억 달러로 역대 최대…265% 증가 반도체 견인",
-   "url": "https://zdnet.co.kr/view/?no=20261201113151",
-   "source": "ZDNet Korea",
+   "rank": 6,
+   "title": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+   "source": "AI타임스",
    "sources": [
-    "조선비즈",
-    "비즈워치",
-    "매일경제IT",
-    "블로터",
+    "AI타임스",
+    "연합뉴스IT",
     "ZDNet Korea",
-    "디지털데일리",
-    "아이뉴스24",
-    "디지털타임스",
-    "한국경제IT",
-    "IT조선",
-    "IT데일리",
-    "전자신문",
-    "테크M",
-    "로봇신문"
+    "벤처스퀘어",
+    "조선비즈",
+    "아시아경제"
    ],
-   "outlets": 14,
-   "naverN": 14,
-   "ownN": 14,
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 6,
    "members": [
     {
-     "title": "한컴, ‘역대 최대’ 주주환원…발행주식 6% 소각·배당 50% 상향",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243346",
-     "source": "IT데일리"
+     "title": "노타, 334억원 전략적 투자 유치…AI 최적화 사업 확장",
+     "url": "https://zdnet.co.kr/view/?no=20261201173435",
+     "source": "ZDNet Korea"
     },
     {
-     "title": "한컴, 343억 ‘역대 최대’ 주주환원…자사주 6% 소각·배당 50%↑",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002269",
-     "source": "IT조선"
+     "title": "노타, SBVA·SK네트웍스 등서 334억 원 전략적 투자 유치…글로벌 AI 추론 생태계 연결",
+     "url": "https://www.venturesquare.net/1133175/",
+     "source": "벤처스퀘어"
     },
     {
-     "title": "11월 수출 1216억달러 ‘역대 최대’… 반도체가 절반 넘겼다",
-     "url": "https://n.news.naver.com/article/138/0002250495",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "11월 수출 1216억달러 ‘역대 최대’…반도체가 절반 넘었다",
-     "url": "https://www.dt.co.kr/article/12098202?ref=naver",
-     "source": "디지털타임스"
-    },
-    {
-     "title": "유엔디로보틱스, 獨 최대 자동화 플랫폼 ‘언체인드 로보틱스’와 공식 파트너십 체결… 유럽 시장 본격 공략",
-     "url": "https://www.irobotnews.com/news/articleView.html?idxno=49888",
-     "source": "로봇신문"
-    },
-    {
-     "title": "한컴, 창업자 돕는 AI플랫폼으로 美 공략",
-     "url": "https://www.mk.co.kr/article/12221793",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "AI 매출 비중 30% 넘긴 한컴, 343억 주주환원 나선 배경",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680094",
-     "source": "블로터"
-    },
-    {
-     "title": "한컴, 343억원 규모 주주환원…'역대 최대'",
-     "url": "https://n.news.naver.com/mnews/article/648/0000053159",
-     "source": "비즈워치"
-    },
-    {
-     "title": "반도체가 열어젖힌 韓 수출 1조달러 시대…11월도 '역대 최대'[종합]",
-     "url": "http://www.inews24.com/view/2032347",
-     "source": "아이뉴스24"
-    },
-    {
-     "title": "한컴, '역대 최대' 주주환원…자사주 200억 소각",
-     "url": "https://www.etnews.com/20261201000440",
-     "source": "전자신문"
-    },
-    {
-     "title": "10월 외화 예금 1570.3억달러… 넉달 연속 역대 최대 규모",
-     "url": "https://biz.chosun.com/policy/policy_sub/2026/11/30/7FUXWTGJ5BDW3MNJUPFFTUAYGA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "source": "조선비즈"
-    },
-    {
-     "title": "한컴, 자사주 6% 소각·배당 50% 확대...역대급 주주환원 정책에 투자자 환호",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157964",
-     "source": "테크M"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202612011030_00001365",
-   "placement": "home-ranking",
-   "unconf": {
-    "sources": 0,
-    "items": 13,
-    "applied": false
-   },
-   "vs": 5.88,
-   "publishedAt": "2026-12-01 11:31"
-  },
-  {
-   "rank": 10,
-   "title": "이노스페이스, '세빛' 2차 시험비행 성공…추가 발사도 신청",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66062",
-   "source": "디일렉",
-   "sources": [
-    "한국경제IT",
-    "디일렉",
-    "조선일보",
-    "서울경제",
-    "이데일리",
-    "YTN",
-    "머니투데이",
-    "아시아경제",
-    "kbc광주방송",
-    "전자신문",
-    "경향신문"
-   ],
-   "outlets": 29,
-   "naverN": 29,
-   "ownN": 11,
-   "members": [
-    {
-     "title": "민간 준궤도 로켓 '세빛', 두 번 만에 시험비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/052/0002439857",
-     "source": "YTN"
-    },
-    {
-     "title": "민간 우주기업 이노스페이스, 준궤도 로켓 '세빛' 시험비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/660/0000122485",
-     "source": "kbc광주방송"
-    },
-    {
-     "title": "[영상]이노스페이스 준궤도 로켓 ‘세빛’, 마침내 날았다…두 번째 도전 끝 시험비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/032/0003485882",
-     "source": "경향신문"
-    },
-    {
-     "title": "이노스페이스, 브라질서 다목적 준궤도 로켓 '세빛' 시험비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/008/0005448081",
-     "source": "머니투데이"
-    },
-    {
-     "title": "이노스페이스, 첫 시험비행 실패 3개월 만에 준궤도 로켓 발사 성공",
-     "url": "https://n.news.naver.com/mnews/article/011/0004687459",
-     "source": "서울경제"
-    },
-    {
-     "title": "이노스페이스, 준궤도 로켓 '세빛' 시험비행 성공…사업화 속도",
-     "url": "https://n.news.naver.com/mnews/article/277/0005849325",
+     "title": "SBVA, AI 추론 효율화 기업 노타에 재투자",
+     "url": "https://n.news.naver.com/mnews/article/277/0005850406",
      "source": "아시아경제"
     },
     {
-     "title": "이노스페이스, 준궤도 시험비행 성공 의미는? 신시장 진출 탄력",
-     "url": "https://n.news.naver.com/mnews/article/018/0006417581",
-     "source": "이데일리"
+     "title": "노타, SBVA·SK네트웍스 등에서 334억원 투자 유치",
+     "url": "https://www.yna.co.kr/view/AKR20261201168900017?input=1195m",
+     "source": "연합뉴스IT"
     },
     {
-     "title": "첫 시험비행 아쉬움 딛고 날아오른 ‘세빛'···이노스페이스 재도전 성공",
-     "url": "https://n.news.naver.com/mnews/article/018/0006417263",
-     "source": "이데일리"
-    },
-    {
-     "title": "이노스페이스, 3개월 만에 다시 쏘아 올린 '세빛' 브라질서 후속 시험비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/030/0003491144",
-     "source": "전자신문"
-    },
-    {
-     "title": "이노스페이스, 준궤도 로켓 ‘세빛’ 비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/023/0004012462",
-     "source": "조선일보"
-    },
-    {
-     "title": "이노스페이스, 준궤도 로켓 ‘세빛’ 시험 비행 성공",
-     "url": "https://n.news.naver.com/mnews/article/023/0004012631",
-     "source": "조선일보"
-    },
-    {
-     "title": "이노스페이스 로켓 '세빛', 두 번째 시험비행 끝 성공",
-     "url": "https://www.hankyung.com/article/2026113097911",
-     "source": "한국경제IT"
+     "title": "“회수 후 재투자” SBVA, 노타 CB 254억 인수",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/WEKTRGRKPRBMTGKXKLIFAAJNKI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "source": "조선비즈"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202611290920_00000132",
-   "placement": "section",
+   "naverCluster": "c_202612011700_00000005",
+   "placement": "home-featured",
    "unconf": {
     "sources": 0,
-    "items": 2,
+    "items": 5,
     "applied": false
    },
-   "vs": 5.53,
-   "publishedAt": "2026-11-30 16:01"
+   "vs": 6,
+   "publishedAt": "2026-12-01 17:57"
   },
   {
-   "rank": 11,
+   "rank": 7,
+   "title": "앤트로픽, 양자내성암호 취약점 발견했나...연구 발표 임박",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217957",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스",
+    "디지털데일리",
+    "YTN",
+    "뉴시스",
+    "경향신문",
+    "노컷뉴스",
+    "한겨레"
+   ],
+   "outlets": 26,
+   "naverN": 26,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217961",
+     "source": "AI타임스"
+    },
+    {
+     "title": "앤트로픽 \"AI로 양자암호 약점 발견...현실 보안 영향 없어\"",
+     "url": "https://n.news.naver.com/mnews/article/052/0002440498",
+     "source": "YTN"
+    },
+    {
+     "title": "양자컴퓨터 막으려 만든 ‘차세대 암호’ 공략하는 AI…학계 “투명성 높여야”",
+     "url": "https://n.news.naver.com/mnews/article/032/0003486196",
+     "source": "경향신문"
+    },
+    {
+     "title": "비트코인 안전?…앤트로픽 AI, 양자내성암호 이론적 약점 발견",
+     "url": "https://n.news.naver.com/mnews/article/079/0004215641",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "앤트로픽 \"양자컴퓨터도 못 푼다던 암호 해독 알고리즘 발견\"",
+     "url": "https://n.news.naver.com/mnews/article/003/0014355909",
+     "source": "뉴시스"
+    },
+    {
+     "title": "앤트로픽, AI로 양자암호 약점 발견 주장…당장 위협 없지만 업계 '예의주시'",
+     "url": "https://n.news.naver.com/article/138/0002250568",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "앤트로픽 “미래 양자컴퓨터 대비한 차세대 암호체계 공격법 발견”",
+     "url": "https://n.news.naver.com/mnews/article/028/0002834725",
+     "source": "한겨레"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612010610_00001305",
+   "placement": "section",
+   "unconf": {
+    "sources": 1,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.88,
+   "publishedAt": "2026-12-01 05:26"
+  },
+  {
+   "rank": 8,
+   "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878",
+   "source": "데일리시큐",
+   "sources": [
+    "디지털데일리",
+    "IT조선",
+    "전자신문",
+    "데일리시큐"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "NH투자증권도 해킹 피해… 고객·임직원 등 5102명 정보 유출",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002274",
+     "source": "IT조선"
+    },
+    {
+     "title": "“사흘 새 두 차례 해킹 공격받아”…NH투자증권, 5102명 정보 유출",
+     "url": "https://n.news.naver.com/article/138/0002250507",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "NH투자증권, 해킹으로 임직원·고객 5102명 정보 유출",
+     "url": "https://www.etnews.com/20261201000228",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.65,
+   "publishedAt": "2026-12-01 19:05"
+  },
+  {
+   "rank": 9,
    "title": "네이버 플러스 멤버십, 6년 만에 ‘ 네이버 멤버십’으로…20대에는 1년 무...",
    "url": "https://byline.network/?p=9004111222629903",
    "source": "바이라인네트워크",
@@ -719,18 +590,12 @@
     "벤처스퀘어",
     "매일경제IT",
     "아시아경제",
-    "뉴스1",
     "헤럴드경제"
    ],
-   "outlets": 26,
-   "naverN": 26,
-   "ownN": 12,
+   "outlets": 29,
+   "naverN": 29,
+   "ownN": 11,
    "members": [
-    {
-     "title": "요기요, 신규 멤버십 '요기패스 Plus' 출시…생활 전반으로 혜택 확대",
-     "url": "https://n.news.naver.com/mnews/article/421/0009318982",
-     "source": "뉴스1"
-    },
     {
      "title": "쇼핑 밖으로 나온 '네이버 멤버십'…6년 만에 변신한다",
      "url": "https://n.news.naver.com/article/138/0002250499",
@@ -749,6 +614,11 @@
     {
      "title": "네이버, 6년 만에 멤버십 리브랜딩…오프라인 결제 연결하고 20대 고객 확보에 총력",
      "url": "https://www.venturesquare.net/1132778/",
+     "source": "벤처스퀘어"
+    },
+    {
+     "title": "세탁특공대, 요기요 멤버십과 손잡았다…신규 고객에 최대 4만원 혜택",
+     "url": "https://www.venturesquare.net/1133101/",
      "source": "벤처스퀘어"
     },
     {
@@ -792,84 +662,65 @@
    "placement": "section",
    "unconf": {
     "sources": 0,
-    "items": 8,
+    "items": 9,
     "applied": false
    },
    "vs": 5.53,
    "publishedAt": "2026-12-01 17:16"
   },
   {
-   "rank": 12,
-   "title": "와이파이 느려지면 공유기가 채널 바꾼다…SKB, 자가 조치 기술 특허 출원",
-   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243316",
-   "source": "IT데일리",
+   "rank": 10,
+   "title": "해외AI 데이터 활용 ‘깜깜이’ 지적에…李 “독자 AI 생태계 구축 필요...",
+   "url": "https://www.ddaily.co.kr/page/view/2026120112380266321",
+   "source": "디지털데일리",
    "sources": [
-    "조선비즈",
     "디지털데일리",
-    "IT조선",
-    "ZDNet Korea",
-    "IT데일리",
-    "테크M"
+    "데일리안",
+    "머니투데이"
    ],
-   "outlets": 14,
-   "naverN": 14,
-   "ownN": 6,
+   "outlets": 9,
+   "naverN": 9,
+   "ownN": 3,
    "members": [
     {
-     "title": "SK브로드밴드, 와이파이 장애 자동 조치 기술 개발",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002095",
-     "source": "IT조선"
+     "title": "방송영상 AI 데이터 활용 길 연다…방미통위, 정책 논의",
+     "url": "https://n.news.naver.com/mnews/article/119/0003161619",
+     "source": "데일리안"
     },
     {
-     "title": "SKB, 와이파이 문제 자가 진단·복구 기술 개발",
-     "url": "https://zdnet.co.kr/view/?no=20261130140040",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "와이파이 느려지면 알아서 재부팅…SKB, 자가 진단 기술 특허 출원",
-     "url": "https://n.news.naver.com/article/138/0002250392",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "SK브로드밴드, 와이파이 품질 스스로 진단·조치하는 기술 특허 출원",
-     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/L7UFUNVN7NBZDFJEKVBGEX5OTE/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "SKT '5G SA' 합류·SKB '와이파이 자가 진단' 도입...통신 기술 경쟁 '꿈틀'",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157968",
-     "source": "테크M"
+     "title": "방미통위·방송협회, 방송영상 AI 활용·정책 방향 논의",
+     "url": "https://n.news.naver.com/mnews/article/008/0005449077",
+     "source": "머니투데이"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202611300900_00000002",
+   "naverCluster": "c_202611301050_00000001",
    "placement": "section",
    "unconf": {
     "sources": 0,
-    "items": 6,
+    "items": 2,
     "applied": false
    },
    "vs": 5.53,
-   "publishedAt": "2026-11-30 17:05"
+   "publishedAt": "2026-12-01 12:46"
   },
   {
-   "rank": 13,
+   "rank": 11,
    "title": "GS네오텍- LG전자, AI 데이터센터 액체냉각 신사업 협력",
    "url": "https://www.ddaily.co.kr/page/view/2026120116295498958",
    "source": "디지털데일리",
    "sources": [
-    "매일경제IT",
-    "블로터",
-    "한국경제IT",
     "전자신문",
     "연합뉴스IT",
     "IT데일리",
+    "매일경제IT",
     "디지털데일리",
-    "아이뉴스24"
+    "아이뉴스24",
+    "조선비즈"
    ],
-   "outlets": 8,
+   "outlets": 7,
    "naverN": 5,
-   "ownN": 8,
+   "ownN": 7,
    "members": [
     {
      "title": "GS네오텍·LG전자, AI 데이터센터 액체냉각 사업 맞손",
@@ -877,24 +728,9 @@
      "source": "IT데일리"
     },
     {
-     "title": "이도테라원, 8700억 규모 인천 AI 데이터센터 개발 본궤도",
-     "url": "https://www.mk.co.kr/article/12221513",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "이도테라원, 데이터센터 개발 착수",
-     "url": "https://www.mk.co.kr/article/12221851",
-     "source": "매일경제IT"
-    },
-    {
      "title": "GS네오텍, LG전자 와 AI 데이터센터 액체냉각 사업 협력",
      "url": "https://www.mk.co.kr/article/12222682",
      "source": "매일경제IT"
-    },
-    {
-     "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680000",
-     "source": "블로터"
     },
     {
      "title": "GS네오텍, LG전자 와 AIDC 맞손⋯고발열 GPU 식히는 액체냉각 구축",
@@ -904,6 +740,11 @@
     {
      "title": "GS네오텍· LG전자, AI 데이터센터 액체냉각 사업 협력",
      "url": "https://www.yna.co.kr/view/AKR20261201098300017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "GS네오텍, LG전자 와 업무협약 체결",
+     "url": "https://www.yna.co.kr/view/PYH20261201110800017?input=1196m",
      "source": "연합뉴스IT"
     },
     {
@@ -922,13 +763,23 @@
      "source": "전자신문"
     },
     {
+     "title": "[데이터센터 서밋 in 충청] AI 데이터센터 지역 분산…“지역별 강점 살려야”",
+     "url": "https://www.etnews.com/20261201000168",
+     "source": "전자신문"
+    },
+    {
+     "title": "[데이터센터 서밋 in 충청] 네이버클라우드, '각 세종' 글로벌 AI 팩토리로 진화",
+     "url": "https://www.etnews.com/20261201000167",
+     "source": "전자신문"
+    },
+    {
      "title": "[데이터센터 서밋 in 충청] 나연묵 교수 “GPU 확보 집중 사이 AI 데이터센터 핵심 SW는 공백”",
      "url": "https://www.etnews.com/20261201000179",
      "source": "전자신문"
     },
     {
-     "title": "[데이터센터 서밋 in 충청] AI 데이터센터 지역 분산…“지역별 강점 살려야”",
-     "url": "https://www.etnews.com/20261201000168",
+     "title": "[부산 온디바이스 AI 서비스 실증·확산 사업] 〈중〉'해안 감시 온디바이스 AI 수상드론' 군집 기동 성공",
+     "url": "https://www.etnews.com/20261201000071",
      "source": "전자신문"
     }
    ],
@@ -937,441 +788,137 @@
    "placement": "section",
    "unconf": {
     "sources": 0,
-    "items": 16,
+    "items": 15,
     "applied": false
    },
    "vs": 5.53,
    "publishedAt": "2026-12-01 16:40"
   },
   {
-   "rank": 14,
-   "title": "차기 국민은행장에 72년생 서기원…이재근號 KB금융 ‘세대교체’ 신호...",
-   "url": "https://www.ddaily.co.kr/page/view/2026113017522939658",
-   "source": "디지털데일리",
-   "sources": [
-    "전자신문",
-    "디지털데일리",
-    "한국경제IT",
-    "블로터",
-    "ZDNet Korea",
-    "IT조선",
-    "테크M",
-    "매일경제IT"
-   ],
-   "outlets": 8,
-   "naverN": 0,
-   "ownN": 8,
-   "members": [
-    {
-     "title": "차기 KB국민은행장에 서기원 부행장… 이재근號 첫 세대교체",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002189",
-     "source": "IT조선"
-    },
-    {
-     "title": "서기원 국민은행장 후보 “일하는 방식 바꿀 것… 고객의 첫 선택 돼야”",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002230",
-     "source": "IT조선"
-    },
-    {
-     "title": "72년생 서기원 국민은행장… 체질 변화 예고",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002282",
-     "source": "IT조선"
-    },
-    {
-     "title": "서기원 부행장, 차기 KB국민은행장으로 내정",
-     "url": "https://zdnet.co.kr/view/?no=20261130173400",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "서기원 차기 KB국민은행장 내정자 \"AI·핀테크 대응…일하는 방식 바꿀 것\"",
-     "url": "https://zdnet.co.kr/view/?no=20261201092925",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "KB금융, 차기 KB국민은행장에 서기원 부행장 내정",
-     "url": "https://n.news.naver.com/article/138/0002250404",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "서기원 KB국민은행장 내정자 “세대교체, 나이 아닌 미래 준비 중요”",
-     "url": "https://n.news.naver.com/article/138/0002250458",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "서기원 국민은행장 내정자 “AI 시대에도 선택받는 KB 만들것”",
-     "url": "https://www.mk.co.kr/article/12222577",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "차기 KB국민은행장에 72년생 서기원…파격적 교체 속 '재무통' 계승",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680057",
-     "source": "블로터"
-    },
-    {
-     "title": "차기 KB국민은행장에 서기원 부행장",
-     "url": "https://www.etnews.com/20261130000481",
-     "source": "전자신문"
-    },
-    {
-     "title": "차기 KB국민은행장에 54세 서기원 부행장 내정…세대교체 신호탄",
-     "url": "https://www.etnews.com/20261130000498",
-     "source": "전자신문"
-    },
-    {
-     "title": "72년생' 서기원 KB국민은행장 후보 \"세대교체, 나이 아닌 생각과 실행력\"",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157936",
-     "source": "테크M"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": null,
-   "placement": "featured",
-   "unconf": {
-    "sources": 0,
-    "items": 16,
-    "applied": false
-   },
-   "vs": 5.53,
-   "publishedAt": "2026-11-30 18:00"
-  },
-  {
-   "rank": 15,
-   "title": "LG U+, 평촌2센터 사망사고 1년 만에 공시",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002173",
-   "source": "IT조선",
-   "sources": [
-    "ZDNet Korea",
-    "IT조선",
-    "전자신문",
-    "조선비즈",
-    "데일리안",
-    "디지털데일리",
-    "KBS"
-   ],
-   "outlets": 7,
-   "naverN": 7,
-   "ownN": 7,
-   "members": [
-    {
-     "title": "LG유플러스 평촌센터서 지난해 근로자 사망…산업재해로 인정",
-     "url": "https://n.news.naver.com/mnews/article/056/0012303919",
-     "source": "KBS"
-    },
-    {
-     "title": "캄보디아발 보이스피싱, 1년 만에 절반으로 '뚝'",
-     "url": "https://zdnet.co.kr/view/?no=20261130123107",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "LG유플러스 평촌2센터서 직원 사망…산업재해 인정",
-     "url": "https://n.news.naver.com/mnews/article/119/0003161069",
-     "source": "데일리안"
-    },
-    {
-     "title": "LGU+ 평촌2센터서 직원 사망 사고…1년 만에 산재 인정",
-     "url": "https://n.news.naver.com/article/138/0002250411",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "LG유플러스 평촌2센터 사망사고 산재 인정…1년만에 중대재해 공시",
-     "url": "https://www.etnews.com/20261130000478",
-     "source": "전자신문"
-    },
-    {
-     "title": "LG유플러스, 지난해 근로자 사망 공시… 산재 인정",
-     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/LLTY5GHXLVAYDFBHENCEPW3GDA/",
-     "source": "조선비즈"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611301630_00000026",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
-    "items": 5,
-    "applied": false
-   },
-   "vs": 5.53,
-   "publishedAt": "2026-11-30 16:38"
-  },
-  {
-   "rank": 16,
-   "title": "매쉬업벤처스, 아르토에이아이에 시드 투자…항공·방산 정비 현장에 온디바이스 음성 AI",
-   "url": "https://www.venturesquare.net/1132851/",
+   "rank": 12,
+   "title": "메가존클라우드, AWS 글로벌 AI 컨설팅 파트너 선정…한국 기업 최초 수상",
+   "url": "https://www.venturesquare.net/1133168/",
    "source": "벤처스퀘어",
    "sources": [
-    "AI타임스",
-    "한국경제IT",
-    "벤처스퀘어",
-    "매일경제IT",
+    "IT데일리",
     "조선비즈",
-    "테크M",
-    "ZDNet Korea",
     "IT조선",
-    "디지털데일리"
+    "디지털데일리",
+    "벤처스퀘어",
+    "ZDNet Korea"
    ],
-   "outlets": 22,
-   "naverN": 22,
-   "ownN": 9,
+   "outlets": 15,
+   "naverN": 15,
+   "ownN": 6,
    "members": [
     {
-     "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217931",
-     "source": "AI타임스"
+     "title": "메가존클라우드, AWS ‘올해의 AI 컨설팅 파트너’ 수상",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243349",
+     "source": "IT데일리"
     },
     {
-     "title": "아르토에이아이, 산업용 온디바이스 '음성 AI'로 시드 투자 유치",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217973",
-     "source": "AI타임스"
+     "title": "[AWS 리인벤트] AI 에이전트가 ‘슈퍼유저’로…클라우드 다시 짜는 AWS",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243371",
+     "source": "IT데일리"
     },
     {
-     "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
-     "source": "AI타임스"
-    },
-    {
-     "title": "크래프톤, AI 인프라에 5270억원… 데이터센터 자회사 신설",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002299",
+     "title": "메가존클라우드, AWS '올해의 AI 컨설팅 파트너' 글로벌 단독 수상",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002273",
      "source": "IT조선"
     },
     {
-     "title": "크래프톤, AI 신사업에 5270억원 투자…데이터센터 자회사 설립",
-     "url": "https://zdnet.co.kr/view/?no=20261201162004",
+     "title": "AWS 출신 염동훈 승부수 통했나…메가존클라우드, 글로벌 AI 시장 두각",
+     "url": "https://zdnet.co.kr/view/?no=20261201165316",
      "source": "ZDNet Korea"
     },
     {
-     "title": "AI에 5270억 베팅한 크래프톤…데이터센터 직접 구축한다",
-     "url": "https://n.news.naver.com/article/138/0002250583",
+     "title": "샘 올트먼 \"모든 보안 AI 모델 AWS서 출시…기업 AI 도입 함께 지원\"",
+     "url": "https://zdnet.co.kr/view/?no=20261202044208",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "메가존클라우드, 한국 기업 첫 AWS 글로벌 파트너상…AI 컨설팅 부문 수상",
+     "url": "https://n.news.naver.com/article/138/0002250561",
      "source": "디지털데일리"
     },
     {
-     "title": "AI에 5270억 베팅한 크래프톤…데이터센터 직접 구축한다",
-     "url": "https://www.ddaily.co.kr/page/view/2026120117265415866",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "매쉬업벤처스, 산업 현장용 온디바이스 음성 AI ‘아르토에이아이’에...",
-     "url": "https://www.mk.co.kr/article/12222620",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "크래프톤, 음성 AI 에이전트 스타트업 에 투자",
-     "url": "https://www.mk.co.kr/article/12222808",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "크래프톤, AI 신사업에 5270억원 투자…데이터센터 자회사 설립",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/JMHK6VTPYVHCPITBX7TFNXOSQA/",
+     "title": "메가존클라우드, AWS ‘올해의 AI 컨설팅 파트너’ 수상… 한국 기업 최초",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/PJYILRVLCJCETL6F4F6RGWNL3Y/",
      "source": "조선비즈"
-    },
-    {
-     "title": "AI에 힘 쏟는 크래프톤...AI 데이터센터 전담 자회사 설립 등 5270억원 투자",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157966",
-     "source": "테크M"
-    },
-    {
-     "title": "크래프톤도 AI 데이터센터 짓는다",
-     "url": "https://www.hankyung.com/article/2026120126151",
-     "source": "한국경제IT"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202612011600_00000013",
+   "naverCluster": "c_202612011330_00000006",
    "placement": "home-ranking",
    "unconf": {
-    "sources": 0,
-    "items": 14,
-    "applied": false
-   },
-   "vs": 5.5,
-   "publishedAt": "2026-12-01 10:40"
-  },
-  {
-   "rank": 17,
-   "title": "AI로 기후변화 해법 찾는다…AWS, 글로벌 스타트업 10곳 지원",
-   "url": "https://zdnet.co.kr/view/?no=20261201031914",
-   "source": "ZDNet Korea",
-   "sources": [
-    "연합뉴스IT",
-    "ZDNet Korea",
-    "IT데일리",
-    "데일리시큐",
-    "벤처스퀘어",
-    "전자신문",
-    "이데일리"
-   ],
-   "outlets": 10,
-   "naverN": 10,
-   "ownN": 7,
-   "members": [
-    {
-     "title": "[AWS 리인벤트] “AWS 리인벤트 개막”…라스베이거스서 닷새간 AI·클라우드 대장정",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243325",
-     "source": "IT데일리"
-    },
-    {
-     "title": "[AWS 리인벤트] 글로벌 ‘피지컬 AI’ 스타트업 한자리에…‘AWS 로보틱스 쇼케이스’ 탐방",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243345",
-     "source": "IT데일리"
-    },
-    {
-     "title": "글로벌 클라우드 최대 축제 열린다…'AWS 리인벤트 2026' 개막",
-     "url": "https://zdnet.co.kr/view/?no=20261130111324",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "농협은행, 기업뱅킹에 AI 에이전트 도입",
-     "url": "https://zdnet.co.kr/view/?no=20261130112628",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "태니엄 '에이전트사이트' 공개...엔드포인트 AI 에이전트 실시간 감시·통제",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209846",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "클라우데라, 데이터는 그대로 AI 에이전트만 연결…멀티 에이전트 인터페이스 ‘마우이’ 출시",
-     "url": "https://www.venturesquare.net/1132814/",
-     "source": "벤처스퀘어"
-    },
-    {
-     "title": "AI 에이전트 시대로…글로벌 클라우드 축제 'AWS 리인벤트' 개막",
-     "url": "https://www.yna.co.kr/view/AKR20261129009300017?input=1195m",
-     "source": "연합뉴스IT"
-    },
-    {
-     "title": "답하는 AI' 넘어 '일하는 AI'…AWS 리인벤트에 빅테크 총출동",
-     "url": "https://www.yna.co.kr/view/AKR20261201005100017?input=1195m",
-     "source": "연합뉴스IT"
-    },
-    {
-     "title": "AWS·유네스코 산하 AI센터, '기후테크' 스타트업 10곳 지원",
-     "url": "https://n.news.naver.com/mnews/article/018/0006417845",
-     "source": "이데일리"
-    },
-    {
-     "title": "샘올트먼 등장부터 자체 칩까지…AWS 리인벤트 관전포인트 5가지",
-     "url": "https://n.news.naver.com/mnews/article/018/0006417846",
-     "source": "이데일리"
-    },
-    {
-     "title": "[단독] 김혜정 위대한상상 대표 “이달 내 통합 결제 도입…AI 에이전트도 대비”",
-     "url": "https://www.etnews.com/20261201000237",
-     "source": "전자신문"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611291030_00000091",
-   "placement": "ranking",
-   "unconf": {
-    "sources": 0,
-    "items": 10,
-    "applied": false
-   },
-   "vs": 5.5,
-   "publishedAt": "2026-12-01 03:19"
-  },
-  {
-   "rank": 18,
-   "title": "이통업계, '5G 단독모드' 서비스 잇따라 상용화",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217939",
-   "source": "AI타임스",
-   "sources": [
-    "조선비즈",
-    "데일리안",
-    "IT조선",
-    "IT데일리",
-    "디지털데일리",
-    "AI타임스",
-    "연합뉴스IT",
-    "매일경제IT",
-    "뉴시스",
-    "파이낸셜뉴스"
-   ],
-   "outlets": 42,
-   "naverN": 42,
-   "ownN": 10,
-   "members": [
-    {
-     "title": "SKT, 12월 1일 ‘5G 단독모드’ 상용 서비스 시작",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243298",
-     "source": "IT데일리"
-    },
-    {
-     "title": "SK텔레콤, 12월 1일부터 5G SA 서비스",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002094",
-     "source": "IT조선"
-    },
-    {
-     "title": "SKT, LTE망 독립한 '5G' 시작…갤럭시 S26·아이폰17부터",
-     "url": "https://n.news.naver.com/mnews/article/003/0014352296",
-     "source": "뉴시스"
-    },
-    {
-     "title": "SKT, 5G SA 상용화…1만명 대상 맞춤형 통신 품질 실험",
-     "url": "https://n.news.naver.com/mnews/article/119/0003160755",
-     "source": "데일리안"
-    },
-    {
-     "title": "SKT, 12월 1일부터 5G SA 상용화…1만명 대상 특화 서비스 체험",
-     "url": "https://n.news.naver.com/article/138/0002250303",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "“7년 만에 LTE 꼬리표 뗐다”… 통신 3사, 진화한 ‘단독 5G’ 전국망 대...",
-     "url": "https://www.mk.co.kr/article/12221760",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "SKT, 내일부터 5G 단독모드 상용화… 통신 3사 모두 전국망 완비",
-     "url": "https://www.yna.co.kr/view/AKR20261130027800017?input=1195m",
-     "source": "연합뉴스IT"
-    },
-    {
-     "title": "SKT, 5G SA 상용화… AI·로봇 맞춤형 네트워크로 산업 시장 공략",
-     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/WNLGBFITQNBY5GSFJZOUMMM4LE/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "삼성전자서비스, 12월 1일부터 전국 센터서 디지털 결제 권장",
-     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/J3QBITIERVFMJPTLP4CHBEUR3Q/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "SKT, 내일부터 5G SA 상용화…통신품질 높이고 산업AX 가속",
-     "url": "https://n.news.naver.com/mnews/article/014/0005611392",
-     "source": "파이낸셜뉴스"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611290900_00000563",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
+    "sources": 1,
     "items": 8,
     "applied": false
    },
-   "vs": 5.42,
-   "publishedAt": "2026-11-30 15:14"
+   "vs": 5.5,
+   "publishedAt": "2026-12-01 23:02"
   },
   {
-   "rank": 19,
-   "title": "통신사가 ‘더 싼 요금제’ 직접 알려준다",
-   "url": "https://zdnet.co.kr/view/?no=20261201112346",
+   "rank": 13,
+   "title": "中 주도 오픈웨이트 AI 시장에 도전장…아마존, 자체 모델 '에르고' 공개",
+   "url": "https://zdnet.co.kr/view/?no=20261202031902",
    "source": "ZDNet Korea",
+   "sources": [
+    "조선비즈",
+    "ZDNet Korea",
+    "바이라인네트워크"
+   ],
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "AWS, 프런티어 AI 모델 ‘에르고’ 공개…오픈웨이트 승부수",
+     "url": "https://byline.network/?p=9004111222630007",
+     "source": "바이라인네트워크"
+    },
+    {
+     "title": "아마존, 오픈웨이트 AI 모델 ‘에르고’ 공개… 자체 칩 앞세워 딥시크·큐원 대항마로",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/02/C2KQ5PNKTFBHJAD727SSCO3MPM/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612020310_00000004",
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.5,
+   "publishedAt": "2026-12-02 03:23"
+  },
+  {
+   "rank": 14,
+   "title": "통신사들, 이달부터 더 싼 요금제 안내해야",
+   "url": "https://www.hankyung.com/article/2026120126181",
+   "source": "한국경제IT",
    "sources": [
     "블로터",
     "IT조선",
     "테크M",
+    "아이뉴스24",
     "ZDNet Korea",
     "디지털데일리",
     "아시아경제",
+    "파이낸셜뉴스",
     "조선비즈",
-    "IT데일리"
+    "IT데일리",
+    "한국경제IT",
+    "뉴스1",
+    "서울경제",
+    "한겨레",
+    "데일리안"
    ],
-   "outlets": 26,
-   "naverN": 26,
-   "ownN": 8,
+   "outlets": 36,
+   "naverN": 36,
+   "ownN": 15,
    "members": [
     {
      "title": "“데이터 낭비 그만”…이통 3사, 12월부터 ‘최적요금제’ 안내",
@@ -1384,6 +931,21 @@
      "source": "IT조선"
     },
     {
+     "title": "통신사가 ‘더 싼 요금제’ 직접 알려준다",
+     "url": "https://zdnet.co.kr/view/?no=20261201112346",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "통신 3사 가입자 4000만 명에 '최적요금제' 안내…이달부터 시행",
+     "url": "https://n.news.naver.com/mnews/article/421/0009320012",
+     "source": "뉴스1"
+    },
+    {
+     "title": "\"싼 요금제로 바꾸세요\" 고지 의무, '대포폰 예방' 2중 인증…5대 통신정책 가동",
+     "url": "https://n.news.naver.com/mnews/article/119/0003161493",
+     "source": "데일리안"
+    },
+    {
      "title": "통신사가 골라주는 '최적요금제', 이달부터 시행",
      "url": "https://n.news.naver.com/article/138/0002250519",
      "source": "디지털데일리"
@@ -1394,9 +956,19 @@
      "source": "블로터"
     },
     {
+     "title": "이통3사, 더 저렴한 요금제 매년 안내…대포폰 개통 땐 ‘원스트라이크 아웃’",
+     "url": "https://n.news.naver.com/mnews/article/011/0004688089",
+     "source": "서울경제"
+    },
+    {
      "title": "\"더 저렴한 요금제 알려준다\"…정부 5대 통신정책 시행",
      "url": "https://n.news.naver.com/mnews/article/277/0005850271",
      "source": "아시아경제"
+    },
+    {
+     "title": "이통3사, 이달부터 '더 저렴한 요금제' 알려준다⋯최적요금제 고지 의무화",
+     "url": "https://n.news.naver.com/mnews/article/031/0001080059",
+     "source": "아이뉴스24"
     },
     {
      "title": "이통 3사, 12월부터 더 저렴한 요금제 안내… 부정 개통 제재 강화",
@@ -1414,83 +986,293 @@
    "placement": "section",
    "unconf": {
     "sources": 0,
-    "items": 7,
+    "items": 8,
     "applied": false
    },
    "vs": 5.42,
-   "publishedAt": "2026-12-01 14:34"
+   "publishedAt": "2026-12-01 18:10"
   },
   {
-   "rank": 20,
-   "title": "\"임직원 건강 증진\"…삼성SDS, 고용부 우수사업자 선정",
-   "url": "https://n.news.naver.com/article/138/0002250485",
-   "source": "디지털데일리",
+   "rank": 15,
+   "title": "\"게임 결제를 스테이블코인으로\" 넷마블·카카오그룹 맞손",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66107",
+   "source": "디일렉",
    "sources": [
+    "조선비즈",
+    "테크M",
     "디지털데일리",
-    "ZDNet Korea"
+    "디일렉"
    ],
-   "outlets": 7,
-   "naverN": 7,
-   "ownN": 2,
+   "outlets": 20,
+   "naverN": 20,
+   "ownN": 4,
    "members": [
     {
-     "title": "삼성SDS, 근로자 건강증진 우수사업장 선정…AI 기반 건강관리 추진",
-     "url": "https://n.news.naver.com/mnews/article/092/0002447602",
-     "source": "ZDNet Korea"
+     "title": "넷마블·카카오, 원화 스테이블코인으로 게임 결제 시장 공략",
+     "url": "https://n.news.naver.com/article/138/0002250483",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "넷마블, 카카오와 원화 스테이블코인 결제 생태계 구축 MOU 체결",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/23BTJWJ5INHJTMCZ3LHF62B6OY/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "게임에 원화 스테이블코인 입힌다...넷마블·카카오, 결제 생태계 구축 '맞손'",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=157933",
+     "source": "테크M"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202612010900_00000064",
+   "naverCluster": "c_202611260440_00000001",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-01 10:21"
+  },
+  {
+   "rank": 16,
+   "title": "네이버 뉴스제휴, 문턱 낮춘다…\"매년 CP 최소 2곳 선정\"",
+   "url": "https://www.ddaily.co.kr/page/view/2026120115311816295",
+   "source": "디지털데일리",
+   "sources": [
+    "매일경제IT",
+    "디지털데일리",
+    "연합뉴스IT",
+    "조선비즈",
+    "이데일리"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "애플 ‘시리’ 똘똘해진다…전세계 언론사들과 뉴스 콘텐츠 제휴 계약",
+     "url": "https://www.mk.co.kr/article/12222561",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "네이버 뉴스제휴 기준 5점 낮춘다…내년 언론사 최소 2곳 선정",
+     "url": "https://www.yna.co.kr/view/AKR20261201112500017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "607곳 지원에 합격 ‘0곳’…네이버 뉴스제휴 문턱 낮춘다",
+     "url": "https://n.news.naver.com/mnews/article/018/0006418465",
+     "source": "이데일리"
+    },
+    {
+     "title": "네이버 뉴스 제휴 심사 문턱 낮춘다…선정 점수 5점 하향·최소 22곳 선정",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/FRKVSTUNRBCXFDIF7FWWJC4GMM/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612011540_00000105",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-01 15:34"
+  },
+  {
+   "rank": 17,
+   "title": "넥슨 IP 첫 개방작 '일랜시아 모바일' 1일 출격",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66146",
+   "source": "디일렉",
+   "sources": [
+    "연합뉴스IT",
+    "디일렉"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "넥슨, IP 개방 통한 2차 창작 확대…'일랜시아 모바일' 첫선",
+     "url": "https://www.yna.co.kr/view/AKR20261201036000017?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.4,
+   "publishedAt": "2026-12-01 17:21"
+  },
+  {
+   "rank": 18,
+   "title": "네이버 밴드, 해외 월간 이용자 1050만명 돌파…스포츠팀 넘어 가족·친...",
+   "url": "https://byline.network/?p=9004111222629924",
+   "source": "바이라인네트워크",
+   "sources": [
+    "조선비즈",
+    "IT조선",
+    "아이뉴스24",
+    "바이라인네트워크",
+    "동아일보",
+    "한국경제IT",
+    "머니투데이"
+   ],
+   "outlets": 17,
+   "naverN": 17,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "네이버 밴드, 해외 월 이용자 1050만명… 미국·일본이 92%",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002240",
+     "source": "IT조선"
+    },
+    {
+     "title": "美 일상앱으로 자리 잡은 네이버 밴드, 해외 이용자1050만 명 돌파",
+     "url": "https://n.news.naver.com/mnews/article/020/0003766602",
+     "source": "동아일보"
+    },
+    {
+     "title": "\"한국선 동창회·산악회 앱인데\"…해외 1050만 사용자 돌파한 네이버 밴드",
+     "url": "https://n.news.naver.com/mnews/article/008/0005448880",
+     "source": "머니투데이"
+    },
+    {
+     "title": "네이버 밴드, 해외 월 이용자 1000만명 돌파⋯4년 만에 2배",
+     "url": "http://www.inews24.com/view/2032312",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "네이버 밴드 해외 이용자 1000만명 돌파… 미국 스포츠팀서 가족·직장으로 확산",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/QSQ3HORNGREXVIDS7ZLT46WRHE/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "네이버 밴드, 해외 1050만명 이용…미국서 통했다",
+     "url": "https://www.hankyung.com/article/202612011118i",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612010940_00000020",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.3,
+   "publishedAt": "2026-12-01 17:50"
+  },
+  {
+   "rank": 19,
+   "title": "세미파이브, 280억원 규모 데이터센터용 ASIC 추가 수주",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66111",
+   "source": "디일렉",
+   "sources": [
+    "디지털데일리",
+    "디일렉"
+   ],
+   "outlets": 6,
+   "naverN": 6,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "세미파이브, 280억원 규모 ASIC 개발 수주…데이터센터 반도체 사업 확대",
+     "url": "https://n.news.naver.com/article/138/0002250481",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612011020_00000005",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.3,
+   "publishedAt": "2026-12-01 14:18"
+  },
+  {
+   "rank": 20,
+   "title": "\"AI로 만든 앱 1분 만에 출시\"…바이브코딩 시장 공략하는 AWS",
+   "url": "https://www.hankyung.com/article/202612011702i",
+   "source": "한국경제IT",
+   "sources": [
+    "한국경제IT",
+    "ZDNet Korea",
+    "디지털타임스"
+   ],
+   "outlets": 14,
+   "naverN": 14,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "AWS, 개발 문턱 낮춘다…명령어 하나면 1분 만에 앱 출시",
+     "url": "https://n.news.naver.com/mnews/article/092/0002447708",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "AI로 개발한 앱, 출시까지 1분…AWS, 소프트웨어 개발 문턱 낮춘다",
+     "url": "https://n.news.naver.com/mnews/article/029/0003062267",
+     "source": "디지털타임스"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612011440_00000130",
    "placement": "section",
    "unconf": {
     "sources": 0,
     "items": 1,
     "applied": false
    },
-   "vs": 5.42,
-   "publishedAt": "2026-12-01 11:40"
+   "vs": 5.2,
+   "publishedAt": "2026-12-01 13:43"
   },
   {
    "rank": 21,
-   "title": "메가존클라우드, AWS '올해의 AI 컨설팅 파트너' 글로벌 단독 수상",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002273",
-   "source": "IT조선",
+   "title": "과기정통부, 정보보호 인재혁신협의체 출범…보안 인재 양성 지원",
+   "url": "https://www.etnews.com/20261201000337",
+   "source": "전자신문",
    "sources": [
-    "IT데일리",
-    "조선비즈",
-    "IT조선",
-    "디지털데일리"
+    "전자신문",
+    "디일렉",
+    "ZDNet Korea"
    ],
-   "outlets": 9,
-   "naverN": 9,
-   "ownN": 4,
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 3,
    "members": [
     {
-     "title": "메가존클라우드, AWS ‘올해의 AI 컨설팅 파트너’ 수상",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243349",
-     "source": "IT데일리"
+     "title": "AI 에이전트가 일하는 클라우드…AWS, 데이터 분석·운영 체계 강화",
+     "url": "https://zdnet.co.kr/view/?no=20261202035653",
+     "source": "ZDNet Korea"
     },
     {
-     "title": "메가존클라우드, 한국 기업 첫 AWS 글로벌 파트너상…AI 컨설팅 부문 수상",
-     "url": "https://n.news.naver.com/article/138/0002250561",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "메가존클라우드, AWS ‘올해의 AI 컨설팅 파트너’ 수상… 한국 기업 최초",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/PJYILRVLCJCETL6F4F6RGWNL3Y/",
-     "source": "조선비즈"
+     "title": "과기정통부, AI 보안인재 육성 체계 강화",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=66147",
+     "source": "디일렉"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202612011330_00000006",
+   "naverCluster": "c_202612011340_00000003",
    "placement": "section",
    "unconf": {
-    "sources": 1,
-    "items": 4,
+    "sources": 0,
+    "items": 3,
     "applied": false
    },
-   "vs": 5.3,
-   "publishedAt": "2026-12-01 15:45"
+   "vs": 5.2,
+   "publishedAt": "2026-12-01 14:56"
   },
   {
    "rank": 22,
@@ -1542,290 +1324,104 @@
   },
   {
    "rank": 23,
-   "title": "Onoma AI Accelerates Webtoon and Animation Production with Generative AI [Seoul AI Hub 2027]",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002221",
-   "source": "IT조선",
-   "sources": [
-    "AI타임스",
-    "IT조선",
-    "KBS"
-   ],
-   "outlets": 9,
-   "naverN": 9,
-   "ownN": 3,
-   "members": [
-    {
-     "title": "[AI리더의 서가] AI 엔지니어를 위한 트랜스포머",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217873",
-     "source": "AI타임스"
-    },
-    {
-     "title": "[AI리더의 서가] 피지컬 AI 시스템 설계",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=217876",
-     "source": "AI타임스"
-    },
-    {
-     "title": "Aero Robotics Innovation Targets Real-Time Decision-Making and Movement with AI Framework Powered by an AI Brain [Seoul AI Hub 2027]",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002176",
-     "source": "IT조선"
-    },
-    {
-     "title": "W.AI, Supporting Breast Implant Ultrasound Diagnostics and Aftercare via AI [Seoul AI Hub 2027]",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002168",
-     "source": "IT조선"
-    },
-    {
-     "title": "선정적 AI 채팅 필터·모드도 ‘청소년유해매체물’ 지정",
-     "url": "https://n.news.naver.com/mnews/article/056/0012303787",
-     "source": "KBS"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611301150_00000001",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
-    "items": 5,
-    "applied": false
-   },
-   "vs": 5.2,
-   "publishedAt": "2026-12-01 17:00"
-  },
-  {
-   "rank": 24,
-   "title": "[단독]넥슨, 김창섭 메이플본부장 선임...'메이플' IP 지휘 맡긴다",
-   "url": "https://www.etnews.com/20261201000133",
+   "title": "한컴, '역대 최대' 주주환원…자사주 200억 소각",
+   "url": "https://www.etnews.com/20261201000440",
    "source": "전자신문",
    "sources": [
-    "전자신문",
-    "테크M",
-    "연합뉴스IT",
+    "블로터",
+    "비즈워치",
+    "파이낸셜뉴스",
     "ZDNet Korea",
-    "IT조선",
-    "조선비즈"
-   ],
-   "outlets": 6,
-   "naverN": 0,
-   "ownN": 6,
-   "members": [
-    {
-     "title": "넥슨, 김창섭 메이플본부장 선임… ‘메이플스토리’ IP 사업 총괄",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002284",
-     "source": "IT조선"
-    },
-    {
-     "title": "넥슨, 메이플본부장에 김창섭 디렉터 선임…'메이플스토리' IP 총괄 지휘",
-     "url": "https://zdnet.co.kr/view/?no=20261201140651",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "넥슨 김창섭 디렉터, '메이플스토리' IP 총괄본부장 선임",
-     "url": "https://www.yna.co.kr/view/AKR20261201084700017?input=1195m",
-     "source": "연합뉴스IT"
-    },
-    {
-     "title": "넥슨 김창섭 디렉터, ‘메이플스토리’ IP 총괄본부장 선임",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/NVSBDAA36REQPIUT3J6HUVRTZM/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "김창섭 넥슨 메이플본부장 선임...IP 부흥 주역 '총괄 지휘' 역할",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157943",
-     "source": "테크M"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": null,
-   "placement": "hero",
-   "unconf": {
-    "sources": 1,
-    "items": 6,
-    "applied": false
-   },
-   "vs": 5.2,
-   "publishedAt": "2026-12-01 10:28"
-  },
-  {
-   "rank": 25,
-   "title": "위로보틱스, 1.7kg 웨어러블 로봇 ‘WIM EX’ 공개…장거리 보행·전문 업무까지 지원",
-   "url": "https://www.venturesquare.net/1132866/",
-   "source": "벤처스퀘어",
-   "sources": [
-    "벤처스퀘어",
-    "로봇신문",
     "디지털데일리",
-    "ZDNet Korea"
-   ],
-   "outlets": 4,
-   "naverN": 0,
-   "ownN": 4,
-   "members": [
-    {
-     "title": "위로보틱스, 차세대 웨어러블 로봇 '윔 EX' 공개",
-     "url": "https://zdnet.co.kr/view/?no=20261201161142",
-     "source": "ZDNet Korea"
-    },
-    {
-     "title": "위로보틱스, 웨어러블 로봇 '윔 EX' 공개…CES 2027서 실물 첫선",
-     "url": "https://n.news.naver.com/article/138/0002250513",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "위로보틱스, 차세대 웨어러블 로봇 ‘윔 EX’ 공개",
-     "url": "https://www.irobotnews.com/news/articleView.html?idxno=49885",
-     "source": "로봇신문"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": null,
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
-    "items": 4,
-    "applied": false
-   },
-   "vs": 5.2,
-   "publishedAt": "2026-12-01 10:50"
-  },
-  {
-   "rank": 26,
-   "title": "배경훈 부총리 \"내년 韓 AI·SW 산업 세계 진출 분수령\"",
-   "url": "https://zdnet.co.kr/view/?no=20261130175043",
-   "source": "ZDNet Korea",
-   "sources": [
+    "아이뉴스24",
+    "디지털타임스",
+    "한국경제IT",
+    "IT조선",
     "IT데일리",
     "전자신문",
-    "파이낸셜뉴스",
-    "디지털데일리",
-    "ZDNet Korea"
+    "테크M",
+    "매일경제IT",
+    "조선일보",
+    "머니투데이"
    ],
-   "outlets": 12,
-   "naverN": 12,
-   "ownN": 5,
+   "outlets": 16,
+   "naverN": 16,
+   "ownN": 15,
    "members": [
     {
-     "title": "디지캡, AI 연계 설계 업무 자동화 교육 개최",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243297",
+     "title": "한컴, ‘역대 최대’ 주주환원…발행주식 6% 소각·배당 50% 상향",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243346",
      "source": "IT데일리"
     },
     {
-     "title": "“AI 시대 커진 SW 역할”…KOSA, ‘소프트웨어산업인의 날’ 개최",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243321",
-     "source": "IT데일리"
+     "title": "11월 수출 1216억달러 ‘사상 최대’… 반도체가 절반 이상 차지",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002322",
+     "source": "IT조선"
     },
     {
-     "title": "정부, AI·SW 기업 대상 산업포상 수여 “AI 핵심 SW 산업 지원 확대”",
-     "url": "https://n.news.naver.com/article/138/0002250395",
+     "title": "한컴, 343억 ‘역대 최대’ 주주환원…자사주 6% 소각·배당 50%↑",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002269",
+     "source": "IT조선"
+    },
+    {
+     "title": "11월 수출 1216억 달러로 역대 최대…265% 증가 반도체 견인",
+     "url": "https://zdnet.co.kr/view/?no=20261201113151",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "11월 수출 1216억달러 ‘역대 최대’… 반도체가 절반 넘겼다",
+     "url": "https://n.news.naver.com/article/138/0002250495",
      "source": "디지털데일리"
     },
     {
-     "title": "한라대, AI·SW 3개 국책사업단 합동 'AI·SW인재 페스티벌' 개최…“교육·산학협력 성과 한자리”",
-     "url": "https://n.news.naver.com/mnews/article/030/0003491275",
-     "source": "전자신문"
-    },
-    {
-     "title": "직스테크놀로지, 부산과기대에 AI 설계 SW 3종 무상 공급… AI 디지털 트윈 교육 협력 MOU 체결",
-     "url": "https://n.news.naver.com/mnews/article/014/0005612075",
-     "source": "파이낸셜뉴스"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611291210_00000037",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
-    "items": 4,
-    "applied": false
-   },
-   "vs": 5.19,
-   "publishedAt": "2026-11-30 17:52"
-  },
-  {
-   "rank": 27,
-   "title": "크래프톤, '배틀그라운드' 한정판 굿즈 첫 출시…IP 활용 확대",
-   "url": "https://www.etnews.com/20261130000387",
-   "source": "전자신문",
-   "sources": [
-    "조선비즈",
-    "디지털데일리",
-    "전자신문"
-   ],
-   "outlets": 7,
-   "naverN": 7,
-   "ownN": 3,
-   "members": [
-    {
-     "title": "게임 밖으로 나온 ‘배틀그라운드’…크래프톤, 자체 굿즈 첫 출시",
-     "url": "https://n.news.naver.com/article/138/0002250318",
+     "title": "한컴, 200억원 자사주 매입·소각…주당 배당금 50% 인상",
+     "url": "https://n.news.naver.com/article/138/0002250527",
      "source": "디지털데일리"
     },
     {
-     "title": "크래프톤, 배틀그라운드 굿즈 출시…“5종 한정 판매\"",
-     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/3JDTMYEL6VEMHLTK4YIR2WPUCI/",
-     "source": "조선비즈"
+     "title": "11월 수출 1216억달러 ‘역대 최대’…반도체가 절반 넘었다",
+     "url": "https://www.dt.co.kr/article/12098202?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "한컴, 343억원 규모 ‘역대 최대’ 주주환원…자사주 200억 소각한다",
+     "url": "https://n.news.naver.com/mnews/article/009/0005771634",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "\"시총 10% 돌려준다\"…한컴, 343억원 '역대 최대' 주주환원",
+     "url": "https://n.news.naver.com/mnews/article/008/0005448915",
+     "source": "머니투데이"
+    },
+    {
+     "title": "AI 매출 비중 30% 넘긴 한컴, 343억 주주환원 나선 배경",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680094",
+     "source": "블로터"
+    },
+    {
+     "title": "[허정수칼럼] BNK금융의 주주환원율 50% 목표",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=680140",
+     "source": "블로터"
+    },
+    {
+     "title": "한컴, 343억원 규모 주주환원…'역대 최대'",
+     "url": "https://n.news.naver.com/mnews/article/648/0000053159",
+     "source": "비즈워치"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202611300930_00000007",
+   "naverCluster": "c_202612011030_00001365",
    "placement": "section",
    "unconf": {
     "sources": 0,
-    "items": 3,
+    "items": 13,
     "applied": false
    },
    "vs": 5.13,
-   "publishedAt": "2026-11-30 14:59"
+   "publishedAt": "2026-12-01 17:41"
   },
   {
-   "rank": 28,
-   "title": "구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인",
-   "url": "https://www.etnews.com/20261130000308",
-   "source": "전자신문",
-   "sources": [
-    "한국경제IT",
-    "연합뉴스IT",
-    "조선비즈",
-    "IT조선",
-    "전자신문"
-   ],
-   "outlets": 14,
-   "naverN": 14,
-   "ownN": 5,
-   "members": [
-    {
-     "title": "구글 딥마인드 수장 “제미니 성능 도약, AI 자기개선 덕분”",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002108",
-     "source": "IT조선"
-    },
-    {
-     "title": "구글 AI 수장 \"최근 성능 개선은 AI 스스로 이룬 것\"",
-     "url": "https://n.news.naver.com/mnews/article/001/0016470179",
-     "source": "연합뉴스IT"
-    },
-    {
-     "title": "구글 딥마인드 수장 “AI 자기 개선으로 개발 속도 빨라져”",
-     "url": "https://biz.chosun.com/it-science/ict/2026/11/30/IYD5YQF7HVAS7BMC2GGIQUHVTA/",
-     "source": "조선비즈"
-    },
-    {
-     "title": "구글 AI 수장 \"최근 성능 개선 AI 스스로 이뤄…AGI 목표\"",
-     "url": "https://www.hankyung.com/article/2026113079367",
-     "source": "한국경제IT"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202611300900_00000035",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
-    "items": 4,
-    "applied": false
-   },
-   "vs": 5.1,
-   "publishedAt": "2026-11-30 13:40"
-  },
-  {
-   "rank": 29,
+   "rank": 24,
    "title": "촉각으로 손길·표정 인지 '반려로봇'…\"인간과 정서적 교감\"",
    "url": "https://n.news.naver.com/mnews/article/277/0005850093",
    "source": "아시아경제",
@@ -1861,58 +1457,357 @@
    "publishedAt": "2026-12-01 10:03"
   },
   {
-   "rank": 30,
-   "title": "LG전자, CES서 두 발로 걷는 '클로이드' 첫 공개",
-   "url": "http://www.inews24.com/view/2032314",
-   "source": "아이뉴스24",
+   "rank": 25,
+   "title": "CJ올리브네트웍스, 광주과학기술원(GIST) AI·HPC 인프라 구축 사업 수주",
+   "url": "https://www.etnews.com/20261201000191",
+   "source": "전자신문",
    "sources": [
     "조선비즈",
+    "전자신문",
+    "IT조선",
     "IT데일리",
-    "디지털데일리",
-    "아이뉴스24",
-    "테크M",
-    "한국경제IT"
+    "디지털데일리"
    ],
-   "outlets": 6,
-   "naverN": 0,
-   "ownN": 6,
+   "outlets": 12,
+   "naverN": 12,
+   "ownN": 5,
    "members": [
     {
-     "title": "LG전자, CES서 ‘피지컬 AI’ 전면에…휴머노이드 ‘클로이드’ 이족보행 첫선",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243329",
+     "title": "CJ올리브네트웍스, GIST AI·HPC 인프라 구축 사업 수주",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243337",
      "source": "IT데일리"
     },
     {
-     "title": "두 다리로 선 '클로이드'…LG전자, CES 2027서 피지컬 AI 비전 제시",
-     "url": "https://n.news.naver.com/article/138/0002250461",
+     "title": "CJ올리브네트웍스, GIST AI·HPC 인프라 구축 사업 수주",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002262",
+     "source": "IT조선"
+    },
+    {
+     "title": "CJ올리브네트웍스, GIST AI·HPC 인프라 구축…컴퓨팅 기반 조성",
+     "url": "https://n.news.naver.com/article/138/0002250492",
      "source": "디지털데일리"
     },
     {
-     "title": "LG전자, 두 발로 선 휴머노이드 ‘클로이드’ 모습 첫 공개… CES서 피지컬 AI 비전 발표",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/SWXAZGNINBBH3AUNZBOTQJJREQ/",
+     "title": "CJ올리브네트웍스, 광주과학기술원 AI·고성능컴퓨팅 인프라 구축 사업 수주",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/OKZI27YGD5C55E5BY4V5QFDXQI/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202611301100_00000085",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-01 11:50"
+  },
+  {
+   "rank": 26,
+   "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=209884",
+   "source": "데일리시큐",
+   "sources": [
+    "전자신문",
+    "매일경제IT",
+    "조선비즈",
+    "연합뉴스IT",
+    "아이뉴스24",
+    "데일리시큐",
+    "IT데일리",
+    "디지털타임스",
+    "KBS"
+   ],
+   "outlets": 24,
+   "naverN": 24,
+   "ownN": 8,
+   "members": [
+    {
+     "title": "인터넷우체국 해킹에 73만여 명 이름·주소·전화번호 유출",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243331",
+     "source": "IT데일리"
+    },
+    {
+     "title": "‘73만 명’ 개인정보 유출…인터넷우체국 보안 취약점 조치 완료",
+     "url": "https://n.news.naver.com/mnews/article/056/0012304713",
+     "source": "KBS"
+    },
+    {
+     "title": "인터넷우체국 해킹, 개인정보 유출 73만여 명으로 확대…8일간 공격 왜 몰랐나",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209858",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "퍼블로그 해킹…고객 아이디·비밀번호·휴대전화번호 등 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209864",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209879",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "[단독] ERP 소프트웨어 기업 엔터인 해킹…임직원·거래처 등 개인정보 7천여 건 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209877",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "[속보] 이름·주소·전화 줄줄이…인터넷우체국 털린 개인정보 73만건↑",
+     "url": "https://www.dt.co.kr/article/12098107?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "73만 명 이름·주소·전화번호 털렸다…인터넷우체국 해킹 피해 확산",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233811",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "[속보] 우체국 개인정보 유출 총 73만건…이름·주소·전화번호 등",
+     "url": "https://www.mk.co.kr/article/12222011",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "[속보] 우체국 개인정보 '73만명' 털렸다…이름·주소·전화번호 등",
+     "url": "http://www.inews24.com/view/2032128",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "인터넷우체국 해킹에 73만여명 이름·주소·전화번호 털려(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261130168401017?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202611272340_00000003",
+   "placement": "section",
+   "unconf": {
+    "sources": 2,
+    "items": 17,
+    "applied": false
+   },
+   "vs": 5,
+   "publishedAt": "2026-12-02 00:06"
+  },
+  {
+   "rank": 27,
+   "title": "[AWS 리인벤트] “AWS 리인벤트 개막”…라스베이거스서 닷새간 AI·클라우드 대장정",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243325",
+   "source": "IT데일리",
+   "sources": [
+    "ZDNet Korea",
+    "이데일리",
+    "연합뉴스IT",
+    "IT데일리"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "AI로 기후변화 해법 찾는다…AWS, 글로벌 스타트업 10곳 지원",
+     "url": "https://zdnet.co.kr/view/?no=20261201031914",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "답하는 AI' 넘어 '일하는 AI'…AWS 리인벤트에 빅테크 총출동",
+     "url": "https://www.yna.co.kr/view/AKR20261201005100017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "AWS·유네스코 산하 AI센터, '기후테크' 스타트업 10곳 지원",
+     "url": "https://n.news.naver.com/mnews/article/018/0006417845",
+     "source": "이데일리"
+    },
+    {
+     "title": "샘올트먼 등장부터 자체 칩까지…AWS 리인벤트 관전포인트 5가지",
+     "url": "https://n.news.naver.com/mnews/article/018/0006417846",
+     "source": "이데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202611291030_00000091",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5,
+   "publishedAt": "2026-12-01 04:40"
+  },
+  {
+   "rank": 28,
+   "title": "앤트로픽, AI 개발 속도 제한 나선다…차기 모델 훈련 최소 6주 연기",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/01/NUNJCU3XA5HLBCCDUQSAY5P3RU/",
+   "source": "조선비즈",
+   "sources": [
+    "AI타임스",
+    "전자신문",
+    "ZDNet Korea",
+    "IT조선",
+    "조선비즈",
+    "디지털데일리",
+    "조선일보",
+    "중앙일보",
+    "뉴시스",
+    "서울경제",
+    "아시아경제"
+   ],
+   "outlets": 31,
+   "naverN": 31,
+   "ownN": 11,
+   "members": [
+    {
+     "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+     "source": "AI타임스"
+    },
+    {
+     "title": "오픈AI·앤트로픽, AI 개발 경쟁에 제동",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002227",
+     "source": "IT조선"
+    },
+    {
+     "title": "앤트로픽, AI 속도 조절론 실천…차세대 모델 개발 연기",
+     "url": "https://zdnet.co.kr/view/?no=20261201081256",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "AI가 AI 개발하는 속도 늦춘다…아모데이, 대기기간 '60~90일' 법제화 제안",
+     "url": "https://n.news.naver.com/mnews/article/003/0014357052",
+     "source": "뉴시스"
+    },
+    {
+     "title": "디즈니 고유 IP 학습한 전용 AI 만든다…어도비와 전략적 제휴",
+     "url": "https://n.news.naver.com/article/138/0002250452",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "개발 늦춘다더니 AI가 양자암호도 해독했다고 [트럼프 스톡커]",
+     "url": "https://n.news.naver.com/mnews/article/011/0004687927",
+     "source": "서울경제"
+    },
+    {
+     "title": "앤스로픽 CEO \"차세대 AI 개발 연기…정부에 개발 중단 권한 부여해야\"",
+     "url": "https://n.news.naver.com/mnews/article/277/0005849890",
+     "source": "아시아경제"
+    },
+    {
+     "title": "앤트로픽, 차기 AI 모델 학습 6주 연기…인간 통제 상실 우려",
+     "url": "https://www.etnews.com/20261201000002",
+     "source": "전자신문"
+    },
+    {
+     "title": "어도비, 월트디즈니와 전략적 협력…콘텐츠 특화 AI 개발 지원",
+     "url": "https://www.etnews.com/20261201000443",
+     "source": "전자신문"
+    },
+    {
+     "title": "오픈AI·앤트로픽, AI 안전·속도조절 재차 촉구…'인류 통제 상실' 경고",
+     "url": "https://www.etnews.com/20261201000345",
+     "source": "전자신문"
+    },
+    {
+     "title": "어도비, 월트디즈니와 AI 전략적 제휴…IP 특화 AI 모델 개발",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/01/DC7UVYBYOVAJNHC7HX6SIR2EFM/",
      "source": "조선비즈"
     },
     {
-     "title": "LG전자, 이족보행 클로이드 'LG 월드 프리미어' 공개...피지컬 AI 선점",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=157953",
-     "source": "테크M"
+     "title": "IPO 끝낸 앤스로픽, “AI 개발 속도 조절”...차기 AI 훈련 6주 연기",
+     "url": "https://n.news.naver.com/mnews/article/023/0004012696",
+     "source": "조선일보"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612010210_00000027",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 9,
+    "applied": false
+   },
+   "vs": 4.9,
+   "publishedAt": "2026-12-01 15:44"
+  },
+  {
+   "rank": 29,
+   "title": "중남미 스마트폰 출하량 1년 새 26% 급감",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/01/T3CW6QJYA5F3NCH2DYU4Q6UO6U/",
+   "source": "조선비즈",
+   "sources": [
+    "IT조선",
+    "연합뉴스IT",
+    "조선비즈",
+    "IT데일리"
+   ],
+   "outlets": 6,
+   "naverN": 6,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "메모리 공급난에 중남미 스마트폰 출하량 26% 감소",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243352",
+     "source": "IT데일리"
     },
     {
-     "title": "두발로 걷는 'LG 클로이드', CES서 신형 휴머노이드 공개",
-     "url": "https://www.hankyung.com/article/2026120126351",
-     "source": "한국경제IT"
+     "title": "중남미 스마트폰 시장 26% 급감…삼성 점유율 41%",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002238",
+     "source": "IT조선"
+    },
+    {
+     "title": "중남미 스마트폰 출하량 26%↓…'1위' 삼성 점유율은 41%로 상승",
+     "url": "https://www.yna.co.kr/view/AKR20261201084500017?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202611301730_00000085",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 4.85,
+   "publishedAt": "2026-12-01 15:19"
+  },
+  {
+   "rank": 30,
+   "title": "매출 280조원·고용 37만명…‘2026 벤처주간’, 천억벤처 1,000개 시대 열다",
+   "url": "https://www.venturesquare.net/1132934/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "전자신문",
+    "벤처스퀘어"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "벤처천억기업' 1000개 시대 열렸다",
+     "url": "https://www.etnews.com/20261201000292",
+     "source": "전자신문"
     }
    ],
    "scoop": null,
    "naverCluster": null,
-   "placement": "featured",
+   "placement": "home-hero",
    "unconf": {
     "sources": 0,
-    "items": 6,
+    "items": 2,
     "applied": false
    },
-   "vs": 5.09,
-   "publishedAt": "2026-12-01 11:08"
+   "vs": 4.8,
+   "publishedAt": "2026-12-01 20:41"
   }
  ]
 }
