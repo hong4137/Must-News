@@ -1,0 +1,1098 @@
+{
+ "updated": "2026-12-14 07:08",
+ "window_hours": 36,
+ "articles": [
+  {
+   "rank": 1,
+   "title": "SK하이닉스, HBM 선두 속 삼성전자와 격차 줄어",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003256",
+   "source": "IT조선",
+   "sources": [
+    "조선비즈",
+    "디지털타임스",
+    "아이뉴스24",
+    "전자신문",
+    "매일경제IT",
+    "연합뉴스IT",
+    "IT조선",
+    "한국경제IT"
+   ],
+   "outlets": 8,
+   "naverN": 0,
+   "ownN": 8,
+   "members": [
+    {
+     "title": "SK하이닉스, HBM 독주 ‘흔들’… 삼성전자 점유율 35% ‘한자릿수 격차...",
+     "url": "https://www.dt.co.kr/article/12100296?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "1년 새 격차 ‘33→9%p’로…삼성전자, HBM 점유율 SK하이닉스 ‘맹추격...",
+     "url": "https://www.mk.co.kr/article/12232878",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "삼성전자, HBM 시장 점유율 급상승…SK하이닉스 맹추격",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236126",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "SK하이닉스 HBM 점유율 44%로 하락…삼성전자 35%로 추격",
+     "url": "http://www.inews24.com/view/2036751",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "삼성전자 HBM 맹추격… SK하이닉스 와 점유율 격차 1년새 33→9%p",
+     "url": "https://www.yna.co.kr/view/AKR20261213029200003?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "SK하이닉스·삼성전자 HBM 점유율 격차 대폭 줄었다",
+     "url": "https://www.etnews.com/20261213000094",
+     "source": "전자신문"
+    },
+    {
+     "title": "삼성전자 HBM 점유율 2분기 연속 상승… ‘1위’ SK하이닉스와 격차 1년 새 33→9%p",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/25NJMFNXPBAG3GVTXYJIPIWPEA/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "[속보] 삼성전자, SK하이닉스 '맹추격'...HBM 점유율 '껑충'",
+     "url": "https://magazine.hankyung.com/business/article/202612136669b",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 9,
+    "applied": false
+   },
+   "vs": 7,
+   "publishedAt": "2026-12-13 15:24"
+  },
+  {
+   "rank": 2,
+   "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "source": "ZDNet Korea",
+   "sources": [
+    "조선비즈",
+    "전자신문",
+    "디지털타임스",
+    "연합뉴스IT",
+    "한국경제IT",
+    "매일경제IT",
+    "아이뉴스24",
+    "ZDNet Korea"
+   ],
+   "outlets": 7,
+   "naverN": 0,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "삼성전자, 리벨리온에 3000억 투자 추진…AI 반도체 동맹 강화",
+     "url": "https://www.dt.co.kr/article/12100349?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "삼성전자, 국내 AI 반도체 리벨리온에 3000억 투자 검토",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5236113",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "삼성전자, 리벨리온에 3000억원 규모 투자 검토",
+     "url": "http://www.inews24.com/view/2036794",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "삼성전자, 국내 AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+     "url": "https://www.yna.co.kr/view/AKR20261213032100003?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+     "url": "https://www.etnews.com/20261213000096",
+     "source": "전자신문"
+    },
+    {
+     "title": "삼성전자, 리벨리온에 3000억원 규모 지분 투자 검토",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/2FRNFXCWN5BT5DIZGOI7CVYYCU/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "삼성전자, 토종 AI칩 기업 '리벨리온'에 3000억 지분 투자",
+     "url": "https://www.hankyung.com/article/2026121367991",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "featured",
+   "unconf": {
+    "sources": 6,
+    "items": 8,
+    "applied": false
+   },
+   "vs": 6,
+   "publishedAt": "2026-12-13 20:28"
+  },
+  {
+   "rank": 3,
+   "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+   "source": "AI타임스",
+   "sources": [
+    "IT데일리",
+    "블로터",
+    "노컷뉴스",
+    "아시아경제",
+    "파이낸셜뉴스",
+    "부산일보",
+    "디지털데일리",
+    "AI타임스"
+   ],
+   "outlets": 16,
+   "naverN": 16,
+   "ownN": 8,
+   "members": [
+    {
+     "title": "SKT, 세계적 AI 학회서 잇단 연구 성과…초개인화 추천 기술 경쟁력 입증",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243641",
+     "source": "IT데일리"
+    },
+    {
+     "title": "SKT, 세계적 AI 학회서 연이어 연구 성과…초개인화 AI 기술",
+     "url": "https://n.news.naver.com/mnews/article/079/0004219644",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "SKT, AI로 고객 취향 읽는다…세계적 학회서 기술력 인정",
+     "url": "https://n.news.naver.com/article/138/0002251922",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "이용 이력 적어도 맞춤 추천…SKT 국제학회서 잇단 성과",
+     "url": "https://n.news.naver.com/mnews/article/082/0001411519",
+     "source": "부산일보"
+    },
+    {
+     "title": "SKT, 글로벌 AI 학회서 '초개인화 AI 추천 기술' 경쟁력 입증",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=681220",
+     "source": "블로터"
+    },
+    {
+     "title": "SKT, 고객 맞춤형 초개인화 AI 추천 기술로 국제학회서 성과",
+     "url": "https://n.news.naver.com/mnews/article/277/0005855611",
+     "source": "아시아경제"
+    },
+    {
+     "title": "SKT, 고객취향 분석 AI 등 글로벌 학회서 성과",
+     "url": "https://n.news.naver.com/mnews/article/014/0005618405",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "SKT '초개인화' AI 추천 기술, 국제학회 잇딴 인정",
+     "url": "https://n.news.naver.com/mnews/article/014/0005618288",
+     "source": "파이낸셜뉴스"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612130910_00000033",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.53,
+   "publishedAt": "2026-12-13 18:05"
+  },
+  {
+   "rank": 4,
+   "title": "오픈AI, 영상·음성 직접 이해하는 ‘GPT-6.3 아스트라’ 공개",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/13/UPB5LFV5IBFX3E4F62GCV7U3WI/",
+   "source": "조선비즈",
+   "sources": [
+    "조선비즈",
+    "매일경제IT",
+    "SBS Biz"
+   ],
+   "outlets": 21,
+   "naverN": 21,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "오픈AI, 새 AI 모델 공개...하루 넘게 혼자 일한다",
+     "url": "https://n.news.naver.com/mnews/article/374/0000549075",
+     "source": "SBS Biz"
+    },
+    {
+     "title": "하루 넘게 혼자 일하는 ‘GPT-6.3’…직접 만든 영상으로 데뷔",
+     "url": "https://n.news.naver.com/mnews/article/009/0005777001",
+     "source": "매일경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612120640_00000046",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-13 10:31"
+  },
+  {
+   "rank": 5,
+   "title": "지역 출연연, '임무지향' 거점 돼야...NST, 지역 주도 혁신 생태계 구축 방안 논의",
+   "url": "https://www.etnews.com/20261213000088",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "머니투데이",
+    "이데일리",
+    "대전일보"
+   ],
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "정부·출연연 '지역조직' 역할 논의",
+     "url": "https://n.news.naver.com/mnews/article/656/0000195341",
+     "source": "대전일보"
+    },
+    {
+     "title": "NST, 출연연 지역조직과 지역혁신 역량 강화 방안 논의",
+     "url": "https://n.news.naver.com/mnews/article/008/0005454503",
+     "source": "머니투데이"
+    },
+    {
+     "title": "NST, 출연연 지역조직 ‘임무지향형 거점기관’ 육성 논의",
+     "url": "https://n.news.naver.com/mnews/article/018/0006424422",
+     "source": "이데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612130900_00000010",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-13 12:47"
+  },
+  {
+   "rank": 6,
+   "title": "中 주하이 에어쇼서 군사용 휴머노이드 로봇 공개…실전 배치까지는 상당한 시간 필요",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=50082",
+   "source": "로봇신문",
+   "sources": [
+    "로봇신문",
+    "이데일리"
+   ],
+   "outlets": 7,
+   "naverN": 7,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "佛 완더크래프트 산업용 휴머노이드 로봇 '캘빈', 2시간 연속 작업서 화물 2톤 운반",
+     "url": "https://www.irobotnews.com/news/articleView.html?idxno=50064",
+     "source": "로봇신문"
+    },
+    {
+     "title": "공장 출근 시작한 휴머노이드…내년 승부는 ‘실전’",
+     "url": "https://n.news.naver.com/mnews/article/018/0006424438",
+     "source": "이데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612101910_00000454",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-13 23:47"
+  },
+  {
+   "rank": 7,
+   "title": "삼성전자, 16일부터 글로벌 전략회의",
+   "url": "https://zdnet.co.kr/view/?no=20261213223059",
+   "source": "ZDNet Korea",
+   "sources": [
+    "IT조선",
+    "조선비즈",
+    "디지털데일리",
+    "ZDNet Korea"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "삼성전자, 16일 글로벌 전략협의회…‘에이전틱 AI’로 반등 모색",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003247",
+     "source": "IT조선"
+    },
+    {
+     "title": "삼성전자, 16일부터 글로벌 전략협의회…'에이전틱 AI'로 실적 반등 노린다",
+     "url": "https://n.news.naver.com/article/138/0002251916",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "삼성전자, 16일부터 글로벌 전략협의회…'에이전틱 AI'로 실적 반등 노린...",
+     "url": "https://www.ddaily.co.kr/page/view/2026121310154449720",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "삼성전자, 16일부터 글로벌 전략협의회… ‘에이전틱 AI’로 실적 반등 추진",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/UIVYUN3K5JGH3LJ7G6MMDOV3XY/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "featured",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-13 22:49"
+  },
+  {
+   "rank": 8,
+   "title": "성과급 따라 삼전닉스로?…직장인 이직 선호 1위는",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5236130",
+   "source": "매일경제IT",
+   "sources": [
+    "연합뉴스IT",
+    "조선비즈",
+    "매일경제IT",
+    "한국경제IT"
+   ],
+   "outlets": 5,
+   "naverN": 5,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "네카라쿠배' 지고 '삼전닉스' 뜬다…직장인 이직 선호 역전",
+     "url": "https://www.yna.co.kr/view/AKR20261211134300017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "직장인 이직 관심 ‘네카라쿠배’서 ‘삼전닉스’로… 언급 비중 35→68%",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/Y5HPRQEP4RAQZLP2G7ZYRI62OE/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "\"성과급으로 인생 역전 노린다\"...삼전닉스 인기 '폭발'",
+     "url": "https://magazine.hankyung.com/business/article/202612136244b",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612130900_00000077",
+   "placement": "section",
+   "unconf": {
+    "sources": 2,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5,
+   "publishedAt": "2026-12-13 18:01"
+  },
+  {
+   "rank": 9,
+   "title": "펄어비스, '검은사막 모바일' 15일 신규 클래스 '에이전트' 추가",
+   "url": "https://zdnet.co.kr/view/?no=20261213154025",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea",
+    "뉴시스",
+    "아이뉴스24"
+   ],
+   "outlets": 5,
+   "naverN": 5,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "펄어비스, '검은사막' 겨울 업데이트 공개…에이전트 각성·용 조련 도입",
+     "url": "https://zdnet.co.kr/view/?no=20261212182512",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "검은사막 모바일, 신규 클래스 '에이전트' 공개…'칼페온 연회' 개최",
+     "url": "https://n.news.naver.com/mnews/article/003/0014380519",
+     "source": "뉴시스"
+    },
+    {
+     "title": "에이전트' 출격…펄어비스, '검은사막 모바일', 칼페온 연회서 신규 정보 공개",
+     "url": "https://n.news.naver.com/mnews/article/031/0001083548",
+     "source": "아이뉴스24"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612130610_00000126",
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 4.7,
+   "publishedAt": "2026-12-13 18:00"
+  },
+  {
+   "rank": 10,
+   "title": "넥슨, 메이플스토리 겨울 쇼케이스 개최…최고 레벨 350으로 확장",
+   "url": "https://zdnet.co.kr/view/?no=20261213011720",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea",
+    "매일경제IT"
+   ],
+   "outlets": 4,
+   "naverN": 4,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "넥슨 ‘메이플스토리’, 메카닉 리마스터와 ‘오버워치’의 ‘디바’ 온다",
+     "url": "https://n.news.naver.com/mnews/article/009/0005776982",
+     "source": "매일경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612121940_00000004",
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 4.7,
+   "publishedAt": "2026-12-13 05:58"
+  },
+  {
+   "rank": 11,
+   "title": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째",
+   "url": "https://www.etnews.com/20261211000377",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "연합뉴스IT",
+    "한국경제IT",
+    "매일경제IT"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "운전석 빈 택시' 상암동 달린다",
+     "url": "https://www.mk.co.kr/article/12233018",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "서울 상암서 운전석 비운 자율주행택시 달린다…세계 3번째",
+     "url": "https://www.yna.co.kr/view/AKR20261213003100004?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "운전석 비운 자율주행택시…15일부터 상암 달린다",
+     "url": "https://www.hankyung.com/article/2026121368211",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 4.4,
+   "publishedAt": "2026-12-13 11:15"
+  },
+  {
+   "rank": 12,
+   "title": "SK하이닉스, 美 'GSA 어워즈' 2년 연속 수상… HBM4·분기 매출 100조원 돌...",
+   "url": "https://www.ddaily.co.kr/page/view/2026121309171867610",
+   "source": "디지털데일리",
+   "sources": [
+    "ZDNet Korea",
+    "조선비즈",
+    "디지털데일리",
+    "아이뉴스24",
+    "매일경제IT",
+    "IT조선"
+   ],
+   "outlets": 6,
+   "naverN": 0,
+   "ownN": 6,
+   "members": [
+    {
+     "title": "SK하이닉스, ‘우수 아시아태평양 반도체 기업상’ 2년 연속 수상",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003255",
+     "source": "IT조선"
+    },
+    {
+     "title": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+     "url": "https://zdnet.co.kr/view/?no=20261213090019",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "SK하이닉스, ‘GSA 어워즈’ 아태 최우수 기업 2년 연속 수상",
+     "url": "https://www.mk.co.kr/article/12232844",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "SK하이닉스, GSA어워즈 아태 반도체 기업상",
+     "url": "https://www.mk.co.kr/article/12232969",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "SK하이닉스, GSA 어워즈 '우수 아태 반도체 기업상' 2년 연속 수상",
+     "url": "http://www.inews24.com/view/2036747",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "SK하이닉스, GSA 반도체 기업상 2년 연속 수상… HBM4·AI 메모리 성과",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/KQHQSIRXOVBE5OVLFUAGS3SNJY/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 8,
+    "applied": false
+   },
+   "vs": 4.15,
+   "publishedAt": "2026-12-13 09:55"
+  },
+  {
+   "rank": 13,
+   "title": "오픈AI, 기업용 제품 매출 목표 42% 미달…내년 상반기 IPO 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218381",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스",
+    "조선비즈"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "앤트로픽 이어 오픈AI도 상장 채비… 내년 상반기 IPO 추진",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/HSIJTMB3N5EONMFHBKH3WEEZU4/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 2,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 3.8,
+   "publishedAt": "2026-12-13 08:38"
+  },
+  {
+   "rank": 14,
+   "title": "삼성전자, 용량 늘린 키친핏 냉장고 CES서 선보인다",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003250",
+   "source": "IT조선",
+   "sources": [
+    "ZDNet Korea",
+    "조선비즈",
+    "디지털데일리",
+    "IT조선"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "삼성전자, 국내 최대용량 키친핏 냉장고 CES서 공개",
+     "url": "https://zdnet.co.kr/view/?no=20261213082911",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "삼성전자, CES 2027서 702L ‘비스포크 AI 키친핏 냉장고’ 공개",
+     "url": "https://n.news.naver.com/article/138/0002251910",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "삼성전자, CES 2027서 국내 최대 용량 ‘키친핏 냉장고’ 공개",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/BSHTH3OYCNE6TMJQRVPLUIE7PE/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 3.35,
+   "publishedAt": "2026-12-13 13:09"
+  },
+  {
+   "rank": 15,
+   "title": "조선왕실 이어 인도 전통 예술까지… LG전자, TV 아트 콘텐츠 확대",
+   "url": "https://www.ddaily.co.kr/page/view/2026121310024124513",
+   "source": "디지털데일리",
+   "sources": [
+    "ZDNet Korea",
+    "조선비즈",
+    "디지털데일리",
+    "연합뉴스IT"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "LG전자, TV 아트 서비스에 인도 전통문화 컬렉션 추가",
+     "url": "https://zdnet.co.kr/view/?no=20261213084756",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "LG전자, TV로 보는 예술작품에 인도 컬렉션 35점 추가",
+     "url": "https://www.yna.co.kr/view/AKR20261213012200003?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "LG전자, TV 아트 콘텐츠 5000개 돌파… 인도 현대미술 35점 추가",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/JUSUUBXVO5BKLDY7GKNOFJ7ILY/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 3.35,
+   "publishedAt": "2026-12-13 10:21"
+  },
+  {
+   "rank": 16,
+   "title": "현대차·기아, 서울시 무인 자율주행택시에 '셔클' 적용",
+   "url": "https://www.etnews.com/20261213000073",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "디지털데일리"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "서울 상암서 자율주행택시 달린다…현대차·기아 '셔클'로 호출",
+     "url": "https://n.news.naver.com/article/138/0002251918",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 3.33,
+   "publishedAt": "2026-12-13 12:02"
+  },
+  {
+   "rank": 17,
+   "title": "[암호전환의 시간 ④] “PQC, 31년 전환도 너무 멀다”…정책정비·재원확보 과제",
+   "url": "https://n.news.naver.com/article/138/0002251902",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리"
+   ],
+   "outlets": 1,
+   "naverN": 12,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": "c_202612070900_00000112",
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 3.22,
+   "publishedAt": "2026-12-13 10:37"
+  },
+  {
+   "rank": 18,
+   "title": "엔비디아, AI 서버 안 팔고 빌려준다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66735",
+   "source": "디일렉",
+   "sources": [
+    "디일렉"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 3.22,
+   "publishedAt": "2026-12-13 00:05"
+  },
+  {
+   "rank": 19,
+   "title": "삼성 갤럭시 16년 연속 1위…다이소 100위권 신규 진입",
+   "url": "https://www.hankyung.com/article/2026121367321",
+   "source": "한국경제IT",
+   "sources": [
+    "연합뉴스IT",
+    "매일경제IT",
+    "조선비즈",
+    "한국경제IT"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "삼성 갤럭시, 16년 연속 브랜드 가치 1위",
+     "url": "https://www.mk.co.kr/article/12232797",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "삼성 갤럭시, 16년 연속 브랜드가치 1위",
+     "url": "https://www.mk.co.kr/article/12232984",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "삼성 갤럭시, 대한민국 100대 브랜드 16년 연속 1위",
+     "url": "https://www.yna.co.kr/view/AKR20261211048400003?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "삼성 갤럭시, 브랜드가치 평가 16년 연속 1위",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/13/MBOLMDEZXNCHVCW2467I3BPH4Y/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 3.2,
+   "publishedAt": "2026-12-13 18:11"
+  },
+  {
+   "rank": 20,
+   "title": "\"12시간 만에 3D 게임 제작\"...GPT-6.3 아스트라에 쏟아지는 호평",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-13 18:20"
+  },
+  {
+   "rank": 21,
+   "title": "[VS 기획] 무신사는 성수역, 토스는 신논현역, 라이너는 홍대입구역…스타트업은 왜 지하철 역명에 투자할까",
+   "url": "https://www.venturesquare.net/1136776/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-13 15:00"
+  },
+  {
+   "rank": 22,
+   "title": "5G 단독모드 켰는데 왜 LTE가…배터리도 오래간다는데, 5G SA를 둘러싼 궁...",
+   "url": "https://www.ddaily.co.kr/page/view/2026121315260948484",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 2.53,
+   "publishedAt": "2026-12-13 16:26"
+  },
+  {
+   "rank": 23,
+   "title": "태성, 심텍 소캠 기판용 도금장비 첫 공급",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66736",
+   "source": "디일렉",
+   "sources": [
+    "디일렉"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.53,
+   "publishedAt": "2026-12-13 00:04"
+  },
+  {
+   "rank": 24,
+   "title": "오픈 AI, AI 기기 출시 내년으로 연기…중국에 공급망 자회사 설립",
+   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236124",
+   "source": "매일경제IT",
+   "sources": [
+    "AI타임스",
+    "전자신문",
+    "매일경제IT"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218383",
+     "source": "AI타임스"
+    },
+    {
+     "title": "오픈AI, 내년 초 상장 추진…AI 기기 출시 내년으로 연기",
+     "url": "https://www.etnews.com/20261213000056",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 1,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 2.5,
+   "publishedAt": "2026-12-13 17:38"
+  },
+  {
+   "rank": 25,
+   "title": "앤트로픽에 자극?…오픈AI, 적자 불구 내년초 상장 재도전",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003259",
+   "source": "IT조선",
+   "sources": [
+    "IT조선"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-13 17:29"
+  },
+  {
+   "rank": 26,
+   "title": "구글 \"최신 모델 적용으로 '제미나이 노트북' 환각 93% 감소\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218388",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-13 16:12"
+  },
+  {
+   "rank": 27,
+   "title": "스포츠도 유료 중계… 넷플릭스, 4.6조원에 월드컵 美 중계 획득",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003243",
+   "source": "IT조선",
+   "sources": [
+    "IT조선"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-13 10:07"
+  },
+  {
+   "rank": 28,
+   "title": "[문지은의 미래산업 리포트] 2035 중국, ‘지능 봉쇄’를 넘어 산업권력을 노리다",
+   "url": "https://www.venturesquare.net/1136754/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-13 09:00"
+  },
+  {
+   "rank": 29,
+   "title": "시큐리티스코어카드, 협력업체까지 양자컴퓨터 보안 위협 점검…‘퀀텀 레디니스’ 출시",
+   "url": "https://www.venturesquare.net/1136746/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-12 21:34"
+  },
+  {
+   "rank": 30,
+   "title": "가상자산 수탁사도 장외거래 중개…FIU, KDAC 변경신고 수리",
+   "url": "https://www.etnews.com/20261211000333",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "디지털데일리"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "가상자산 수탁업체도 장외거래 중개 가능…금융당국, KDAC 변경신고 수리",
+     "url": "https://n.news.naver.com/article/138/0002251920",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 1.95,
+   "publishedAt": "2026-12-13 12:00"
+  }
+ ]
+}
