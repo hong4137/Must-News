@@ -1,0 +1,1578 @@
+{
+ "updated": "2026-12-24 18:06",
+ "window_hours": 36,
+ "articles": [
+  {
+   "rank": 1,
+   "title": "[속보] 대법 \"최태원, 노소영에 9440억 현금 지급\" 확정",
+   "url": "https://zdnet.co.kr/view/?no=20261224103225",
+   "source": "ZDNet Korea",
+   "sources": [
+    "전자신문",
+    "ZDNet Korea",
+    "IT조선",
+    "디지털데일리"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "최태원, 노소영에 9440억원 지급 확정…9년5개월 소송 종결",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004099",
+     "source": "IT조선"
+    },
+    {
+     "title": "최태원·노소영 9년 소송 마침표…9440억 확정 후 남은 과제는",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004116",
+     "source": "IT조선"
+    },
+    {
+     "title": "최태원, 노소영에 재산분할금 9440억 확정…법정 갈등 마무리",
+     "url": "https://zdnet.co.kr/view/?no=20261224105607",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "최태원, 노소영에 재산분할금 9440억원 확정…9년여 법정다툼 종지부",
+     "url": "https://n.news.naver.com/article/138/0002253298",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "대법, “최태원, 노소영에 9440억원 현급 지급” 확정",
+     "url": "https://www.etnews.com/20261224000051",
+     "source": "전자신문"
+    },
+    {
+     "title": "최태원 SK 회장, 노소영에 재산분할금 9440억원 전액 지급…9년 소송 마무리",
+     "url": "https://www.etnews.com/20261224000184",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 7,
+    "applied": false
+   },
+   "vs": 6.8,
+   "publishedAt": "2026-12-24 10:35"
+  },
+  {
+   "rank": 2,
+   "title": "[AI 비서 ①] 한 달 새 17배…챗GPT보다 빠른 AI 에이전트 확산",
+   "url": "https://www.ddaily.co.kr/page/view/2026122217064977652",
+   "source": "디지털데일리",
+   "sources": [
+    "연합뉴스IT",
+    "전자신문",
+    "바이라인네트워크",
+    "매일경제IT",
+    "한국경제IT",
+    "디일렉",
+    "IT조선",
+    "벤처스퀘어",
+    "디지털데일리",
+    "AI타임스",
+    "ZDNet Korea",
+    "IT데일리",
+    "데일리시큐",
+    "테크M",
+    "아이뉴스24",
+    "머니투데이",
+    "헤럴드경제",
+    "블로터",
+    "조선비즈",
+    "서울경제",
+    "중앙일보",
+    "디지털타임스",
+    "로봇신문",
+    "매일신문"
+   ],
+   "outlets": 24,
+   "naverN": 24,
+   "ownN": 24,
+   "members": [
+    {
+     "title": "한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218808",
+     "source": "AI타임스"
+    },
+    {
+     "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+     "source": "AI타임스"
+    },
+    {
+     "title": "틸론소프트, ‘Kstory.ai AI 동화책 만들기 공모전’ 개최",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243892",
+     "source": "IT데일리"
+    },
+    {
+     "title": "AI 시대, 누굴 뽑을까…KOSA, AI 시대 인재상·업무 변화 논의",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243910",
+     "source": "IT데일리"
+    },
+    {
+     "title": "최근 2년간 공공 AI 78% 쏟아졌지만…생성형 AI 10개 중 8개는 ‘외산’",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243930",
+     "source": "IT데일리"
+    },
+    {
+     "title": "[AI 브리프] 이지스, 월드뱅크 프로젝트서 플랫폼 구축 사업 수주…첫 해외 직수출 성과",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243898",
+     "source": "IT데일리"
+    },
+    {
+     "title": "아이티센그룹, 2027년 임원인사…AI·디지털금융 등 미래 성장사업 강화",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243907",
+     "source": "IT데일리"
+    },
+    {
+     "title": "삼성전자, CES 2027서 ‘에이전틱 AI TV’ 공개",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004005",
+     "source": "IT조선"
+    },
+    {
+     "title": "신한금융, KB증권 임원 영입… 자본시장·AI 보안 조직 신설",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004059",
+     "source": "IT조선"
+    },
+    {
+     "title": "스페이스X, 두 달 만에 최고가… AI·우주 사업 기대감",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004076",
+     "source": "IT조선"
+    },
+    {
+     "title": "공공 AI 전환 가속…올해만 AI 서비스 580건 신규 도입",
+     "url": "https://zdnet.co.kr/view/?no=20261223125411",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "\"AI 패권, 기술보다 보급률이 좌우\"…한국 '모두의 AI'에 주목한 美",
+     "url": "https://zdnet.co.kr/view/?no=20261224104401",
+     "source": "ZDNet Korea"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612230900_00001037",
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 1,
+    "items": 63,
+    "applied": false
+   },
+   "vs": 6.45,
+   "publishedAt": "2026-12-24 06:01"
+  },
+  {
+   "rank": 3,
+   "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218821",
+   "source": "AI타임스",
+   "sources": [
+    "블로터",
+    "디지털데일리",
+    "연합뉴스IT",
+    "테크M",
+    "한국경제IT",
+    "바이라인네트워크",
+    "IT조선",
+    "조선비즈",
+    "매일경제IT",
+    "아이뉴스24",
+    "머니투데이",
+    "아시아경제",
+    "AI타임스",
+    "조세일보",
+    "경향신문"
+   ],
+   "outlets": 32,
+   "naverN": 32,
+   "ownN": 15,
+   "members": [
+    {
+     "title": "카카오, 웹툰·웹소설 사업 픽코마로 통합… 카카오엔터는 음악·미디어 집중",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003998",
+     "source": "IT조선"
+    },
+    {
+     "title": "카카오엔터, 6년 만에 다시 쪼갠다…웹툰·웹소설은 일본 픽코마로",
+     "url": "https://n.news.naver.com/mnews/article/032/0003490770",
+     "source": "경향신문"
+    },
+    {
+     "title": "카카오엔터, 스토리 사업 분리한다…\"픽코마 중심 재편\"",
+     "url": "https://n.news.naver.com/article/138/0002253111",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "[인터뷰] 웹툰 한 편을 지키는 10인의 싸움…네이버웹툰 AP팀을 만나다",
+     "url": "https://n.news.naver.com/article/138/0002253237",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "[인터뷰] 웹툰 한 편을 지키는 10인의 싸움… 네이버 웹툰 AP팀을 만나다",
+     "url": "https://www.ddaily.co.kr/page/view/2026122317404448902",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "카카오 엔터, 웹툰·웹소설 사업 떼어 픽코마로",
+     "url": "https://www.mk.co.kr/article/12241112",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "카카오엔터, 웹툰·웹소설 사업 떼어낸다…카카오픽코마가 인수",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459357",
+     "source": "머니투데이"
+    },
+    {
+     "title": "카카오엔터서 분리되는 스토리 사업, 픽코마 품으로",
+     "url": "https://byline.network/?p=9004111222633146",
+     "source": "바이라인네트워크"
+    },
+    {
+     "title": "\"장부가 2배에 카카오페이지 매각\"…카카오엔터, 1조원대 차입금 부담 덜까",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682168",
+     "source": "블로터"
+    },
+    {
+     "title": "카카오엔터, 스토리 사업 분할해 픽코마에 3100억 매각",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682164",
+     "source": "블로터"
+    },
+    {
+     "title": "카카오엔터, 음악·미디어로 글로벌 팬층 넓힌다",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860101",
+     "source": "아시아경제"
+    },
+    {
+     "title": "카카오, 콘텐츠 사업 재편⋯웹툰·웹소설 사업 日 픽코마로 통합",
+     "url": "http://www.inews24.com/view/9991275",
+     "source": "아이뉴스24"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231000_00000002",
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 19,
+    "applied": false
+   },
+   "vs": 6,
+   "publishedAt": "2026-12-24 11:20"
+  },
+  {
+   "rank": 4,
+   "title": "韓 플랫폼 규제 수준 20개국 중 '3위'...전문가들, \"규제 재설계 필수\"",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158638",
+   "source": "테크M",
+   "sources": [
+    "ZDNet Korea",
+    "IT조선",
+    "전자신문",
+    "테크M",
+    "디지털데일리",
+    "연합뉴스IT",
+    "아이뉴스24"
+   ],
+   "outlets": 7,
+   "naverN": 4,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "韓 플랫폼 규제, 20개국 중 3위… 사업 진입 규제 가장 많아",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004028",
+     "source": "IT조선"
+    },
+    {
+     "title": "韓 플랫폼 규제 얼마나 세길래…\"20개국 중 3위\"",
+     "url": "https://zdnet.co.kr/view/?no=20261223132903",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "K-플랫폼 규제의 민낯…\"20개국 중 3위, 추가 입법 땐 1위\" [현장]",
+     "url": "https://n.news.naver.com/article/138/0002253164",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "K- 플랫폼 규제 의 민낯…\"20개국 중 3위, 추가 입법 땐 1위\" [현장]",
+     "url": "https://www.ddaily.co.kr/page/view/2026122312262745376",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "\"韓 플랫폼 규제 20개국 중 3위⋯규제 많을수록 벤처 투자 적은 경향\"",
+     "url": "http://www.inews24.com/view/9991447",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "\"한국 플랫폼 규제, 주요 20개국 중 3위…추가 입법 땐 1위\"",
+     "url": "https://www.yna.co.kr/view/AKR20261223116200017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "인기협 “韓 플랫폼 규제 20개국 중 3위…혁신 역량 저하 우려”",
+     "url": "https://www.etnews.com/20261223000309",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231320_00000026",
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 8,
+    "applied": false
+   },
+   "vs": 6,
+   "publishedAt": "2026-12-23 14:02"
+  },
+  {
+   "rank": 5,
+   "title": "네이버, 공정거래 자율준수 평가 3년 연속 AA…”IT 플랫폼 기업 최초”",
+   "url": "https://byline.network/?p=9004111222633153",
+   "source": "바이라인네트워크",
+   "sources": [
+    "바이라인네트워크",
+    "매일경제IT",
+    "전자신문",
+    "헤럴드경제",
+    "이데일리",
+    "뉴시스",
+    "서울경제"
+   ],
+   "outlets": 27,
+   "naverN": 27,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "네이버, IT 플랫폼社 최초 공정거래 자율준수 평가 3년 연속 AA",
+     "url": "https://n.news.naver.com/mnews/article/003/0014401204",
+     "source": "뉴시스"
+    },
+    {
+     "title": "네이버, 공정거래 자율준수 프로그램 3년 연속 ‘AA 등급’ 달성",
+     "url": "https://www.mk.co.kr/article/12241224",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "네이버, IT 플랫폼 최초 3년 연속 공정거래 자율준수 AA등급",
+     "url": "https://n.news.naver.com/mnews/article/011/0004695832",
+     "source": "서울경제"
+    },
+    {
+     "title": "네이버, IT플랫폼 최초 공정거래 자율준수 3년 연속 AA등급",
+     "url": "https://n.news.naver.com/mnews/article/018/0006429687",
+     "source": "이데일리"
+    },
+    {
+     "title": "카카오, AI로 공정거래 자율준수 강화…우수사례 포상",
+     "url": "https://n.news.naver.com/mnews/article/018/0006429845",
+     "source": "이데일리"
+    },
+    {
+     "title": "네이버, 공정거래 자율준수 평가서 3년 연속 AA등급 획득",
+     "url": "https://n.news.naver.com/mnews/article/030/0003499968",
+     "source": "전자신문"
+    },
+    {
+     "title": "네이버, 공정거래 자율준수 평가 3연속 AA",
+     "url": "https://n.news.naver.com/mnews/article/016/0002740963",
+     "source": "헤럴드경제"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612220710_00000002",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.53,
+   "publishedAt": "2026-12-23 12:28"
+  },
+  {
+   "rank": 6,
+   "title": "파마리서치 '리쥬란' 국내 매출 2천억원 돌파",
+   "url": "https://www.etnews.com/20261224000093",
+   "source": "전자신문",
+   "sources": [
+    "IT데일리",
+    "조선비즈",
+    "디지털데일리",
+    "전자신문",
+    "연합뉴스IT",
+    "뉴스1",
+    "매일경제IT"
+   ],
+   "outlets": 11,
+   "naverN": 11,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "정보보호산업 ‘20조 시대’ 열렸지만…웃지 못하는 업계",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243900",
+     "source": "IT데일리"
+    },
+    {
+     "title": "국내 정보보호산업 매출 첫 20조 돌파…수출은 7% 감소",
+     "url": "https://n.news.naver.com/mnews/article/421/0009361309",
+     "source": "뉴스1"
+    },
+    {
+     "title": "韓 정보보호산업, 연매출 20조원 첫 돌파…정보보안 매출 7.8조원",
+     "url": "https://n.news.naver.com/article/138/0002253194",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "보안 산업 매출 첫 20조… 수출은 역성장",
+     "url": "https://n.news.naver.com/mnews/article/009/0005781909",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "지난해 국내 정보보호산업 매출 첫 20조원 돌파…11.1% 성장",
+     "url": "https://n.news.naver.com/mnews/article/001/0016516357",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "작년 국내 정보보호산업 매출 20조6655억원… 11.1% 늘어 20조원 첫 돌파",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/23/WFTKFERA4VBENPWBEZPUZH36WI/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231210_00000013",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.53,
+   "publishedAt": "2026-12-24 12:08"
+  },
+  {
+   "rank": 7,
+   "title": "올트먼 오픈AI CEO “AI 지능 제한해야”…美 연방 감독기구 제안",
+   "url": "https://www.etnews.com/20261224000076",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "디지털데일리",
+    "머니투데이",
+    "조선일보"
+   ],
+   "outlets": 7,
+   "naverN": 7,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "샘 올트먼, 美 연방 AI 감독기관 신설 제안…\"인간 능력 뛰어넘어\"",
+     "url": "https://n.news.naver.com/article/138/0002253254",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "샘 올트먼 \"AI, 이미 일부 영역서 인간보다 똑똑...지능에 상한선 둬야\" [IT썰]",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459773",
+     "source": "머니투데이"
+    },
+    {
+     "title": "올트먼 “AI 일부 측면서 인간보다 똑똑해져”…美 규제기관 신설 제안",
+     "url": "https://n.news.naver.com/mnews/article/023/0004017343",
+     "source": "조선일보"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612240850_00000036",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.53,
+   "publishedAt": "2026-12-24 11:24"
+  },
+  {
+   "rank": 8,
+   "title": "BOE, 애플 아이패드 OLED 양산 승인...삼성D와 경쟁",
+   "url": "https://zdnet.co.kr/view/?no=20261223174328",
+   "source": "ZDNet Korea",
+   "sources": [
+    "디일렉",
+    "전자신문",
+    "ZDNet Korea"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "삼성D, QD-OLED 83인치로 키웠다",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67284",
+     "source": "디일렉"
+    },
+    {
+     "title": "삼성전자, 中CSOT OLED 발주 대폭 축소…삼성D 한숨 돌렸다",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67197",
+     "source": "디일렉"
+    },
+    {
+     "title": "삼성D, 美 항소심서 'OLED 특허 유효' 연승…中 CSOT 압박",
+     "url": "https://www.etnews.com/20261223000135",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "ranking",
+   "unconf": {
+    "sources": 2,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.5,
+   "publishedAt": "2026-12-23 18:00"
+  },
+  {
+   "rank": 9,
+   "title": "과기정통부, 리더급 국가과학기술자 17명 첫 선정",
+   "url": "https://www.etnews.com/20261224000052",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "AI타임스",
+    "조선비즈",
+    "연합뉴스IT",
+    "디지털타임스",
+    "디지털데일리",
+    "아시아경제"
+   ],
+   "outlets": 21,
+   "naverN": 21,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218830",
+     "source": "AI타임스"
+    },
+    {
+     "title": "첫 '국가과학기술자' 17명… 연 1억원 5년 자율연구",
+     "url": "https://n.news.naver.com/article/138/0002253282",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "이공계 롤 모델, ‘리더급 국가과학기술자’ 17명 첫 선정…연간 1억원...",
+     "url": "https://www.dt.co.kr/article/12102351?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "첫 국가과학기술자 17명…정부는 왜 과제가 아닌 사람에 투자하나",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860773",
+     "source": "아시아경제"
+    },
+    {
+     "title": "첫 국가과학기술자 17명 선정…내년 초 추가 지정",
+     "url": "https://www.yna.co.kr/view/AKR20261223166800017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "국가과학기술자 17명 첫 선정… 후보 3명 ‘난수 데이터’ 논란 등 추가...",
+     "url": "https://biz.chosun.com/science-chosun/science/2026/12/24/BNCZ5OEXBBEB7EBVCLVCAS4MZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612241210_00000001",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 6,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-24 12:00"
+  },
+  {
+   "rank": 10,
+   "title": "KT인베스트먼트, 800억원 펀드 결성…반도체·디스플레이 투자",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67289",
+   "source": "디일렉",
+   "sources": [
+    "디일렉",
+    "AI타임스",
+    "IT조선",
+    "조선비즈",
+    "한국경제IT",
+    "연합뉴스IT",
+    "디지털데일리"
+   ],
+   "outlets": 19,
+   "naverN": 19,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218779",
+     "source": "AI타임스"
+    },
+    {
+     "title": "KT인베스트먼트, 역대 최대 800억 AI 펀드 결성",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003991",
+     "source": "IT조선"
+    },
+    {
+     "title": "유니콘 5곳 알아본 KT, 800억원 펀드 조성…반도체·AI 정조준",
+     "url": "https://n.news.naver.com/article/138/0002253138",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "KT인베스트먼트, 800억원 펀드 결성…AI 밸류체인 투자 확대",
+     "url": "https://n.news.naver.com/mnews/article/001/0016516340",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "KT인베스트먼트, 800억원 펀드 조성… AI 반도체·디스플레이 등 투자",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/23/XJ5WKD52VFBXDAIYJLSHMCT4QY/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "KT인베스트먼트, 800억 펀드 결성…AI 반도체·피지컬 AI 투자 확대",
+     "url": "https://www.hankyung.com/article/202612238530i",
+     "source": "한국경제IT"
+    },
+    {
+     "title": "KT인베스트먼트, 800억 펀드 결성…AI 반도체·피지컬 AI 투자 확대",
+     "url": "https://n.news.naver.com/mnews/article/015/0005369024",
+     "source": "한국경제IT"
+    },
+    {
+     "title": "\"AI 투자 집중했더니…\" 유니콘 5곳 일군 KT, 반도체 투자 확대",
+     "url": "https://www.hankyung.com/article/202612237212g",
+     "source": "한국경제IT"
+    },
+    {
+     "title": "AI 최적화' 망고부스트, 유니콘 눈앞",
+     "url": "https://www.hankyung.com/article/2026122387611",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612230930_00000015",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 8,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-23 10:40"
+  },
+  {
+   "rank": 11,
+   "title": "카카오맵, 서울시 ‘초정밀 버스’ 시범 운영… 2027년 상반기 정식 도입",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004103",
+   "source": "IT조선",
+   "sources": [
+    "IT데일리",
+    "조선비즈",
+    "전자신문",
+    "SBS Biz",
+    "뉴스1",
+    "ZDNet Korea",
+    "IT조선",
+    "디지털데일리",
+    "머니투데이"
+   ],
+   "outlets": 18,
+   "naverN": 18,
+   "ownN": 9,
+   "members": [
+    {
+     "title": "카카오맵, 연말연시 서울 버스 위치 초 단위로 알려준다",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243920",
+     "source": "IT데일리"
+    },
+    {
+     "title": "서울 버스 위치, 초 단위로 본다…카카오맵 시범 운영",
+     "url": "https://n.news.naver.com/mnews/article/374/0000551184",
+     "source": "SBS Biz"
+    },
+    {
+     "title": "카카오맵, 연말 맞아 서울시 '초정밀 버스' 서비스 시범 운영",
+     "url": "https://zdnet.co.kr/view/?no=20261224095906",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "서울 버스 위치 초 단위로 확인…카카오맵, 초정밀 버스 시범 운영",
+     "url": "https://n.news.naver.com/mnews/article/421/0009363100",
+     "source": "뉴스1"
+    },
+    {
+     "title": "“버스 어디쯤 왔나” 초 단위로 확인…카카오맵, 서울서 시범 운영",
+     "url": "https://n.news.naver.com/article/138/0002253293",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "\"내 버스 어디쯤 왔나\"…서울시 '초 단위 실시간 버스', 카카오맵서 뜬다",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459842",
+     "source": "머니투데이"
+    },
+    {
+     "title": "서울 버스 위치 초 단위로 본다…카카오맵, 연말 시범 운영",
+     "url": "https://www.etnews.com/20261224000034",
+     "source": "전자신문"
+    },
+    {
+     "title": "카카오맵, 서울 버스 위치 초 단위로 보여준다… 내달 4일까지 시범 운영",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/24/CIJURUKXS5FALJWHQE5M7JWULU/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612240910_00000003",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 6,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-24 13:11"
+  },
+  {
+   "rank": 12,
+   "title": "전광훈 알뜰폰' 등 MVNO 8개사에 과징금 5억6570만원",
+   "url": "https://www.etnews.com/20261223000469",
+   "source": "전자신문",
+   "sources": [
+    "아이뉴스24",
+    "전자신문",
+    "데일리안",
+    "매일경제IT",
+    "디지털데일리",
+    "조선비즈",
+    "블로터",
+    "뉴시스",
+    "이데일리"
+   ],
+   "outlets": 13,
+   "naverN": 13,
+   "ownN": 9,
+   "members": [
+    {
+     "title": "\"월 100만원 연금\" 내세운 알뜰폰 홍보…방미통위, 퍼스트모바일 제재",
+     "url": "https://n.news.naver.com/mnews/article/003/0014403590",
+     "source": "뉴시스"
+    },
+    {
+     "title": "알뜰폰 8개사, 본인확인·이용자 보호 위반…과징금 5억6600만원",
+     "url": "https://n.news.naver.com/mnews/article/119/0003170056",
+     "source": "데일리안"
+    },
+    {
+     "title": "여권 사본으로 선불폰 개통…방미통위, 알뜰폰 8곳에 과징금 5.6억원",
+     "url": "https://n.news.naver.com/article/138/0002253224",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "여권 사본만 보고 휴대폰 개통…알뜰폰 8개사에 과징금 5억6600만원",
+     "url": "https://n.news.naver.com/mnews/article/009/0005782131",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "\"여권 사본으로 대포폰 개통 방치\"…알뜰폰 7곳, 4.8억 과징금 '철퇴'",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682392",
+     "source": "블로터"
+    },
+    {
+     "title": "5G 알뜰폰 100만 회선 눈앞…정부 활성화 정책 효과 나타나나",
+     "url": "http://www.inews24.com/view/9991499",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "토스모바일 “처분 면제해달라”…방미통위, 알뜰폰 부정개통 등에 과징금 5.66억",
+     "url": "https://n.news.naver.com/mnews/article/018/0006430326",
+     "source": "이데일리"
+    },
+    {
+     "title": "방미통위, 외국인 선불폰 부정 개통 방치한 알뜰폰 7개사에 과징금 4억8650만원",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/24/QFGGCTEOSZE53I7V3DCGXAKHCA/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231820_00000001",
+   "placement": "section",
+   "unconf": {
+    "sources": 1,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-23 18:11"
+  },
+  {
+   "rank": 13,
+   "title": "게임문화재단, ‘보호자 게임리터러시 교육’ 미취학 아동 보호자까지 확대",
+   "url": "https://zdnet.co.kr/view/?no=20261223144944",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea",
+    "디지털데일리"
+   ],
+   "outlets": 12,
+   "naverN": 12,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "게임문화재단, ‘게임 리터러시’ 교육 미취학 아동 보호자까지 확대",
+     "url": "https://n.news.naver.com/article/138/0002253205",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612221100_00001573",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-23 15:30"
+  },
+  {
+   "rank": 14,
+   "title": "미중 무역 휴전 6개월 연장...AI 칩 수출 규제 법안이 첫 시험대",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218831",
+   "source": "AI타임스",
+   "sources": [
+    "디지털데일리",
+    "AI타임스"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "미중 무역 휴전 6개월 연장…관세·희토류 통제 유예 이어간다",
+     "url": "https://n.news.naver.com/article/138/0002253239",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.4,
+   "publishedAt": "2026-12-24 12:05"
+  },
+  {
+   "rank": 15,
+   "title": "LG U+, 차량용 AI 비서 '익시 드라이빙' 출시…렉스턴 첫 탑재",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67291",
+   "source": "디일렉",
+   "sources": [
+    "디일렉",
+    "AI타임스",
+    "IT조선",
+    "디지털데일리",
+    "한국경제IT",
+    "뉴스1",
+    "아시아경제"
+   ],
+   "outlets": 17,
+   "naverN": 17,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
+     "source": "AI타임스"
+    },
+    {
+     "title": "LG유플러스, 차량용 AI 에이전트 출시…렉스턴 첫 탑재",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003992",
+     "source": "IT조선"
+    },
+    {
+     "title": "\"아이가 잠들었어, 음악 꺼줘\"…LGU+, 자동차에 AI 에이전트 심는다",
+     "url": "https://n.news.naver.com/mnews/article/421/0009360531",
+     "source": "뉴스1"
+    },
+    {
+     "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시…KGM 렉스턴에 탑재",
+     "url": "https://n.news.naver.com/article/138/0002253122",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "전 좌석 목소리 구분·일정 브리핑…LGU+ 차량용 AI 렉스턴 첫 탑재",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860036",
+     "source": "아시아경제"
+    },
+    {
+     "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+     "url": "https://www.hankyung.com/article/202612238557i",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612230910_00000011",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.3,
+   "publishedAt": "2026-12-23 10:37"
+  },
+  {
+   "rank": 16,
+   "title": "API 호출량 10만 배 폭증에도 한 달 넘게 미탐지…델인터내셔널에 과징금 6억3,400만 원",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210484",
+   "source": "데일리시큐",
+   "sources": [
+    "전자신문",
+    "데일리시큐",
+    "연합뉴스IT",
+    "조선비즈",
+    "IT조선",
+    "디지털데일리",
+    "매일경제IT"
+   ],
+   "outlets": 16,
+   "naverN": 16,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "‘API 호출 10만배’ 한 달간 몰랐다…델인터내셔널에 과징금 6억",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004087",
+     "source": "IT조선"
+    },
+    {
+     "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "트래픽 10만배 늘어도 몰랐다…델인터내셔널에 과징금 6.3억원",
+     "url": "https://n.news.naver.com/article/138/0002253253",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "“평소 10만배 접속량에도 한 달 넘게 방치”…델인터내셔널, 과징금 6억...",
+     "url": "https://www.mk.co.kr/article/12242293",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "한국신용카드결제 해킹으로 고객 카드번호 유출…병원도 피해",
+     "url": "https://www.yna.co.kr/view/AKR20261223165100017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함",
+     "url": "https://www.etnews.com/20261223000453",
+     "source": "전자신문"
+    },
+    {
+     "title": "개인정보위, 델인터내셔널 과징금 6억 부과…개인정보 보호 소홀",
+     "url": "https://www.etnews.com/20261224000075",
+     "source": "전자신문"
+    },
+    {
+     "title": "델인터내셔널, 개인정보 유출로 과징금 6억3400만원",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/24/DYC7LRL74JHTZAR6M4BVIFJ2ZY/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612241010_00000019",
+   "placement": "section",
+   "unconf": {
+    "sources": 1,
+    "items": 9,
+    "applied": false
+   },
+   "vs": 5.3,
+   "publishedAt": "2026-12-24 15:50"
+  },
+  {
+   "rank": 17,
+   "title": "SOOP, 계열사 광고 역량 한데 모은다…통합 마케팅 브랜드 '수피어' 출범",
+   "url": "https://zdnet.co.kr/view/?no=20261224134140",
+   "source": "ZDNet Korea",
+   "sources": [
+    "조선비즈",
+    "전자신문",
+    "ZDNet Korea",
+    "디지털데일리",
+    "국민일보"
+   ],
+   "outlets": 12,
+   "naverN": 12,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "SOOP, 통합 마케팅 브랜드 ‘SOOPHERE’ 론칭",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893197",
+     "source": "국민일보"
+    },
+    {
+     "title": "“유망 브랜드에 투자하고 성과 나눈다”…SOOP, 통합 브랜드 ‘수피어’ 출범",
+     "url": "https://n.news.naver.com/article/138/0002253300",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "“유망 브랜드에 투자하고 성과 나눈다”…SOOP, 통합 브랜드 ‘수피어’ 출범",
+     "url": "https://n.news.naver.com/mnews/article/138/0002253300",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "광고부터 투자까지 한 팀이 맡는다…SOOP, 통합 마케팅 '수피어' 출범",
+     "url": "https://www.etnews.com/20261224000097",
+     "source": "전자신문"
+    },
+    {
+     "title": "SOOP, 통합 마케팅 브랜드 ‘수피어’ 출범…계열사 광고 역량 결집",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/24/F3WVSZWUTZGJ7IVQ64YNKT4SSQ/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612240950_00000035",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.3,
+   "publishedAt": "2026-12-24 13:50"
+  },
+  {
+   "rank": 18,
+   "title": "“면세점 상품이 눈앞에”… 칼리버스, 롯데면세점에 3D 실감형 공간 조성",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/24/NA4ATBGRAVFH3NALEADQGJKIAI/",
+   "source": "조선비즈",
+   "sources": [
+    "ZDNet Korea",
+    "조선비즈"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "롯데이노베이트 칼리버스, 롯데면세점에 실감형 3D 미디어 공간 구축",
+     "url": "https://zdnet.co.kr/view/?no=20261224102327",
+     "source": "ZDNet Korea"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612240910_00000705",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-24 12:42"
+  },
+  {
+   "rank": 19,
+   "title": "그림 속 호랑이가 로봇으로…갤럭시코퍼레이션, 로봇동물원 공개",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781880",
+   "source": "매일경제IT",
+   "sources": [
+    "매일경제IT",
+    "머니투데이",
+    "동아일보"
+   ],
+   "outlets": 7,
+   "naverN": 7,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "그림 밖으로 나와 춤추는 아기호랑이…‘로봇동물원’의 모습은 (현장)",
+     "url": "https://n.news.naver.com/mnews/article/020/0003772047",
+     "source": "동아일보"
+    },
+    {
+     "title": "갤럭시코퍼, 아기 호랑이 로봇 '토리' 선보여…\"CES서 4종 추가 공개\"",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459658",
+     "source": "머니투데이"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231500_00000169",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 0,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-23 16:29"
+  },
+  {
+   "rank": 20,
+   "title": "[줌인IT] ‘모두의 AI’ 성공의 조건",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004000",
+   "source": "IT조선",
+   "sources": [
+    "디지털데일리",
+    "ZDNet Korea",
+    "테크M",
+    "IT조선",
+    "아이뉴스24"
+   ],
+   "outlets": 13,
+   "naverN": 13,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "배경훈 부총리 \"모두의 AI 이용자 주말보다 20% 늘었다\"",
+     "url": "https://zdnet.co.kr/view/?no=20261223114028",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "배경훈 “‘모두의 AI’ 이용률 증가추세…주말 잠깐 하락, 이후 20% 상승”",
+     "url": "https://n.news.naver.com/article/138/0002253151",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "모두의AI 직접 써본 배경훈 부총리 “노트북·태블릿 업무 환경 개선해야”",
+     "url": "https://n.news.naver.com/article/138/0002253165",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "배경훈 부총리 \"AI로 업무 생산성 10배 향상⋯장관들도 AX 교육\"",
+     "url": "https://n.news.naver.com/mnews/article/031/0001086477",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "모두의 AI' 이용자 감소에 배경훈 \"예상한 수준...공공서비스에 차별점 둘 것\"",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158642",
+     "source": "테크M"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231110_00000098",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.19,
+   "publishedAt": "2026-12-24 06:00"
+  },
+  {
+   "rank": 21,
+   "title": "\"3년간 배당 매년 20% 이상 늘린다\"...쏘카, 카셰어링 흑자 기반 주주환원 속도",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158641",
+   "source": "테크M",
+   "sources": [
+    "테크M",
+    "디지털데일리"
+   ],
+   "outlets": 11,
+   "naverN": 11,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "쏘카, 첫 배당 이어 매년 주당배당금 20% 인상 추진",
+     "url": "https://n.news.naver.com/article/138/0002253200",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231410_00000179",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.19,
+   "publishedAt": "2026-12-23 14:19"
+  },
+  {
+   "rank": 22,
+   "title": "수사기관 통신기록 조회 27.5% 증가…감청도 늘어",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004080",
+   "source": "IT조선",
+   "sources": [
+    "IT조선",
+    "디지털데일리",
+    "머니투데이"
+   ],
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "상반기 수사기관 통화내역 조회 늘었다…전년比 27.5%↑",
+     "url": "https://n.news.naver.com/article/138/0002253307",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "상반기 통화내역·위치정보 제공 27.5% 증가…국정원은 88% 급증",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459849",
+     "source": "머니투데이"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612240940_00000007",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.13,
+   "publishedAt": "2026-12-24 09:48"
+  },
+  {
+   "rank": 23,
+   "title": "라온시큐어, 양자보안 솔루션 2종 출시...PQC 스캐너 무료 배포",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67288",
+   "source": "디일렉",
+   "sources": [
+    "디일렉",
+    "조선비즈",
+    "IT데일리",
+    "데일리시큐",
+    "머니투데이"
+   ],
+   "outlets": 16,
+   "naverN": 16,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "라온시큐어, 양자내성암호 진단·전환 솔루션 2종 출시",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243906",
+     "source": "IT데일리"
+    },
+    {
+     "title": "아우토크립트, 양자내성암호 적용 차량용 HSM 출시…자동차 보안 양자전환 대응",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210457",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "라온시큐어, 양자내성암호 진단 도구 무료로 푼다…전환 시장 공략",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459205",
+     "source": "머니투데이"
+    },
+    {
+     "title": "라온시큐어, 양자내성암호 진단·전환 솔루션 2종 출시",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/23/NWXBXOEAPND2VDHZO4CPMMBBGE/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612181350_00000472",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-23 10:34"
+  },
+  {
+   "rank": 24,
+   "title": "해외로 향하는 K-OTT, 현지 플랫폼 제휴가 관건",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243928",
+   "source": "IT데일리",
+   "sources": [
+    "연합뉴스IT",
+    "IT데일리",
+    "디지털데일리"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "중국선 현지 OTT, 캐나다선 FAST…\"K-OTT 해외 진출 전략도 달라야\"",
+     "url": "https://n.news.naver.com/article/138/0002253285",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "방미통위 \"中·베트남 OTT 시장, 현지 사업자와 협력 진출해야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224055900017?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612241110_00000133",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-24 14:18"
+  },
+  {
+   "rank": 25,
+   "title": "엔씨 ‘아이온’, 17년 만에 북미 서비스 접는다",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004023",
+   "source": "IT조선",
+   "sources": [
+    "IT조선",
+    "조선비즈",
+    "디지털데일리"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "엔씨, 17년만에 ‘아이온’ 북미 서비스 종료",
+     "url": "https://n.news.naver.com/article/138/0002253135",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "엔씨, 북미서 ‘아이온’ 17년 만에 서비스 종료",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/23/DCQXZLBDFJEN5JMOOP5447AKGQ/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612221830_00001371",
+   "placement": "section",
+   "unconf": {
+    "sources": 1,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-23 11:41"
+  },
+  {
+   "rank": 26,
+   "title": "스마일게이트, 연말 맞이 임직원 프로그램 운영…사옥서 재즈 연주도",
+   "url": "https://n.news.naver.com/article/138/0002253107",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리",
+    "국민일보"
+   ],
+   "outlets": 9,
+   "naverN": 9,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "스마일게이트, 연말 맞아 임직원 정서 돌봄 프로그램 운영",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893062",
+     "source": "국민일보"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231000_00000125",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-23 10:37"
+  },
+  {
+   "rank": 27,
+   "title": "개인정보 위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화 추진",
+   "url": "https://byline.network/?p=9004111222633351",
+   "source": "바이라인네트워크",
+   "sources": [
+    "전자신문",
+    "데일리시큐",
+    "바이라인네트워크"
+   ],
+   "outlets": 7,
+   "naverN": 7,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "KB국민카드, 한부모가정에 생활필수품 지원",
+     "url": "https://www.etnews.com/20261224000144",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612241010_00000006",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-24 13:56"
+  },
+  {
+   "rank": 28,
+   "title": "사람 구하는 AI '",
+   "url": "https://www.yna.co.kr/view/PYH20261224133300013?input=1196m",
+   "source": "연합뉴스IT",
+   "sources": [
+    "디지털타임스",
+    "연합뉴스IT",
+    "전자신문",
+    "뉴스1",
+    "이데일리"
+   ],
+   "outlets": 13,
+   "naverN": 13,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "한강에 '풍덩' 소리 나자 2분 만에 구명튜브…AI 드론 출동한다",
+     "url": "https://n.news.naver.com/mnews/article/421/0009361151",
+     "source": "뉴스1"
+    },
+    {
+     "title": "인천시교육청, ‘읽걷쓰’ AI 국제학술대회 개최...‘처음도 사람, 마지...",
+     "url": "https://www.dt.co.kr/article/12102247?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "풍덩' 소리에 드론이 출동…한강 지키는 피지컬 AI",
+     "url": "https://n.news.naver.com/mnews/article/018/0006430163",
+     "source": "이데일리"
+    },
+    {
+     "title": "[르포] AI가 '풍덩' 소리 감지하고 드론 출동…한강에 뜬 피지컬 AI 구조대",
+     "url": "https://www.etnews.com/20261224000199",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231210_00000034",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4.98,
+   "publishedAt": "2026-12-24 15:37"
+  },
+  {
+   "rank": 29,
+   "title": "구미에 5000억 반도체 파운드리 짓는다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67346",
+   "source": "디일렉",
+   "sources": [
+    "한국경제IT",
+    "디일렉",
+    "매일경제IT"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "반도체 계약학과 서울대도 만든다",
+     "url": "https://www.mk.co.kr/article/12242541",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "경북도 5000억 규모 전력 반도체 파운드리, KEC와 만든다",
+     "url": "https://www.hankyung.com/article/202612238310h",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4.95,
+   "publishedAt": "2026-12-24 09:26"
+  },
+  {
+   "rank": 30,
+   "title": "정부 '6G 비전' 2주 만에…SKT, 싱텔과 '돈 되는 6G' 노린다",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682215",
+   "source": "블로터",
+   "sources": [
+    "IT조선",
+    "조선비즈",
+    "AI타임스",
+    "블로터",
+    "이데일리",
+    "헤럴드경제",
+    "파이낸셜뉴스"
+   ],
+   "outlets": 18,
+   "naverN": 18,
+   "ownN": 7,
+   "members": [
+    {
+     "title": "SKT·싱텔, ‘AI가 운영하는 6G’ 청사진 공개…협력 2029년까지 연장",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218787",
+     "source": "AI타임스"
+    },
+    {
+     "title": "SKT·싱텔, 6G 기술 협력 강화",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003990",
+     "source": "IT조선"
+    },
+    {
+     "title": "SKT·싱텔, 6G 협력 3년 연장…\"AI 기반 네트워크 공동 개발\"",
+     "url": "https://n.news.naver.com/mnews/article/018/0006429714",
+     "source": "이데일리"
+    },
+    {
+     "title": "SKT, 싱텔과 6G 기술 협력 3년 연장… 자율 네트워크 실증·신규 서비스 발굴",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/23/JIFKHMAVNFG6BJ5JHJ3C4C3PMQ/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "\"AI통신망 6G는 업링크 성능 강화가 경쟁력\" SKT, 싱텔과 6G 백서 발간",
+     "url": "https://n.news.naver.com/mnews/article/014/0005623529",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "MOU 연장 합의한 SKT-싱텔, 네트워크·보안·서비스 협력 추진",
+     "url": "https://n.news.naver.com/mnews/article/016/0002740659",
+     "source": "헤럴드경제"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612230850_00002557",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 4.75,
+   "publishedAt": "2026-12-23 15:17"
+  }
+ ]
+}
