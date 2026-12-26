@@ -1,0 +1,903 @@
+{
+ "updated": "2026-12-27 07:11",
+ "window_hours": 36,
+ "articles": [
+  {
+   "rank": 1,
+   "title": "공공 클라우드도 뚫렸다… 네이버 클라우드 “관리자 계정 일부 피해”",
+   "url": "https://www.ddaily.co.kr/page/view/2026122604191235357",
+   "source": "디지털데일리",
+   "sources": [
+    "조선비즈",
+    "테크M",
+    "매일경제IT",
+    "한국경제IT",
+    "연합뉴스IT",
+    "전자신문",
+    "ZDNet Korea",
+    "IT조선",
+    "디지털데일리",
+    "IT데일리",
+    "한국경제TV",
+    "kbc광주방송",
+    "아시아경제",
+    "머니투데이",
+    "노컷뉴스",
+    "대구MBC",
+    "MBC",
+    "시대신문",
+    "뉴스1",
+    "서울경제",
+    "AI타임스",
+    "데일리시큐"
+   ],
+   "outlets": 29,
+   "naverN": 29,
+   "ownN": 22,
+   "members": [
+    {
+     "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+     "source": "AI타임스"
+    },
+    {
+     "title": "네이버클라우드, 공공기관 서비스 해킹…고객사 ‘이메일·전화번호’ 유출",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243964",
+     "source": "IT데일리"
+    },
+    {
+     "title": "네이버클라우드 해킹…고객사 관리자 정보 유출",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004208",
+     "source": "IT조선"
+    },
+    {
+     "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "url": "https://n.news.naver.com/mnews/article/214/0001544492",
+     "source": "MBC"
+    },
+    {
+     "title": "네이버클라우드, 일부 고객사 관리자 연락처 유출…전 고객 긴급 보안 조치",
+     "url": "https://zdnet.co.kr/view/?no=20261225210458",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
+     "url": "https://zdnet.co.kr/view/?no=20261225215652",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+     "url": "https://zdnet.co.kr/view/?no=20261225205751",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+     "url": "https://n.news.naver.com/mnews/article/660/0000124453",
+     "source": "kbc광주방송"
+    },
+    {
+     "title": "네이버클라우드, 공공기관용 서비스 관리자 정보 유출 사고",
+     "url": "https://n.news.naver.com/mnews/article/079/0004224023",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출",
+     "url": "https://n.news.naver.com/mnews/article/421/0009365443",
+     "source": "뉴스1"
+    },
+    {
+     "title": "국내 최대 '네이버 클라우드' 고객사 관리자 정보 유출",
+     "url": "https://n.news.naver.com/mnews/article/657/0000059035",
+     "source": "대구MBC"
+    },
+    {
+     "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
+     "source": "데일리시큐"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612251950_00000864",
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 5,
+    "items": 19,
+    "applied": false
+   },
+   "vs": 6.45,
+   "publishedAt": "2026-12-26 04:20"
+  },
+  {
+   "rank": 2,
+   "title": "[현장+] \"별풍선 넘어 AI\"…미래 그린 SOOP, 120억 청사진 공개",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682465",
+   "source": "블로터",
+   "sources": [
+    "블로터",
+    "연합뉴스IT",
+    "테크M",
+    "서울경제",
+    "데일리안"
+   ],
+   "outlets": 11,
+   "naverN": 11,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "SOOP, 내년 콘텐츠·이벤트 지원에 120억 투입…AI·멀티뷰로 플랫폼 개편",
+     "url": "https://n.news.naver.com/mnews/article/119/0003170800",
+     "source": "데일리안"
+    },
+    {
+     "title": "별풍선 쏘면 로봇이 춤춘다…SOOP, AI 매니저 ‘수퍼스’ 첫 공개",
+     "url": "https://n.news.naver.com/mnews/article/011/0004696726",
+     "source": "서울경제"
+    },
+    {
+     "title": "별풍선 터지면 춤추는 로봇…SOOP, 피지컬 AI 로 방송 돕는다",
+     "url": "https://www.yna.co.kr/view/AKR20261226045600017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "10년 전 접었던 로봇의 꿈 다시 꺼낸 서수길…SOOP, 피지컬 AI로 방송 혁신 나선다",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158694",
+     "source": "테크M"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612241430_00000126",
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.5,
+   "publishedAt": "2026-12-26 20:48"
+  },
+  {
+   "rank": 3,
+   "title": "키스하고 질투하고 사랑에 빠진 AI…오픈AI 에이전트들의 기묘한 결혼식",
+   "url": "https://www.dt.co.kr/article/12102405?ref=naver",
+   "source": "디지털타임스",
+   "sources": [
+    "연합뉴스IT",
+    "디지털타임스",
+    "kbc광주방송",
+    "매일경제IT"
+   ],
+   "outlets": 27,
+   "naverN": 27,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "키스하고 질투하고, 오픈AI 에이전트들 기이한 결혼식...연구진도 놀란 돌발행동",
+     "url": "https://n.news.naver.com/mnews/article/660/0000124454",
+     "source": "kbc광주방송"
+    },
+    {
+     "title": "반도체 개발하랬더니 키스하고 사랑 나누고…합동결혼식까지 올린 AI",
+     "url": "https://www.mk.co.kr/article/12243073",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "반도체 만들라고 AI들 모았더니...연애하고 키스하고 합동결혼식까지",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238341",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+     "url": "https://www.yna.co.kr/view/AKR20261225063000009?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612241550_00000994",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-25 22:11"
+  },
+  {
+   "rank": 4,
+   "title": "이 대통령 “핵잠 건조절차 이미 시작…강력한 자력방위 시대열것”",
+   "url": "https://www.mk.co.kr/article/12243187",
+   "source": "매일경제IT",
+   "sources": [
+    "연합뉴스IT",
+    "디지털데일리",
+    "매일경제IT"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "李 대통령 \"핵잠 건조 절차 이미 시작…독자 기술로 건조 가능\"",
+     "url": "https://n.news.naver.com/article/138/0002253373",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "李대통령 \"핵잠 건조절차 이미 시작…강력한 자력방위 시대열것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226031200001?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4.72,
+   "publishedAt": "2026-12-26 14:56"
+  },
+  {
+   "rank": 5,
+   "title": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67409",
+   "source": "디일렉",
+   "sources": [
+    "디일렉",
+    "데일리시큐"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+     "source": "데일리시큐"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 4.25,
+   "publishedAt": "2026-12-26 01:39"
+  },
+  {
+   "rank": 6,
+   "title": "[ 게임 위드인] 신작 쏟아지는 2027년, K 게임 전환점 될까",
+   "url": "https://www.yna.co.kr/view/AKR20261222163300017?input=1195m",
+   "source": "연합뉴스IT",
+   "sources": [
+    "연합뉴스IT",
+    "매경이코노미"
+   ],
+   "outlets": 5,
+   "naverN": 5,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "게임 이용률 첫 50%선 붕괴…‘보는 게임’은 인기",
+     "url": "https://n.news.naver.com/mnews/article/024/0000110606",
+     "source": "매경이코노미"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612252310_00000450",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 4,
+   "publishedAt": "2026-12-26 11:00"
+  },
+  {
+   "rank": 7,
+   "title": "[이호연의 D톡스] ‘경제수도 서울’의 선택적 잣대 논란",
+   "url": "https://n.news.naver.com/article/138/0002253364",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 3.22,
+   "publishedAt": "2026-12-26 09:37"
+  },
+  {
+   "rank": 8,
+   "title": "골드만삭스, 티맵모빌리티 지분 81.5% 6000억원에 인수",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67408",
+   "source": "디일렉",
+   "sources": [
+    "디일렉"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 3.22,
+   "publishedAt": "2026-12-26 09:13"
+  },
+  {
+   "rank": 9,
+   "title": "北 해커, 美 AI 총동원…얼굴 훔쳐 5300억 털어",
+   "url": "https://www.dt.co.kr/article/12102460?ref=naver",
+   "source": "디지털타임스",
+   "sources": [
+    "매일경제IT",
+    "연합뉴스IT",
+    "한국경제IT",
+    "디지털타임스"
+   ],
+   "outlets": 4,
+   "naverN": 0,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "북한 해커들, 얼굴 훔쳐 가상화폐 탈취…미국 AI 서비스 총동원",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238387",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "AI 로 얼굴 훔친 北 해커들…4억달러 가상화폐 탈취",
+     "url": "https://www.mk.co.kr/article/12243206",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "얼굴 훔치는 北해커들… AI 로 영상통화 유도해 가상화폐 탈취",
+     "url": "https://www.yna.co.kr/view/AKR20261226038100009?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "[속보]북한 해커들, AI 로 얼굴 훔쳐…4억달러 가상화폐 탈취",
+     "url": "https://magazine.hankyung.com/business/article/202612263203b",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 1,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 3.2,
+   "publishedAt": "2026-12-27 06:00"
+  },
+  {
+   "rank": 10,
+   "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+   "url": "https://www.etnews.com/20261226000046",
+   "source": "전자신문",
+   "sources": [
+    "연합뉴스IT",
+    "매일경제IT",
+    "전자신문"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "NYT \"미 칩수출통제법, 중국과의 AI 격차 2개월 더 벌릴 것\"",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238366",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226003800071?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 3.1,
+   "publishedAt": "2026-12-26 16:43"
+  },
+  {
+   "rank": 11,
+   "title": "스트리머에 돈 더 쓰는 SOOP…최영우 \"내년 콘텐츠 제작 지원금 25% 확대\"",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158695",
+   "source": "테크M",
+   "sources": [
+    "연합뉴스IT",
+    "테크M"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226048600017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
+     "url": "https://n.news.naver.com/mnews/article/001/0016521082",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 2.9,
+   "publishedAt": "2026-12-27 04:41"
+  },
+  {
+   "rank": 12,
+   "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-26 18:38"
+  },
+  {
+   "rank": 13,
+   "title": "[2026 연말특집] 매출보다 이익, 창업부터 출구전략까지…2027년 사장님들의 달라진 생존법",
+   "url": "https://www.venturesquare.net/1140147/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-26 17:00"
+  },
+  {
+   "rank": 14,
+   "title": "만지면 응답하는 스마트반지 나왔다…\"화면 없이 조작\"",
+   "url": "https://zdnet.co.kr/view/?no=20261225164053",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-26 10:36"
+  },
+  {
+   "rank": 15,
+   "title": "네 면이 다 둥글다…아이폰20 프로 사면 곡면 유리 유출",
+   "url": "https://zdnet.co.kr/view/?no=20261226071446",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-26 09:32"
+  },
+  {
+   "rank": 16,
+   "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
+   "url": "https://zdnet.co.kr/view/?no=20261226071047",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-26 08:57"
+  },
+  {
+   "rank": 17,
+   "title": "이통 3사, 연말연시 로밍·문화생활 혜택 확대",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004104",
+   "source": "IT조선",
+   "sources": [
+    "IT조선"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-hero",
+   "unconf": {
+    "sources": 1,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.8,
+   "publishedAt": "2026-12-26 07:00"
+  },
+  {
+   "rank": 18,
+   "title": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 '맑음'",
+   "url": "https://www.ddaily.co.kr/page/view/2026122417124306917",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 2.53,
+   "publishedAt": "2026-12-26 10:01"
+  },
+  {
+   "rank": 19,
+   "title": "[깐깐해진 IT보험 ㊦] \"해킹, 남 일 아니다\" 보험 드는 기업들…보험사...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122413185510747",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 2.53,
+   "publishedAt": "2026-12-26 06:01"
+  },
+  {
+   "rank": 20,
+   "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 20:33"
+  },
+  {
+   "rank": 21,
+   "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 1,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 19:58"
+  },
+  {
+   "rank": 22,
+   "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+   "source": "AI타임스",
+   "sources": [
+    "AI타임스"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 19:22"
+  },
+  {
+   "rank": 23,
+   "title": "대한항공, 아시아나IDT 지분 76.22% 승계…최대주주 변경",
+   "url": "https://zdnet.co.kr/view/?no=20261226142110",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 17:55"
+  },
+  {
+   "rank": 24,
+   "title": "[2026 제약 결산] ‘약국도 박리다매'… 창고형 약국이 뒤흔든 의약품 유통시장",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004085",
+   "source": "IT조선",
+   "sources": [
+    "IT조선"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 1,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 08:00"
+  },
+  {
+   "rank": 25,
+   "title": "[AI 대격변 2026] 에이전틱 AI가 바꾼 인프라 지형…CPU의 재부상",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003850",
+   "source": "IT조선",
+   "sources": [
+    "IT조선"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 06:00"
+  },
+  {
+   "rank": 26,
+   "title": "[아듀 2026] 게임사, 'IP 확장'해 팬덤 지킨다… 영상·공간·음악 접점 확대",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004129",
+   "source": "IT조선",
+   "sources": [
+    "IT조선"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-26 05:00"
+  },
+  {
+   "rank": 27,
+   "title": "발열부터 방전 소리까지 감지…하이크비전, AI 데이터센터 화재 예방 솔루션 공개",
+   "url": "https://www.venturesquare.net/1140156/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-25 23:20"
+  },
+  {
+   "rank": 28,
+   "title": "위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적…AI 물류 운영체제로 사업 확장",
+   "url": "https://www.venturesquare.net/1140157/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-25 23:17"
+  },
+  {
+   "rank": 29,
+   "title": "챗GPT·클로드에 송금 부탁한다…헤일로, AI 에이전트 연동 송금 앱 내년 1월 출시 추진",
+   "url": "https://www.venturesquare.net/1140142/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 2.2,
+   "publishedAt": "2026-12-25 23:11"
+  },
+  {
+   "rank": 30,
+   "title": "李대통령 \"외국 AI 에 목숨줄 맡길 수 없어\"⋯ AI 교육비 지급 구상",
+   "url": "http://www.inews24.com/view/9992158",
+   "source": "아이뉴스24",
+   "sources": [
+    "아이뉴스24"
+   ],
+   "outlets": 1,
+   "naverN": 0,
+   "ownN": 1,
+   "members": [],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "hero",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 1.98,
+   "publishedAt": "2026-12-26 16:33"
+  }
+ ]
+}
