@@ -1,88 +1,65 @@
 {
- "updated": "2026-12-27 18:06",
+ "updated": "2026-12-28 07:08",
  "window_hours": 36,
  "articles": [
   {
    "rank": 1,
-   "title": "SK하이닉스, HBM4E 조기 양산… 전력 효율 20% 개선",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004218",
-   "source": "IT조선",
+   "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67414",
+   "source": "디일렉",
    "sources": [
-    "조선비즈",
-    "전자신문",
-    "블로터",
-    "테크M",
-    "ZDNet Korea",
-    "IT조선",
-    "IT데일리",
-    "디지털데일리",
-    "매일경제IT",
     "한국경제IT",
-    "디일렉"
+    "ZDNet Korea",
+    "디지털데일리",
+    "IT조선",
+    "데일리시큐",
+    "디일렉",
+    "연합뉴스IT",
+    "바이라인네트워크"
    ],
-   "outlets": 11,
+   "outlets": 8,
    "naverN": 0,
-   "ownN": 11,
+   "ownN": 8,
    "members": [
     {
-     "title": "SK하이닉스, 7세대 HBM ‘HBM4E’ 양산 개시…AI 메모리 시장 선점 나서",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243974",
-     "source": "IT데일리"
+     "title": "오리온 협력사 포털 해킹… 개인정보 2440건 유출",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004226",
+     "source": "IT조선"
     },
     {
-     "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
-     "url": "https://zdnet.co.kr/view/?no=20261227085913",
+     "title": "오리온, 외부 공격에 개인정보 2440건 유출…주민번호 포함",
+     "url": "https://zdnet.co.kr/view/?no=20261227090927",
      "source": "ZDNet Korea"
     },
     {
-     "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
-     "url": "https://www.thelec.kr/news/articleView.html?idxno=67410",
-     "source": "디일렉"
+     "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+     "source": "데일리시큐"
     },
     {
-     "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
-     "url": "https://n.news.naver.com/article/138/0002253394",
+     "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "오리온 협력사 포털 해킹 피해…개인정보 2440건 유출",
+     "url": "https://n.news.naver.com/article/138/0002253397",
      "source": "디지털데일리"
     },
     {
-     "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
-     "url": "https://www.ddaily.co.kr/page/view/2026122710265455869",
-     "source": "디지털데일리"
+     "title": "연세대 두 달 만에 또 해킹, 주민등록번호·계좌번호 유출",
+     "url": "https://byline.network/?p=9004111222633454",
+     "source": "바이라인네트워크"
     },
     {
-     "title": "SK하이닉스, 7세대 'HBM4E' 개발 완료…8단 최초 양산 개시",
-     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238444",
-     "source": "매일경제IT"
+     "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
+     "url": "https://www.yna.co.kr/view/AKR20261227055200001?input=1195m",
+     "source": "연합뉴스IT"
     },
     {
-     "title": "[속보] SK하이닉스, ‘세계 최초’ 7세대 ‘HBM4E’ 양산…차세대 주도권...",
-     "url": "https://www.mk.co.kr/article/12243487",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "“HBM4E 8단 세계 첫 양산 시작”… SK하이닉스, AI 메모리 승부수",
-     "url": "https://www.mk.co.kr/article/12243465",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "하이닉스 HBM4E 승부수… 12단 대신 8단 '조기 양산'",
-     "url": "https://www.mk.co.kr/article/12243742",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=682466",
-     "source": "블로터"
-    },
-    {
-     "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
-     "url": "https://www.etnews.com/20261227000005",
-     "source": "전자신문"
-    },
-    {
-     "title": "SK하이닉스, 7세대 HBM4E 조기 양산 돌입",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/27/OOF6JLCCXFGH3HYHH4JM2KWBYI/",
-     "source": "조선비즈"
+     "title": "오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
+     "url": "https://www.hankyung.com/article/2026122737087",
+     "source": "한국경제IT"
     }
    ],
    "scoop": null,
@@ -90,14 +67,112 @@
    "placement": "home-hero",
    "unconf": {
     "sources": 0,
-    "items": 16,
+    "items": 9,
     "applied": false
    },
-   "vs": 7,
-   "publishedAt": "2026-12-27 10:41"
+   "vs": 7.6,
+   "publishedAt": "2026-12-27 19:59"
   },
   {
    "rank": 2,
+   "title": "[ AI 보안정책진단 ②] 운영 맡겨도 남는 기관 책임…공공 클라우드 보안...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122523172948745",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리",
+    "조선비즈",
+    "아이뉴스24",
+    "한국경제IT",
+    "서울경제",
+    "강원도민일보",
+    "SBS",
+    "한국일보",
+    "MBC",
+    "디지털타임스",
+    "블로터",
+    "데일리시큐",
+    "뉴스1",
+    "동아일보",
+    "이데일리"
+   ],
+   "outlets": 29,
+   "naverN": 29,
+   "ownN": 15,
+   "members": [
+    {
+     "title": "네이버클라우드 해킹에 공공 200여곳 영향‥해커 형사고소 추진",
+     "url": "https://n.news.naver.com/mnews/article/214/0001544636",
+     "source": "MBC"
+    },
+    {
+     "title": "네이버클라우드 해킹에 공공 200여 곳 영향…해커 형사고소 추진",
+     "url": "https://n.news.naver.com/mnews/article/055/0001413402",
+     "source": "SBS"
+    },
+    {
+     "title": "네이버클라우드 침해사고 고객사 200여곳 영향…외부 공격자 형사고소",
+     "url": "https://n.news.naver.com/mnews/article/654/0000219154",
+     "source": "강원도민일보"
+    },
+    {
+     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권…일부 계정정보 유출",
+     "url": "https://n.news.naver.com/mnews/article/421/0009366452",
+     "source": "뉴스1"
+    },
+    {
+     "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권…이메일·전화번호 유출",
+     "url": "https://n.news.naver.com/mnews/article/020/0003772687",
+     "source": "동아일보"
+    },
+    {
+     "title": "네이버 클라우드도 뚫렸다… 공공 고객사 200여곳 정보유출 사정권",
+     "url": "https://www.dt.co.kr/article/12102548?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "네이버클라우드, 공공 클라우드서 침해사고…고객사 200여곳 계정 영향",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682469",
+     "source": "블로터"
+    },
+    {
+     "title": "네이버클라우드 해킹에 고객사 200여 곳 영향…공격자 형사고소",
+     "url": "https://n.news.naver.com/mnews/article/011/0004696825",
+     "source": "서울경제"
+    },
+    {
+     "title": "네이버클라우드 해킹에 공공기관 200여곳 영향…해커 고소 방침",
+     "url": "http://www.inews24.com/view/9992251",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "해킹 위협 고조에…삼성SDS, 보안 특화 서비스 확대",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431218",
+     "source": "이데일리"
+    },
+    {
+     "title": "네이버클라우드 해킹 영향권 200여곳…28일부터 세부 조사",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431226",
+     "source": "이데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612251950_00000864",
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 8,
+    "applied": false
+   },
+   "vs": 6.45,
+   "publishedAt": "2026-12-27 06:00"
+  },
+  {
+   "rank": 3,
    "title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
    "url": "https://zdnet.co.kr/view/?no=20261227095303",
    "source": "ZDNet Korea",
@@ -145,90 +220,166 @@
    "publishedAt": "2026-12-27 10:00"
   },
   {
-   "rank": 3,
-   "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
-   "url": "https://zdnet.co.kr/view/?no=20261226071047",
-   "source": "ZDNet Korea",
-   "sources": [
-    "ZDNet Korea",
-    "디지털데일리",
-    "아이뉴스24"
-   ],
-   "outlets": 4,
-   "naverN": 4,
-   "ownN": 3,
-   "members": [
-    {
-     "title": "ESS가 떠받친 K-배터리 실적…다가온 국산 LFP 판도 확대 [위클리배터리]",
-     "url": "https://n.news.naver.com/article/138/0002253400",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "ESS가 떠받친 K-배터리 실적…다가온 국산 LFP 판도 확대 [위클리배터리...",
-     "url": "https://www.ddaily.co.kr/page/view/2026122622504348856",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "전기차도 추위를 탄다?⋯冬 배터리가 힘을 못 쓰는 이유[아이! 지식공장]",
-     "url": "https://n.news.naver.com/mnews/article/031/0001087215",
-     "source": "아이뉴스24"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202612270540_00000613",
-   "placement": "hero",
-   "unconf": {
-    "sources": 0,
-    "items": 3,
-    "applied": false
-   },
-   "vs": 6.2,
-   "publishedAt": "2026-12-26 08:57"
-  },
-  {
    "rank": 4,
-   "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
-   "source": "IT조선",
+   "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218902",
+   "source": "AI타임스",
    "sources": [
+    "조선비즈",
     "전자신문",
-    "IT조선"
+    "블로터",
+    "테크M",
+    "ZDNet Korea",
+    "IT조선",
+    "IT데일리",
+    "디지털데일리",
+    "매일경제IT",
+    "한국경제IT",
+    "디일렉",
+    "AI타임스",
+    "연합뉴스IT"
    ],
-   "outlets": 6,
-   "naverN": 6,
-   "ownN": 2,
+   "outlets": 13,
+   "naverN": 0,
+   "ownN": 13,
    "members": [
     {
-     "title": "[ET시선]피지컬 AI 원년에 부쳐",
-     "url": "https://www.etnews.com/20261224000014",
-     "source": "전자신문"
+     "title": "SK하이닉스, 7세대 HBM ‘HBM4E’ 양산 개시…AI 메모리 시장 선점 나서",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243974",
+     "source": "IT데일리"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 조기 양산… 전력 효율 20% 개선",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004218",
+     "source": "IT조선"
+    },
+    {
+     "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
+     "url": "https://zdnet.co.kr/view/?no=20261227085913",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+     "source": "디일렉"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
+     "url": "https://n.news.naver.com/article/138/0002253394",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 8단 개발완료…조기 양산 돌입 [반도체레이다]",
+     "url": "https://www.ddaily.co.kr/page/view/2026122710265455869",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "SK하이닉스, 7세대 'HBM4E' 개발 완료…8단 최초 양산 개시",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238444",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "[속보] SK하이닉스, ‘세계 최초’ 7세대 ‘HBM4E’ 양산…차세대 주도권...",
+     "url": "https://www.mk.co.kr/article/12243487",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "“HBM4E 8단 세계 첫 양산 시작”… SK하이닉스, AI 메모리 승부수",
+     "url": "https://www.mk.co.kr/article/12243465",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "하이닉스 HBM4E 승부수… 12단 대신 8단 '조기 양산'",
+     "url": "https://www.mk.co.kr/article/12243742",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682466",
+     "source": "블로터"
+    },
+    {
+     "title": "[그래픽] SK하이닉스 HBM4E 8단 양산",
+     "url": "https://www.yna.co.kr/view/GYH20261227000700044?input=1363m",
+     "source": "연합뉴스IT"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202612270910_00000037",
+   "naverCluster": null,
    "placement": "home-featured",
    "unconf": {
     "sources": 0,
-    "items": 2,
+    "items": 18,
     "applied": false
    },
    "vs": 6,
-   "publishedAt": "2026-12-27 06:00"
+   "publishedAt": "2026-12-27 16:05"
   },
   {
    "rank": 5,
+   "title": "토스, 임직원 4507명 정보 유출…공격 종료 7시간 뒤에야 파악",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67411",
+   "source": "디일렉",
+   "sources": [
+    "전자신문",
+    "디일렉",
+    "한국경제IT",
+    "바이라인네트워크",
+    "아이뉴스24"
+   ],
+   "outlets": 5,
+   "naverN": 0,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "토스·제휴사 임직원 4507명 개인정보 유출…보안업체 해킹 여파",
+     "url": "https://byline.network/?p=9004111222633451",
+     "source": "바이라인네트워크"
+    },
+    {
+     "title": "[속보] 토스, 임직원 개인정보 유출⋯외부 보안업체 해킹 여파",
+     "url": "http://www.inews24.com/view/9992294",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "토스, 외부 보안업체 해킹에 임직원 4507명 개인정보 유출",
+     "url": "https://www.etnews.com/20261227000138",
+     "source": "전자신문"
+    },
+    {
+     "title": "삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출",
+     "url": "https://www.hankyung.com/article/2026122743177",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.65,
+   "publishedAt": "2026-12-27 19:44"
+  },
+  {
+   "rank": 6,
    "title": "김지훈 LG헬로비전 CEO, 내년 현장 중심 경영·AX 강화",
    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004121",
    "source": "IT조선",
    "sources": [
     "ZDNet Korea",
+    "머니투데이",
     "IT조선",
     "디지털데일리",
+    "아시아경제",
+    "파이낸셜뉴스",
     "서울경제"
    ],
    "outlets": 17,
    "naverN": 17,
-   "ownN": 4,
+   "ownN": 7,
    "members": [
     {
      "title": "김지훈 LG헬로비전 대표 \"현장에 권한을, 구성원에게 AI를”",
@@ -241,9 +392,24 @@
      "source": "디지털데일리"
     },
     {
+     "title": "김지훈 LG헬로비전 대표 \"현장에 권한, 구성원에 AI\"…AX 경영 본격화",
+     "url": "https://n.news.naver.com/mnews/article/008/0005460477",
+     "source": "머니투데이"
+    },
+    {
      "title": "취임 ‘한 달’ 김지훈 LG헬로비전 대표 “전사 AX 혁신 직접 챙길 것”",
      "url": "https://n.news.naver.com/mnews/article/011/0004696796",
      "source": "서울경제"
+    },
+    {
+     "title": "김지훈 LG헬로비전 CEO \"현장·AX 경영으로 실행력 높인다\"",
+     "url": "https://n.news.naver.com/mnews/article/277/0005861223",
+     "source": "아시아경제"
+    },
+    {
+     "title": "김지훈 LG헬로비전 CEO \"현장 중심·AX경영으로 새 먹거리 찾는다\"",
+     "url": "https://n.news.naver.com/mnews/article/014/0005624932",
+     "source": "파이낸셜뉴스"
     }
    ],
    "scoop": null,
@@ -258,14 +424,89 @@
    "publishedAt": "2026-12-27 11:00"
   },
   {
-   "rank": 6,
-   "title": "봉준, ‘2026 SOOP 스트리머 대상’ 수상…‘무정촌’은 콘텐츠 대상",
-   "url": "https://zdnet.co.kr/view/?no=20261227084916",
+   "rank": 7,
+   "title": "국민 주문에 달라진 ‘모두의 AI’...전화·길찾기 불편 고쳤다",
+   "url": "https://zdnet.co.kr/view/?no=20261227184147",
+   "source": "ZDNet Korea",
+   "sources": [
+    "조선비즈",
+    "이데일리",
+    "전자신문",
+    "연합뉴스IT",
+    "한국경제IT",
+    "KBS",
+    "ZDNet Korea",
+    "파이낸셜뉴스",
+    "부산일보"
+   ],
+   "outlets": 23,
+   "naverN": 23,
+   "ownN": 9,
+   "members": [
+    {
+     "title": "50m 거리 세차장 걸어가라던 ‘모두의 AI’…“오류 개선”",
+     "url": "https://n.news.naver.com/mnews/article/056/0012320903",
+     "source": "KBS"
+    },
+    {
+     "title": "“세차는 걸어서 가세요” 모두의 AI 엉뚱한 답변 줄인다…AI에 추가학습",
+     "url": "https://n.news.naver.com/mnews/article/082/0001413658",
+     "source": "부산일보"
+    },
+    {
+     "title": "세차장에 걸어가라던 '모두의 AI '…답변 오류 개선 나서",
+     "url": "https://www.yna.co.kr/view/AKR20261227046500017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "오답 줄이고 KTX 예매 확대…정부 '모두의 AI' 고도화(종합)",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431305",
+     "source": "이데일리"
+    },
+    {
+     "title": "오답 줄이고 KTX 예매 확대…정부 '모두의 AI' 고도화",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431270",
+     "source": "이데일리"
+    },
+    {
+     "title": "모두의 AI' 서비스 개선 속도…답변 정확도 높이고 KTX 예매 지원",
+     "url": "https://www.etnews.com/20261227000134",
+     "source": "전자신문"
+    },
+    {
+     "title": "정부, 엉뚱한 답변 내놓던 ‘모두의 AI’ 고도화… KTX 예매·전화 대행도 강화",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/27/C4QQC6QBIRAJFBOT4VMNTJAY7A/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "모두의AI' 답변 오류 줄이고 생활밀착 기능 강화…고도화 속도",
+     "url": "https://n.news.naver.com/mnews/article/014/0005624965",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "\"세차장 갈 때 걸어가라\"던 모두의AI…황당 오류 손본다",
+     "url": "https://www.hankyung.com/article/2026122742747",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612271610_00000001",
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.5,
+   "publishedAt": "2026-12-27 18:41"
+  },
+  {
+   "rank": 8,
+   "title": "SOOP, AI가 스트리머 방송 분석하고 기획까지…플랫폼 전면 개편",
+   "url": "https://zdnet.co.kr/view/?no=20261227095126",
    "source": "ZDNet Korea",
    "sources": [
     "블로터",
-    "연합뉴스IT",
-    "테크M",
     "조선비즈",
     "전자신문",
     "ZDNet Korea",
@@ -275,11 +516,11 @@
    ],
    "outlets": 16,
    "naverN": 16,
-   "ownN": 9,
+   "ownN": 7,
    "members": [
     {
-     "title": "SOOP, AI가 스트리머 방송 분석하고 기획까지…플랫폼 전면 개편",
-     "url": "https://zdnet.co.kr/view/?no=20261227095126",
+     "title": "봉준, ‘2026 SOOP 스트리머 대상’ 수상…‘무정촌’은 콘텐츠 대상",
+     "url": "https://zdnet.co.kr/view/?no=20261227084916",
      "source": "ZDNet Korea"
     },
     {
@@ -303,11 +544,6 @@
      "source": "아이뉴스24"
     },
     {
-     "title": "별풍선 터지면 춤추는 로봇…SOOP, 피지컬 AI 로 방송 돕는다",
-     "url": "https://www.yna.co.kr/view/AKR20261226045600017?input=1195m",
-     "source": "연합뉴스IT"
-    },
-    {
      "title": "SOOP, 내년 플랫폼 전면 개편…스트리머 지원 강화",
      "url": "https://www.etnews.com/20261227000022",
      "source": "전자신문"
@@ -316,11 +552,6 @@
      "title": "SOOP “내년 스트리머 지원에 120억원 투입”… 네이버 치지직에 맞불",
      "url": "https://biz.chosun.com/it-science/ict/2026/12/27/J6SINOJPEZHM7JVHYFGVV6RGNE/",
      "source": "조선비즈"
-    },
-    {
-     "title": "10년 전 접었던 로봇의 꿈 다시 꺼낸 서수길…SOOP, 피지컬 AI로 방송 혁신 나선다",
-     "url": "https://www.techm.kr/news/articleView.html?idxno=158694",
-     "source": "테크M"
     }
    ],
    "scoop": null,
@@ -328,178 +559,47 @@
    "placement": "ranking",
    "unconf": {
     "sources": 0,
-    "items": 7,
+    "items": 5,
     "applied": false
    },
    "vs": 5.5,
-   "publishedAt": "2026-12-27 08:57"
+   "publishedAt": "2026-12-27 09:53"
   },
   {
-   "rank": 7,
-   "title": "네이버클라우드 해킹…공공 200여곳 영향",
-   "url": "https://www.hankyung.com/article/2026122741081",
-   "source": "한국경제IT",
+   "rank": 9,
+   "title": "연세대 두 달 만에 또 해킹… 주민번호·계좌번호까지 유출",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004224",
+   "source": "IT조선",
    "sources": [
-    "데일리시큐",
-    "한국경제IT",
-    "IT조선",
     "IT데일리",
-    "대구MBC",
-    "시대신문",
-    "MBC",
-    "뉴스1",
-    "조선비즈",
-    "아이뉴스24",
-    "디지털타임스",
-    "블로터"
+    "IT조선",
+    "아이뉴스24"
    ],
-   "outlets": 29,
-   "naverN": 29,
-   "ownN": 12,
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
    "members": [
     {
-     "title": "네이버클라우드, 공공기관 서비스 해킹…고객사 ‘이메일·전화번호’ 유출",
-     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243964",
+     "title": "오리온 상생협력포털 해킹…주민번호·여권번호·계좌번호까지 유출",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243976",
      "source": "IT데일리"
     },
     {
-     "title": "연세대 두 달 만에 또 해킹… 주민번호·계좌번호까지 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004224",
-     "source": "IT조선"
-    },
-    {
-     "title": "토스, 美 보안업체 해킹에 불똥… 임직원 4500여명 정보 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004227",
-     "source": "IT조선"
-    },
-    {
-     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
-     "url": "https://n.news.naver.com/mnews/article/214/0001544524",
-     "source": "MBC"
-    },
-    {
-     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권…일부 계정정보 유출",
-     "url": "https://n.news.naver.com/mnews/article/421/0009366452",
-     "source": "뉴스1"
-    },
-    {
-     "title": "국내 최대 '네이버 클라우드' 고객사 관리자 정보 유출",
-     "url": "https://n.news.naver.com/mnews/article/657/0000059035",
-     "source": "대구MBC"
-    },
-    {
-     "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여 곳 LMS 구축, 기간계 클라우드 보안 실태 조사 시급",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210499",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
-     "source": "데일리시큐"
-    },
-    {
-     "title": "네이버 클라우드도 뚫렸다… 공공 고객사 200여곳 정보유출 사정권",
-     "url": "https://www.dt.co.kr/article/12102548?ref=naver",
-     "source": "디지털타임스"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202612251950_00000864",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
-    "items": 16,
-    "applied": false
-   },
-   "vs": 5.2,
-   "publishedAt": "2026-12-27 17:18"
-  },
-  {
-   "rank": 8,
-   "title": "오리온, 외부 공격에 개인정보 2440건 유출…주민번호 포함",
-   "url": "https://zdnet.co.kr/view/?no=20261227090927",
-   "source": "ZDNet Korea",
-   "sources": [
-    "한국경제IT",
-    "ZDNet Korea",
-    "디지털데일리",
-    "IT조선"
-   ],
-   "outlets": 4,
-   "naverN": 0,
-   "ownN": 4,
-   "members": [
-    {
-     "title": "오리온 협력사 포털 해킹… 개인정보 2440건 유출",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004226",
-     "source": "IT조선"
-    },
-    {
-     "title": "오리온 협력사 포털 해킹 피해…개인정보 2440건 유출",
-     "url": "https://n.news.naver.com/article/138/0002253397",
-     "source": "디지털데일리"
-    },
-    {
-     "title": "오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
-     "url": "https://www.hankyung.com/article/2026122737087",
-     "source": "한국경제IT"
+     "title": "연세대, 두 달 만에 또 해킹⋯이번엔 주민번호·계좌번호까지 유출",
+     "url": "http://www.inews24.com/view/9992267",
+     "source": "아이뉴스24"
     }
    ],
    "scoop": null,
    "naverCluster": null,
-   "placement": "featured",
+   "placement": "home-hero",
    "unconf": {
     "sources": 0,
-    "items": 4,
+    "items": 3,
     "applied": false
    },
-   "vs": 5.2,
-   "publishedAt": "2026-12-27 09:19"
-  },
-  {
-   "rank": 9,
-   "title": "반도체 만들라고 AI들 모았더니...연애하고 키스하고 합동결혼식까지",
-   "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238341",
-   "source": "매일경제IT",
-   "sources": [
-    "매일경제IT",
-    "kbc광주방송"
-   ],
-   "outlets": 27,
-   "naverN": 27,
-   "ownN": 2,
-   "members": [
-    {
-     "title": "키스하고 질투하고, 오픈AI 에이전트들 기이한 결혼식...연구진도 놀란 돌발행동",
-     "url": "https://n.news.naver.com/mnews/article/660/0000124454",
-     "source": "kbc광주방송"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": "c_202612241550_00000994",
-   "placement": "section",
-   "unconf": {
-    "sources": 0,
-    "items": 1,
-    "applied": false
-   },
-   "vs": 5.1,
-   "publishedAt": "2026-12-26 10:14"
+   "vs": 5.5,
+   "publishedAt": "2026-12-27 13:12"
   },
   {
    "rank": 10,
@@ -533,129 +633,122 @@
   },
   {
    "rank": 11,
-   "title": "모두의 AI' 서비스 개선 속도…답변 정확도 높이고 KTX 예매 지원",
-   "url": "https://www.etnews.com/20261227000134",
-   "source": "전자신문",
+   "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
+   "source": "IT조선",
    "sources": [
-    "조선비즈",
-    "이데일리",
-    "전자신문",
+    "ZDNet Korea",
+    "IT조선",
     "연합뉴스IT"
    ],
-   "outlets": 13,
-   "naverN": 13,
-   "ownN": 4,
+   "outlets": 6,
+   "naverN": 6,
+   "ownN": 3,
    "members": [
     {
-     "title": "세차장에 걸어가라던 '모두의 AI '…답변 오류 개선 나서",
-     "url": "https://www.yna.co.kr/view/AKR20261227046500017?input=1195m",
+     "title": "미 국방부, 사이버 작전 전반에 AI 적용",
+     "url": "https://zdnet.co.kr/view/?no=20261226210021",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "내년 5대 사이버위협은… AI 자율해킹 확산하고 섀도 AI 위험도",
+     "url": "https://www.yna.co.kr/view/AKR20261225051100017?input=1195m",
      "source": "연합뉴스IT"
-    },
-    {
-     "title": "오답 줄이고 KTX 예매 확대…정부 '모두의 AI' 고도화(종합)",
-     "url": "https://n.news.naver.com/mnews/article/018/0006431305",
-     "source": "이데일리"
-    },
-    {
-     "title": "정부, 엉뚱한 답변 내놓던 ‘모두의 AI’ 고도화… KTX 예매·전화 대행도 강화",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/27/C4QQC6QBIRAJFBOT4VMNTJAY7A/",
-     "source": "조선비즈"
     }
    ],
    "scoop": null,
-   "naverCluster": "c_202612271610_00000001",
+   "naverCluster": "c_202612270910_00000037",
    "placement": "section",
    "unconf": {
     "sources": 0,
     "items": 3,
     "applied": false
    },
-   "vs": 4.9,
-   "publishedAt": "2026-12-27 17:03"
+   "vs": 4.75,
+   "publishedAt": "2026-12-27 06:00"
   },
   {
    "rank": 12,
-   "title": "이재용, 새해 첫 신년 사장단 소집…미래 사업 전략 논의",
-   "url": "https://www.ddaily.co.kr/page/view/2026122710310875121",
-   "source": "디지털데일리",
+   "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+   "url": "https://zdnet.co.kr/view/?no=20261227204816",
+   "source": "ZDNet Korea",
    "sources": [
-    "연합뉴스IT",
-    "디지털데일리",
     "IT조선",
-    "한국경제IT",
-    "매일경제IT"
+    "전자신문",
+    "연합뉴스IT",
+    "ZDNet Korea"
    ],
-   "outlets": 5,
+   "outlets": 4,
    "naverN": 0,
-   "ownN": 5,
+   "ownN": 4,
    "members": [
     {
-     "title": "이재용, 새해 첫 사장단 만찬…삼성 경영 전략 주목",
-     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004223",
+     "title": "코인베이스,해킹 피해…1158억원 유출 의혹",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004216",
      "source": "IT조선"
     },
     {
-     "title": "이재용 새해 첫 사장단 회의… AI·로봇 미래전략 머리맞대",
-     "url": "https://www.mk.co.kr/article/12243669",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "이재용, 새해 첫 사장단 회의 소집…신년 경영메시지 주목",
-     "url": "https://www.yna.co.kr/view/AKR20261223171700003?input=1195m",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "url": "https://www.yna.co.kr/view/AKR20261227055700017?input=1195m",
      "source": "연합뉴스IT"
     },
     {
-     "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
-     "url": "https://www.hankyung.com/article/2026122740891",
-     "source": "한국경제IT"
+     "title": "코인베이스, 성탄절 해킹당해…외부선 가상자산 1158억원 유출 추정",
+     "url": "https://www.etnews.com/20261227000135",
+     "source": "전자신문"
     }
    ],
    "scoop": null,
    "naverCluster": null,
-   "placement": "featured",
+   "placement": "ranking",
    "unconf": {
     "sources": 1,
-    "items": 6,
+    "items": 4,
     "applied": false
    },
-   "vs": 4.73,
-   "publishedAt": "2026-12-27 11:03"
+   "vs": 4.7,
+   "publishedAt": "2026-12-27 21:02"
   },
   {
    "rank": 13,
-   "title": "이 대통령 “핵잠 건조절차 이미 시작…강력한 자력방위 시대열것”",
-   "url": "https://www.mk.co.kr/article/12243187",
-   "source": "매일경제IT",
+   "title": "토스, 美 보안업체 해킹에 불똥… 임직원 4500여명 정보 유출",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004227",
+   "source": "IT조선",
    "sources": [
-    "연합뉴스IT",
-    "디지털데일리",
-    "매일경제IT"
+    "한국경제IT",
+    "조선비즈",
+    "IT조선"
    ],
    "outlets": 3,
    "naverN": 0,
    "ownN": 3,
    "members": [
     {
-     "title": "李 대통령 \"핵잠 건조 절차 이미 시작…독자 기술로 건조 가능\"",
-     "url": "https://n.news.naver.com/article/138/0002253373",
-     "source": "디지털데일리"
+     "title": "토스, 임직원 4500여명 휴대번호 및 사진 등 개인정보 유출",
+     "url": "https://biz.chosun.com/stock/finance/2026/12/27/B5MB5N2SC5C5HOYHIJPFDXYALA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "source": "조선비즈"
     },
     {
-     "title": "李대통령 \"핵잠 건조절차 이미 시작…강력한 자력방위 시대열것\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226031200001?input=1195m",
-     "source": "연합뉴스IT"
+     "title": "토스, 임직원 4500여명 정보 유출…보안 맡은 美 업체가 털렸다",
+     "url": "https://www.hankyung.com/article/202612273869i",
+     "source": "한국경제IT"
+    },
+    {
+     "title": "토스 임직원 4500여명 정보 유출",
+     "url": "https://www.hankyung.com/article/2026122741101",
+     "source": "한국경제IT"
     }
    ],
    "scoop": null,
    "naverCluster": null,
-   "placement": "hero",
+   "placement": "home-featured",
    "unconf": {
     "sources": 0,
-    "items": 3,
+    "items": 4,
     "applied": false
    },
-   "vs": 4.72,
-   "publishedAt": "2026-12-26 14:56"
+   "vs": 4.5,
+   "publishedAt": "2026-12-27 14:20"
   },
   {
    "rank": 14,
@@ -701,6 +794,16 @@
    "ownN": 2,
    "members": [
     {
+     "title": "연말 연휴 노린 사이버 공격 확산…중국 결제망·일본 정부·프랑스 AI 기업 피해",
+     "url": "https://n.news.naver.com/article/138/0002253419",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "연말 연휴 노린 사이버 공격 확산…중국 결제망·일본 정부·프랑스 AI...",
+     "url": "https://www.ddaily.co.kr/page/view/2026122806155239902",
+     "source": "디지털데일리"
+    },
+    {
      "title": "[경남 온디바이스 AI 실증·확산 사업] 국산 AI 반도체 기반 재난안전 서비스 전국 확산 기대감",
      "url": "https://www.etnews.com/20261224000089",
      "source": "전자신문"
@@ -711,7 +814,7 @@
    "placement": "home-featured",
    "unconf": {
     "sources": 0,
-    "items": 3,
+    "items": 5,
     "applied": false
    },
    "vs": 4.25,
@@ -719,21 +822,21 @@
   },
   {
    "rank": 16,
-   "title": "[ 게임 위드인] 신작 쏟아지는 2027년, K 게임 전환점 될까",
-   "url": "https://www.yna.co.kr/view/AKR20261222163300017?input=1195m",
-   "source": "연합뉴스IT",
+   "title": "\"내년 K게임 흥행 우리가 이끈다\"",
+   "url": "https://www.mk.co.kr/article/12243643",
+   "source": "매일경제IT",
    "sources": [
-    "연합뉴스IT",
-    "매경이코노미"
+    "전자신문",
+    "매일경제IT"
    ],
-   "outlets": 5,
-   "naverN": 5,
+   "outlets": 4,
+   "naverN": 4,
    "ownN": 2,
    "members": [
     {
-     "title": "게임 이용률 첫 50%선 붕괴…‘보는 게임’은 인기",
-     "url": "https://n.news.naver.com/mnews/article/024/0000110606",
-     "source": "매경이코노미"
+     "title": "IMA 1년, 금리 상승에 흥행 주춤…내년 성장도 안갯속",
+     "url": "https://www.etnews.com/20261227000024",
+     "source": "전자신문"
     }
    ],
    "scoop": null,
@@ -741,98 +844,46 @@
    "placement": "section",
    "unconf": {
     "sources": 0,
-    "items": 1,
-    "applied": false
-   },
-   "vs": 4,
-   "publishedAt": "2026-12-26 11:00"
-  },
-  {
-   "rank": 17,
-   "title": "챗GPT·제미나이 악용한 北 해커…가상자산 5360억원 탈취",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004214",
-   "source": "IT조선",
-   "sources": [
-    "전자신문",
-    "IT조선"
-   ],
-   "outlets": 2,
-   "naverN": 0,
-   "ownN": 2,
-   "members": [
-    {
-     "title": "北 해커, 제미나이·챗GPT 등 美 AI로 암호화폐 탈취",
-     "url": "https://www.etnews.com/20261226000043",
-     "source": "전자신문"
-    }
-   ],
-   "scoop": null,
-   "naverCluster": null,
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
     "items": 2,
     "applied": false
    },
-   "vs": 3.8,
-   "publishedAt": "2026-12-27 09:26"
+   "vs": 3.95,
+   "publishedAt": "2026-12-27 16:44"
   },
   {
-   "rank": 18,
-   "title": "골드만삭스, 티맵모빌리티 지분 81.5% 6000억원에 인수",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67408",
-   "source": "디일렉",
+   "rank": 17,
+   "title": "이재용, 새해 첫 신년 사장단 소집…미래 사업 전략 논의",
+   "url": "https://www.ddaily.co.kr/page/view/2026122710310875121",
+   "source": "디지털데일리",
    "sources": [
-    "디일렉"
-   ],
-   "outlets": 1,
-   "naverN": 0,
-   "ownN": 1,
-   "members": [],
-   "scoop": null,
-   "naverCluster": null,
-   "placement": "home-hero",
-   "unconf": {
-    "sources": 0,
-    "items": 1,
-    "applied": false
-   },
-   "vs": 3.22,
-   "publishedAt": "2026-12-26 09:13"
-  },
-  {
-   "rank": 19,
-   "title": "北 해커, 美 AI 총동원…얼굴 훔쳐 5300억 털어",
-   "url": "https://www.dt.co.kr/article/12102460?ref=naver",
-   "source": "디지털타임스",
-   "sources": [
-    "매일경제IT",
     "연합뉴스IT",
+    "디지털데일리",
+    "IT조선",
     "한국경제IT",
-    "디지털타임스"
+    "매일경제IT"
    ],
-   "outlets": 4,
+   "outlets": 5,
    "naverN": 0,
-   "ownN": 4,
+   "ownN": 5,
    "members": [
     {
-     "title": "북한 해커들, 얼굴 훔쳐 가상화폐 탈취…미국 AI 서비스 총동원",
-     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238387",
+     "title": "이재용, 새해 첫 사장단 만찬…삼성 경영 전략 주목",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004223",
+     "source": "IT조선"
+    },
+    {
+     "title": "이재용 새해 첫 사장단 회의… AI·로봇 미래전략 머리맞대",
+     "url": "https://www.mk.co.kr/article/12243669",
      "source": "매일경제IT"
     },
     {
-     "title": "AI 로 얼굴 훔친 北 해커들…4억달러 가상화폐 탈취",
-     "url": "https://www.mk.co.kr/article/12243206",
-     "source": "매일경제IT"
-    },
-    {
-     "title": "얼굴 훔치는 北해커들… AI 로 영상통화 유도해 가상화폐 탈취",
-     "url": "https://www.yna.co.kr/view/AKR20261226038100009?input=1195m",
+     "title": "이재용, 새해 첫 사장단 회의 소집…신년 경영메시지 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261223171700003?input=1195m",
      "source": "연합뉴스IT"
     },
     {
-     "title": "[속보]북한 해커들, AI 로 얼굴 훔쳐…4억달러 가상화폐 탈취",
-     "url": "https://magazine.hankyung.com/business/article/202612263203b",
+     "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
+     "url": "https://www.hankyung.com/article/2026122740891",
      "source": "한국경제IT"
     }
    ],
@@ -841,16 +892,76 @@
    "placement": null,
    "unconf": {
     "sources": 1,
-    "items": 5,
+    "items": 6,
     "applied": false
    },
-   "vs": 3.2,
-   "publishedAt": "2026-12-27 06:00"
+   "vs": 3.35,
+   "publishedAt": "2026-12-27 11:03"
+  },
+  {
+   "rank": 18,
+   "title": "투썸플레이스 전·현직 임직원 정보 유출…LG CNS 위탁 시스템서 침해 사...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122721110933426",
+   "source": "디지털데일리",
+   "sources": [
+    "데일리시큐",
+    "디지털데일리"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "일본 스미토모생명 위탁 시스템 침해…회원 2만9,000명 정보 유출, 9,000명 포인트 무단 교환",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210508",
+     "source": "데일리시큐"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 3.33,
+   "publishedAt": "2026-12-27 22:44"
+  },
+  {
+   "rank": 19,
+   "title": "넷플릭스 보며 인스타에 AI 까지…美성인 하루 '32시간' 산다",
+   "url": "https://www.yna.co.kr/view/AKR20261227001200072?input=1195m",
+   "source": "연합뉴스IT",
+   "sources": [
+    "연합뉴스IT",
+    "디지털데일리"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "넷플·인스타에 AI 챗봇까지…美성인, 하루 '32시간' 산다",
+     "url": "https://n.news.naver.com/article/138/0002253411",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 3.33,
+   "publishedAt": "2026-12-27 01:09"
   },
   {
    "rank": 20,
-   "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+   "title": "한국딥러닝 \"제조 AX의 해답은 OCR 넘어 데이터를 이해하는 AI\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218724",
    "source": "AI타임스",
    "sources": [
     "AI타임스"
@@ -868,12 +979,12 @@
     "applied": false
    },
    "vs": 2.8,
-   "publishedAt": "2026-12-27 09:02"
+   "publishedAt": "2026-12-27 17:43"
   },
   {
    "rank": 21,
-   "title": "[AI 시대 리더의 대화법] 책임감 없는 팀원인가, 책임질 기회를 주지 않은 리더인가",
-   "url": "https://www.venturesquare.net/1140143/",
+   "title": "[VS 기획] 수출 1조 달러 시대, 모든 산업에 봄이 온 것은 아니다…2027년 한국 수출의 엇갈린 기상도",
+   "url": "https://www.venturesquare.net/1140221/",
    "source": "벤처스퀘어",
    "sources": [
     "벤처스퀘어"
@@ -891,7 +1002,7 @@
     "applied": false
    },
    "vs": 2.8,
-   "publishedAt": "2026-12-27 08:00"
+   "publishedAt": "2026-12-27 17:05"
   },
   {
    "rank": 22,
@@ -931,11 +1042,11 @@
   },
   {
    "rank": 23,
-   "title": "SK하이닉스, HBM4E 조기 양산⋯ 삼성전자 와 7세대 경쟁 본격화",
-   "url": "http://www.inews24.com/view/9992239",
+   "title": "\"중국 기업들, 미 앤트로픽 중국 소프트웨어 접근 제한\"",
+   "url": "http://www.inews24.com/view/9992299",
    "source": "아이뉴스24",
    "sources": [
-    "조선비즈",
+    "연합뉴스IT",
     "아이뉴스24"
    ],
    "outlets": 2,
@@ -943,70 +1054,65 @@
    "ownN": 2,
    "members": [
     {
-     "title": "“내년 엔비디아 HBM 점유율, 50% 아래로”… 삼성전자·SK하이닉스 주도권 경쟁 격화",
-     "url": "https://biz.chosun.com/it-science/ict/2026/12/27/WRTAXPVFRBBD5DX5LO7MUB7FSA/",
-     "source": "조선비즈"
+     "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261227055951083?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227055900083?input=1195m",
+     "source": "연합뉴스IT"
     }
    ],
    "scoop": null,
    "naverCluster": null,
    "placement": "ranking",
    "unconf": {
-    "sources": 1,
-    "items": 2,
+    "sources": 0,
+    "items": 3,
     "applied": false
    },
    "vs": 2.61,
-   "publishedAt": "2026-12-27 11:14"
+   "publishedAt": "2026-12-27 21:42"
   },
   {
    "rank": 24,
-   "title": "美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립...",
-   "url": "https://www.ddaily.co.kr/page/view/2026122622463117826",
-   "source": "디지털데일리",
+   "title": "토스, 임직원 4500여 명 개인정보 유출…美 보안업체 해킹 여파",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243982",
+   "source": "IT데일리",
    "sources": [
-    "디지털데일리"
+    "데일리시큐",
+    "디지털타임스",
+    "IT데일리"
    ],
-   "outlets": 1,
+   "outlets": 3,
    "naverN": 0,
-   "ownN": 1,
-   "members": [],
+   "ownN": 3,
+   "members": [
+    {
+     "title": "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "‘보안 솔루션’이 구멍…토스 임직원·제휴사 개인정보 샜다",
+     "url": "https://www.dt.co.kr/article/12102543?ref=naver",
+     "source": "디지털타임스"
+    }
+   ],
    "scoop": null,
    "naverCluster": null,
-   "placement": "home-featured",
+   "placement": null,
    "unconf": {
-    "sources": 0,
-    "items": 2,
+    "sources": 1,
+    "items": 3,
     "applied": false
    },
-   "vs": 2.53,
-   "publishedAt": "2026-12-27 10:04"
+   "vs": 2.5,
+   "publishedAt": "2026-12-27 20:41"
   },
   {
    "rank": 25,
-   "title": "한화오션 압수수색에 FLNG 주목…수조원짜리 '바다 위 LNG 공장' 뭐길래 [헤비급브리핑]",
-   "url": "https://n.news.naver.com/article/138/0002253385",
-   "source": "디지털데일리",
-   "sources": [
-    "디지털데일리"
-   ],
-   "outlets": 1,
-   "naverN": 0,
-   "ownN": 1,
-   "members": [],
-   "scoop": null,
-   "naverCluster": null,
-   "placement": "home-featured",
-   "unconf": {
-    "sources": 0,
-    "items": 1,
-    "applied": false
-   },
-   "vs": 2.53,
-   "publishedAt": "2026-12-27 07:00"
-  },
-  {
-   "rank": 26,
    "title": "LG, B2B 전용 AI 홈 '씽큐 프로' 국내 출시",
    "url": "https://www.hankyung.com/article/2026122740881",
    "source": "한국경제IT",
@@ -1042,7 +1148,7 @@
    "publishedAt": "2026-12-27 17:30"
   },
   {
-   "rank": 27,
+   "rank": 26,
    "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려",
    "url": "https://www.etnews.com/20261227000137",
    "source": "전자신문",
@@ -1078,7 +1184,7 @@
    "publishedAt": "2026-12-27 17:15"
   },
   {
-   "rank": 28,
+   "rank": 27,
    "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
    "url": "https://biz.chosun.com/topics/topics_social/2026/12/27/LUHDSTRM3JA5NI72RI2RM2JLNQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "source": "조선비즈",
@@ -1114,7 +1220,7 @@
    "publishedAt": "2026-12-27 15:29"
   },
   {
-   "rank": 29,
+   "rank": 28,
    "title": "LG전자 B2B 전용 AI홈 솔루션 ‘LG 씽큐 프로’ 글로벌 서비스 확대",
    "url": "https://www.mk.co.kr/article/12243525",
    "source": "매일경제IT",
@@ -1155,7 +1261,7 @@
    "publishedAt": "2026-12-27 14:05"
   },
   {
-   "rank": 30,
+   "rank": 29,
    "title": "CU, 챗GPT·클로드 연동… 상품 추천부터 재고 조회까지",
    "url": "https://biz.chosun.com/distribution/channel/2026/12/27/QQ7M3NOM4ZHRBBZV6NIJZNQUSE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "source": "조선비즈",
@@ -1189,6 +1295,42 @@
    },
    "vs": 2.5,
    "publishedAt": "2026-12-27 13:32"
+  },
+  {
+   "rank": 30,
+   "title": "제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고",
+   "url": "https://www.etnews.com/20261227000034",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "디지털타임스",
+    "아이뉴스24"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "내년 1분기 반도체 경기전망 ‘역대 최고’…타 제조업은 휘청",
+     "url": "https://www.dt.co.kr/article/12102517?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "내년 반도체 '151' 역대 최대…제조업 경기전망은 '79'",
+     "url": "http://www.inews24.com/view/9992272",
+     "source": "아이뉴스24"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 2.5,
+   "publishedAt": "2026-12-27 12:00"
   }
  ]
 }
