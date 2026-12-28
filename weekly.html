@@ -3,115 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Must News — 주간 국내 IT 랭킹</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
-    background: linear-gradient(180deg, #0a0a0f 0%, #12121a 100%);
-    color: #e0e0e0; min-height: 100vh; line-height: 1.6;
-  }
-  .container { max-width: 760px; margin: 0 auto; padding: 28px 16px 60px; }
-
-  /* 세 페이지 공통 내비게이션 */
-  .nav { display: flex; gap: 6px; justify-content: center; margin-bottom: 24px; flex-wrap: wrap; }
-  .nav a {
-    color: #9aa4c0; text-decoration: none; font-size: .86rem; font-weight: 600;
-    padding: 7px 15px; border-radius: 999px; border: 1px solid rgba(255,255,255,.1);
-    background: rgba(255,255,255,.03);
-  }
-  .nav a:hover { color: #fff; border-color: rgba(255,255,255,.25); }
-  .nav a.on { color: #fff; background: rgba(245,158,11,.2); border-color: rgba(245,158,11,.5); }
-
-  header { text-align: center; margin-bottom: 24px; }
-  .badge {
-    display: inline-block; background: linear-gradient(135deg, #f59e0b, #d97706);
-    padding: 6px 18px; border-radius: 20px; font-size: .85rem; font-weight: 600;
-    margin-bottom: 14px; color: #fff;
-  }
-  h1 { font-size: 1.5rem; color: #fff; margin-bottom: 6px; }
-  .range { color: #888; font-size: .85rem; }
-
-  .weekbar { display: flex; gap: 8px; justify-content: center; align-items: center; margin: 18px 0 26px; flex-wrap: wrap; }
-  .weekbar select {
-    background: rgba(255,255,255,.06); color: #e0e0e0; border: 1px solid rgba(255,255,255,.15);
-    border-radius: 8px; padding: 7px 12px; font-family: inherit; font-size: .85rem; cursor: pointer;
-  }
-  .weekbar .hint { color: #666; font-size: .8rem; }
-
-  .item {
-    display: flex; gap: 14px; align-items: flex-start;
-    background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
-    border-radius: 10px; padding: 14px 16px; margin-bottom: 10px;
-  }
-  .item:hover { background: rgba(255,255,255,.06); border-color: rgba(245,158,11,.35); }
-  .rank {
-    min-width: 2.1em; text-align: center; font-weight: 800; font-size: 1.05rem;
-    color: #f59e0b; padding-top: 1px;
-  }
-  .item.top3 .rank { color: #fbbf24; font-size: 1.2rem; }
-  .item.top3 { background: rgba(245,158,11,.06); border-color: rgba(245,158,11,.25); }
-  .body { flex: 1; min-width: 0; }
-  .title a { color: #fff; text-decoration: none; font-weight: 600; font-size: .98rem; }
-  .title a:hover { color: #fcd34d; text-decoration: underline; }
-  .meta { margin-top: 6px; font-size: .78rem; color: #888; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .src { color: #f59e0b; font-weight: 600; }
-  .chip {
-    background: rgba(245,158,11,.14); color: #fcd34d; border-radius: 4px;
-    padding: 1px 7px; font-weight: 600;
-    border: 0; font-family: inherit; font-size: inherit;
-  }
-  .chip.tap { cursor: pointer; }
-  .chip.tap:hover { background: rgba(245,158,11,.3); }
-  .chip[aria-expanded="true"] { background: rgba(245,158,11,.35); color: #fff; }
-  .chip .caret { display: inline-block; margin-left: 3px; font-size: .7em; }
-  .chip[aria-expanded="true"] .caret { transform: rotate(180deg); }
-  .dim { color: #555; }
-
-  .related { margin-top: 10px; border-top: 1px solid rgba(255,255,255,.08); padding-top: 8px; }
-  .related[hidden] { display: none; }
-  .related li { list-style: none; margin: 5px 0; font-size: .84rem; line-height: 1.45; }
-  .related a { color: #c8bda8; text-decoration: none; }
-  .related a:hover { color: #fff; text-decoration: underline; }
-  .related .rsrc { color: #f59e0b; font-weight: 600; margin-right: 6px; }
-  .related .more { margin-top: 7px; font-size: .8rem; }
-  .related .more a { color: #fcd34d; }
-
-  footer { text-align: center; margin-top: 36px; color: #666; font-size: .85rem; }
-  footer a { color: #f59e0b; text-decoration: none; }
-  .state { text-align: center; color: #888; padding: 50px 0; }
-  @media (max-width: 480px) {
-    .item { padding: 12px; gap: 10px; }
-    .title a { font-size: .92rem; }
-    .chip.tap { padding: 6px 11px; min-height: 32px; display: inline-flex; align-items: center; }
-    .related li { margin: 8px 0; }
-  }
-</style>
+<title>SharkTalk 꼭 볼 뉴스 — Must News — 주간 국내 IT 랭킹</title>
+<meta name="theme-color" content="#51B4F8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2351B4F8'/%3E%3Cpath d='M84 74 C74 52 60 32 36 12 C41 34 39 54 22 74 C30 68 38 68 46 74 C54 80 62 80 70 74 C76 70 80 70 84 74 Z' fill='%2311242D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="brand/st-tokens-v1.css">
+<link rel="stylesheet" href="brand/st-components-v1.css">
+<link rel="stylesheet" href="must.css">
 </head>
-<body>
-<div class="container">
-  <nav class="nav">
-    <a href="./">지금</a>
-    <a href="weekly.html" class="on">주간</a>
-    <a href="history.html">히스토리</a>
-  </nav>
-
-  <header>
-    <div class="badge">📅 주간 랭킹</div>
+<body class="st-body">
+<header class="st-head"><div class="mn-wrap"><a class="st-brand" href="./" aria-label="SharkTalk 꼭 볼 뉴스 처음으로"><svg viewBox="0 0 100 100" width="28" height="28" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#51B4F8"/><path d="M84 74 C74 52 60 32 36 12 C41 34 39 54 22 74 C30 68 38 68 46 74 C54 80 62 80 70 74 C76 70 80 70 84 74 Z" fill="#11242D" stroke="#11242D" stroke-width="4" stroke-linejoin="round"/></svg>SharkTalk</a><span class="st-service">꼭 볼 뉴스</span></div></header>
+<section class="st-hero mn-hero">
+  <div class="mn-wrap">
+    <span class="st-kicker">Must News · 주간 랭킹</span>
     <h1>이번 주 국내 IT 뉴스</h1>
-    <p class="range" id="range">불러오는 중…</p>
-  </header>
-
-  <div class="weekbar" id="weekbar" hidden>
-    <select id="weekSelect"></select>
+    <p class="mn-sub" id="range">불러오는 중…</p>
+    <div class="weekbar" id="weekbar" hidden>
+    <select id="weekSelect" aria-label="주차 고르기"></select>
     <span class="hint" id="weekHint"></span>
   </div>
+    <nav class="mn-tabs" aria-label="화면"><a href="./">지금</a><a href="weekly.html" class="on" aria-current="page">주간</a><a href="history.html">히스토리</a></nav>
+  </div>
+</section>
 
+<div class="st-bg-ruled">
+  <div class="mn-wrap mn-main">
   <main id="list"><p class="state">주간 랭킹을 불러오는 중입니다…</p></main>
-
-  <footer>
+  </div>
+  <footer class="mn-wrap mn-foot">
     <p>매주 일요일 18시 발행 · 12시간 랭킹 스냅샷을 한 주간 집계</p>
-    <p style="margin-top:6px">
+    <p>
       <a href="./">일간 랭킹</a> ·
       <a href="https://hong4137.github.io/briefing/">외신 브리핑</a>
     </p>

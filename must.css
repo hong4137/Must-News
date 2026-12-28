@@ -1,0 +1,112 @@
+/* Must News 화면 — SharkTalk 디자인 v1 적용 (2026-12-28 시험판)
+   brand/st-tokens-v1.css, brand/st-components-v1.css 다음에 읽는다. 색은 --st-* 쓰임 이름만 쓴다.
+   세 화면(index, weekly, history)의 스크립트는 고치지 않았다. 스크립트가 만드는 클래스(.item .rank .multi .chip .related …)를 여기서 꾸민다.
+   아침에 빠르게 훑는 화면이라 첫 칸은 짧게, 목록은 한 판 안에 줄로 나눠 촘촘하게 둔다. */
+
+.mn-wrap{max-width:760px;margin:0 auto;padding:0 var(--st-gutter)}
+
+/* 머리띠: 로고 + SharkTalk | 꼭 볼 뉴스 */
+.st-head .mn-wrap{display:flex;align-items:center;gap:var(--st-sp-3);height:100%}
+
+/* 첫 칸: 짧게. 쪽 이름·갱신 시각·세 화면 이동 */
+.mn-hero>.mn-wrap{padding-top:var(--st-sp-4);padding-bottom:var(--st-sp-4)}
+.mn-hero h1{font-size:var(--st-fs-xl);line-height:var(--st-lh-title);letter-spacing:var(--st-track-title);font-weight:var(--st-fw-title);margin:2px 0 2px}
+.mn-hero .st-kicker{display:block}
+.mn-sub{margin:0;font-size:var(--st-fs-sm);font-weight:var(--st-fw-label);font-variant-numeric:tabular-nums}
+.mn-sub .dot{margin-right:4px}
+.mn-tabs{display:flex;gap:6px;margin-top:var(--st-sp-3);flex-wrap:wrap}
+.st-body .mn-tabs a{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:var(--st-r-pill);
+  border:1.5px solid var(--c-ink-900);color:var(--c-ink-900);text-decoration:none;font-weight:700;font-size:var(--st-fs-sm)}
+.st-body .mn-tabs a:hover{background:rgb(17 36 45 / .08)}
+.st-body .mn-tabs a.on{background:var(--c-ink-900);color:var(--c-sky-500)}
+
+/* 주간 선택 칸 */
+.weekbar{display:flex;gap:8px;align-items:center;margin-top:var(--st-sp-3);flex-wrap:wrap}
+.weekbar[hidden]{display:none}
+.weekbar select{font:inherit;font-size:var(--st-fs-sm);font-weight:600;min-height:34px;padding:0 10px;border-radius:var(--st-r-md);
+  border:1.5px solid var(--c-ink-900);background:rgb(255 255 255 / .55);color:var(--c-ink-900);cursor:pointer}
+.weekbar .hint{font-size:var(--st-fs-sm);font-weight:var(--st-fw-label)}
+
+/* 목록 바탕: 뉴스·글은 모눈 */
+.mn-main{padding-top:var(--st-sp-4);padding-bottom:var(--st-sp-6)}
+#list{background:var(--st-bg);border:1px solid var(--st-line);border-radius:var(--st-r-lg);overflow:hidden}
+#list:has(> .state){border-color:var(--st-line)}
+
+/* 기사 한 줄 */
+.item{display:flex;gap:12px;align-items:flex-start;padding:12px var(--st-sp-4);border-bottom:1px solid var(--st-line)}
+.item:last-child{border-bottom:0}
+.item:hover{background:var(--st-surface)}
+.rank{flex:none;display:grid;place-items:center;min-width:1.75em;height:1.75em;padding:0 .3em;margin-top:1px;
+  border:1.5px solid currentColor;border-radius:var(--st-r-sm);color:var(--st-text);
+  font-weight:var(--st-fw-title);font-size:var(--st-fs-md);font-variant-numeric:tabular-nums;line-height:1}
+.item.top3 .rank{background:var(--st-brand);color:var(--st-on-brand);border-color:var(--st-brand)}
+.body{flex:1;min-width:0}
+.title{font-size:var(--st-fs-md);line-height:1.45;font-weight:650;letter-spacing:-.005em}
+.st-body .title a{color:var(--st-text);text-decoration:none}
+.st-body .title a:hover{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--st-accent)}
+.st-body .title a:visited{color:var(--st-text-muted)}
+.meta,.meta2{margin-top:4px;font-size:var(--st-fs-xs);line-height:1.5;color:var(--st-text-muted);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-variant-numeric:tabular-nums}
+.src{color:var(--st-accent);font-weight:700}
+.vs,.dim{color:var(--st-text-muted);opacity:.8}
+
+/* 꼬리표: 매체 수·네이버 자리·최초 보도·주간 칩 */
+.multi,.chip,.placement,.scoop{display:inline-flex;align-items:center;gap:3px;font:inherit;font-size:var(--st-fs-xs);font-weight:var(--st-fw-label);
+  padding:1px 8px;border-radius:var(--st-r-pill);background:var(--st-surface);color:var(--st-text);border:1px solid transparent;line-height:1.5}
+.placement{background:transparent;border-color:var(--st-line);color:var(--st-text-muted)}
+.scoop{color:var(--st-ok);background:transparent;border-color:currentColor;font-weight:700}
+button.multi,.chip.tap{cursor:pointer;border-color:var(--st-line);color:var(--st-accent);font-weight:700}
+button.multi:hover,.chip.tap:hover{background:var(--st-highlight)}
+button.multi[aria-expanded="true"],button.multi[aria-expanded="true"]:hover,button.chip[aria-expanded="true"],button.chip[aria-expanded="true"]:hover{background:var(--st-accent);border-color:var(--st-accent);color:var(--st-bg)}
+.multi .caret,.chip .caret{display:inline-block;font-size:.75em;transition:transform .15s}
+.multi[aria-expanded="true"] .caret,.chip[aria-expanded="true"] .caret{transform:rotate(180deg)}
+
+/* 펼친 목록 */
+.related{margin:10px 0 0;padding:8px 0 0 0;border-top:1px dashed var(--st-line)}
+.related[hidden]{display:none}
+.related li{list-style:none;margin:6px 0;font-size:var(--st-fs-sm);line-height:1.5}
+.st-body .related a{color:var(--st-text);text-decoration:none}
+.st-body .related a:hover{text-decoration:underline;text-decoration-color:var(--st-accent)}
+.related .rsrc{color:var(--st-accent);font-weight:700;margin-right:6px}
+.related .more{margin-top:8px}
+.st-body .related .more a{color:var(--st-accent);font-weight:700}
+
+/* 히스토리: 날짜 묶음과 회차 칸 */
+.daygroup{border-bottom:1px solid var(--st-line)}
+.daygroup:last-child{border-bottom:0}
+.dayhead{font-size:var(--st-fs-xs);font-weight:var(--st-fw-label);color:var(--st-text-muted);padding:10px var(--st-sp-4) 6px;background:var(--st-surface)}
+.edwrap{border-top:1px solid var(--st-line)}
+.edwrap.open{background:var(--st-surface)}
+.ed{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:11px var(--st-sp-4);cursor:pointer;background:none;border:0;color:inherit;font:inherit}
+.ed:hover{background:var(--st-surface)}
+.ed .time{flex:none;min-width:3.4em;font-weight:var(--st-fw-title);font-variant-numeric:tabular-nums;color:var(--st-accent);font-size:var(--st-fs-md);line-height:1.45}
+.ed .info{display:block;flex:1 1 auto;min-width:0}
+.ed .toptitle{display:block;font-size:var(--st-fs-md);line-height:1.45;font-weight:600;color:var(--st-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ed .stat{margin-top:2px;font-size:var(--st-fs-xs);color:var(--st-text-muted);display:flex;gap:8px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.ed .caret{flex:none;color:var(--st-text-muted);font-size:.8rem;padding-top:4px;transition:transform .15s}
+.edwrap.open .ed .caret{transform:rotate(180deg);color:var(--st-accent)}
+.detail{padding:0 var(--st-sp-4) 12px}
+.detail[hidden]{display:none}
+.detailhead{font-size:var(--st-fs-xs);color:var(--st-text-muted);padding:8px 0;border-top:1px solid var(--st-line)}
+.detail .item{background:var(--st-bg);border:1px solid var(--st-line);border-radius:var(--st-r-md);padding:10px 12px;margin-bottom:6px}
+.detail .item:last-child{border-bottom:1px solid var(--st-line)}
+.detail .rank{font-size:var(--st-fs-sm)}
+.detail .title{font-size:var(--st-fs-sm)}
+.loading{color:var(--st-text-muted);font-size:var(--st-fs-sm);padding:10px 0;margin:0}
+
+/* 상태 글(불러오는 중, 오류) — 스크립트 안의 옛 색 지정은 덮는다 */
+.state{text-align:center;color:var(--st-text-muted);padding:44px var(--st-sp-4);margin:0}
+.st-body .state a{color:var(--st-accent)!important}
+
+/* 아래 링크 */
+.mn-foot{padding:0 0 var(--st-sp-8);color:var(--st-text-muted);font-size:var(--st-fs-sm);text-align:center}
+.mn-foot p{margin:4px 0}
+.st-body .mn-foot a{color:var(--st-accent);text-decoration:none;font-weight:600}
+.st-body .mn-foot a:hover{text-decoration:underline}
+
+@media (max-width:480px){
+  .item{padding:11px 14px;gap:10px}
+  button.multi,.chip.tap{min-height:30px;padding:2px 11px}
+  .related li{margin:9px 0}
+  .ed{padding:11px 14px}
+  .detail{padding:0 10px 10px}
+}
