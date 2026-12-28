@@ -1,30 +1,24 @@
 /* Must News 화면 — SharkTalk 디자인 v1 적용 (2026-12-28 시험판)
-   brand/st-tokens-v1.css, brand/st-components-v1.css 다음에 읽는다. 색은 --st-* 쓰임 이름만 쓴다.
+   st-v1.css(SharkTalk 꾸러미 st-v1.0, 손대지 않는 사본) 다음에 읽는다. 색은 --st-* 쓰임 이름만 쓴다.
    세 화면(index, weekly, history)의 스크립트는 고치지 않았다. 스크립트가 만드는 클래스(.item .rank .multi .chip .related …)를 여기서 꾸민다.
    아침에 빠르게 훑는 화면이라 첫 칸은 짧게, 목록은 한 판 안에 줄로 나눠 촘촘하게 둔다. */
 
 .mn-wrap{max-width:760px;margin:0 auto;padding:0 var(--st-gutter)}
 
-/* 머리띠: 로고 + SharkTalk | 꼭 볼 뉴스 */
-.st-head .mn-wrap{display:flex;align-items:center;gap:var(--st-sp-3);height:100%}
+/* 머리띠는 꾸러미 그대로(로고 + SharkTalk | 꼭 볼 뉴스 + 메뉴 셋). 폭만 목록과 맞춘다 */
 
-/* 첫 칸: 짧게. 쪽 이름·갱신 시각·세 화면 이동 */
+/* 첫 칸: 짧게. 쪽 이름·갱신 시각 (세 화면 이동은 머리띠 메뉴) */
 .mn-hero>.mn-wrap{padding-top:var(--st-sp-4);padding-bottom:var(--st-sp-4)}
 .mn-hero h1{font-size:var(--st-fs-xl);line-height:var(--st-lh-title);letter-spacing:var(--st-track-title);font-weight:var(--st-fw-title);margin:2px 0 2px}
 .mn-hero .st-kicker{display:block}
 .mn-sub{margin:0;font-size:var(--st-fs-sm);font-weight:var(--st-fw-label);font-variant-numeric:tabular-nums}
 .mn-sub .dot{margin-right:4px}
-.mn-tabs{display:flex;gap:6px;margin-top:var(--st-sp-3);flex-wrap:wrap}
-.st-body .mn-tabs a{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:var(--st-r-pill);
-  border:1.5px solid var(--c-ink-900);color:var(--c-ink-900);text-decoration:none;font-weight:700;font-size:var(--st-fs-sm)}
-.st-body .mn-tabs a:hover{background:rgb(17 36 45 / .08)}
-.st-body .mn-tabs a.on{background:var(--c-ink-900);color:var(--c-sky-500)}
 
 /* 주간 선택 칸 */
 .weekbar{display:flex;gap:8px;align-items:center;margin-top:var(--st-sp-3);flex-wrap:wrap}
 .weekbar[hidden]{display:none}
 .weekbar select{font:inherit;font-size:var(--st-fs-sm);font-weight:600;min-height:34px;padding:0 10px;border-radius:var(--st-r-md);
-  border:1.5px solid var(--c-ink-900);background:rgb(255 255 255 / .55);color:var(--c-ink-900);cursor:pointer}
+  border:1.5px solid var(--st-on-brand);background:rgb(255 255 255 / .55);color:var(--st-on-brand);cursor:pointer}
 .weekbar .hint{font-size:var(--st-fs-sm);font-weight:var(--st-fw-label)}
 
 /* 목록 바탕: 뉴스·글은 모눈 */
@@ -39,7 +33,6 @@
 .rank{flex:none;display:grid;place-items:center;min-width:1.75em;height:1.75em;padding:0 .3em;margin-top:1px;
   border:1.5px solid currentColor;border-radius:var(--st-r-sm);color:var(--st-text);
   font-weight:var(--st-fw-title);font-size:var(--st-fs-md);font-variant-numeric:tabular-nums;line-height:1}
-.item.top3 .rank{background:var(--st-brand);color:var(--st-on-brand);border-color:var(--st-brand)}
 .body{flex:1;min-width:0}
 .title{font-size:var(--st-fs-md);line-height:1.45;font-weight:650;letter-spacing:-.005em}
 .st-body .title a{color:var(--st-text);text-decoration:none}
