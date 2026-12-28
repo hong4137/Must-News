@@ -1,0 +1,1560 @@
+{
+ "updated": "2026-12-29 07:08",
+ "window_hours": 36,
+ "articles": [
+  {
+   "rank": 1,
+   "title": "카카오클라우드 내부 시스템 뚫렸다…관리자 계정 탈취 정황",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67479",
+   "source": "디일렉",
+   "sources": [
+    "IT데일리",
+    "데일리시큐",
+    "한국경제IT",
+    "디일렉",
+    "연합뉴스IT",
+    "바이라인네트워크",
+    "아이뉴스24",
+    "ZDNet Korea",
+    "조선비즈",
+    "디지털타임스",
+    "매일경제IT",
+    "IT조선",
+    "블로터",
+    "서울경제",
+    "아시아경제",
+    "조선일보",
+    "노컷뉴스"
+   ],
+   "outlets": 38,
+   "naverN": 38,
+   "ownN": 17,
+   "members": [
+    {
+     "title": "토스, 임직원 4500여 명 개인정보 유출…美 보안업체 해킹 여파",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243982",
+     "source": "IT데일리"
+    },
+    {
+     "title": "투썸플레이스도 개인정보 뚫렸다…LG CNS 침해로 주민번호·급여내역 유출",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004250",
+     "source": "IT조선"
+    },
+    {
+     "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+     "url": "https://zdnet.co.kr/view/?no=20261227204816",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+     "url": "https://zdnet.co.kr/view/?no=20261227220133",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출",
+     "url": "https://zdnet.co.kr/view/?no=20261228181612",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "네이버클라우드 해킹' 공공기관 200여 곳 여파…형사고소 추진",
+     "url": "https://n.news.naver.com/mnews/article/079/0004224284",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67414",
+     "source": "디일렉"
+    },
+    {
+     "title": "교보증권도 뚫렸다…고객·임직원 992명 개인정보 유출",
+     "url": "https://www.dt.co.kr/article/12102825?ref=naver",
+     "source": "디지털타임스"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612251950_00000864",
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 5,
+    "items": 25,
+    "applied": false
+   },
+   "vs": 6.45,
+   "publishedAt": "2026-12-28 19:20"
+  },
+  {
+   "rank": 2,
+   "title": "개보위 \"이용자 승인해도 AI비서 개인정보 유출 책임은 사업자”",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67439",
+   "source": "디일렉",
+   "sources": [
+    "조선비즈",
+    "데일리시큐",
+    "YTN",
+    "디지털데일리",
+    "이데일리",
+    "연합뉴스IT",
+    "블로터",
+    "디일렉",
+    "매일경제IT",
+    "한국경제IT",
+    "세계일보",
+    "KBS",
+    "한겨레"
+   ],
+   "outlets": 37,
+   "naverN": 37,
+   "ownN": 13,
+   "members": [
+    {
+     "title": "“AI 비서가 개인정보 처리해도 책임은 기업에”…개인정보위, 처리 기준 제시",
+     "url": "https://n.news.naver.com/mnews/article/056/0012321217",
+     "source": "KBS"
+    },
+    {
+     "title": "개인정보위, '에이전틱 AI' 맞춤형 개인정보 처리 기준 마련",
+     "url": "https://n.news.naver.com/mnews/article/052/0002452800",
+     "source": "YTN"
+    },
+    {
+     "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…자율적으로 처리해도 사업자 책임",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210568",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "[AI 보안정책진단 ③] “AI도 목록화해 관리” 정부 2028년 가이드 마련…‘섀도AI’ 식별 난제",
+     "url": "https://n.news.naver.com/article/138/0002253487",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "[AI 보안정책진단 ③] “AI도 목록화해 관리” 정부 2028년 가이드 마련...",
+     "url": "https://www.ddaily.co.kr/page/view/2026122810150862696",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "\"AI 비서에 일 맡겨도 개인정보 안전해야\"…정부 안내서 발간",
+     "url": "https://n.news.naver.com/article/138/0002253486",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "\"AI 비서에 일 맡겨도 개인정보 안전해야\"…정부 안내서 발간",
+     "url": "https://www.ddaily.co.kr/page/view/2026122811314143482",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "AI 사업자가 정보보호 책임… 금전 피해땐 규정없어",
+     "url": "https://www.mk.co.kr/article/12244440",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "AI에 개인정보 맡기는 시대…정부, 대리 업무 처리 기준 마련",
+     "url": "https://n.news.naver.com/mnews/article/009/0005783519",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "AI 비서에 예약·쇼핑 맡기면…개보위 \"보호 책임은 사업자에\"",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682567",
+     "source": "블로터"
+    },
+    {
+     "title": "쏟아지는 AI비서… 개인정보 사고 땐 기업에 책임 묻는다 [뉴스 투데이]",
+     "url": "https://n.news.naver.com/mnews/article/022/0004186378",
+     "source": "세계일보"
+    },
+    {
+     "title": "개보위 \"AI에 예약·쇼핑 맡겨도 개인정보보호는 사업자 책임\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228027100530?input=1195m",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281110_00000008",
+   "placement": "home-ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 11,
+    "applied": false
+   },
+   "vs": 5.88,
+   "publishedAt": "2026-12-28 12:59"
+  },
+  {
+   "rank": 3,
+   "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권은 안 써 자동 발효...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122806441209488",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리",
+    "연합뉴스IT",
+    "한국경제IT",
+    "IT조선",
+    "전자신문"
+   ],
+   "outlets": 5,
+   "naverN": 0,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "\"中 반도체 자립에 도움\" 트럼프, 수출 통제법 서명 거부… 법 시행은 허용",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004235",
+     "source": "IT조선"
+    },
+    {
+     "title": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯",
+     "url": "https://www.yna.co.kr/view/AKR20261228008200071?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228007700071?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228008700071?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯",
+     "url": "https://www.etnews.com/20261228000015",
+     "source": "전자신문"
+    },
+    {
+     "title": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+     "url": "https://www.hankyung.com/article/2026122845207",
+     "source": "한국경제IT"
+    },
+    {
+     "title": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯",
+     "url": "https://www.hankyung.com/article/2026122845357",
+     "source": "한국경제IT"
+    },
+    {
+     "title": "트럼프, 대중국 반도체 수출통제법 서명 거부…입법 절차는 그대로",
+     "url": "https://magazine.hankyung.com/business/article/202612285313b",
+     "source": "한국경제IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 1,
+    "items": 10,
+    "applied": false
+   },
+   "vs": 5.65,
+   "publishedAt": "2026-12-28 06:45"
+  },
+  {
+   "rank": 4,
+   "title": "KT, 스마트폰 한 대로 업무·개인용 통신망 분리",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682585",
+   "source": "블로터",
+   "sources": [
+    "IT조선",
+    "IT데일리",
+    "ZDNet Korea",
+    "조선비즈",
+    "블로터",
+    "비즈워치",
+    "뉴시스",
+    "데일리안",
+    "디지털데일리",
+    "매일경제IT",
+    "파이낸셜뉴스",
+    "연합뉴스IT",
+    "국민일보"
+   ],
+   "outlets": 23,
+   "naverN": 23,
+   "ownN": 13,
+   "members": [
+    {
+     "title": "KT, 5G SA 기반 ‘앱슬라이싱’ 도입…업무·개인용 앱 통신망 분리",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243994",
+     "source": "IT데일리"
+    },
+    {
+     "title": "KT, 스마트폰 한 대로 업무·개인 통신망 분리",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004244",
+     "source": "IT조선"
+    },
+    {
+     "title": "KT, 스마트폰 한 대로 업무·개인용 통신망 나눠 쓴다",
+     "url": "https://zdnet.co.kr/view/?no=20261228094131",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "‘직장용 투폰’ 이제 필요 없다… KT, 5G ‘앱슬라이싱’ 도입",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893870",
+     "source": "국민일보"
+    },
+    {
+     "title": "\"스마트폰 한 대로 통신망 분리\"…KT, 기업용 '앱슬라이싱' 도입",
+     "url": "https://n.news.naver.com/mnews/article/003/0014410074",
+     "source": "뉴시스"
+    },
+    {
+     "title": "KT, 기업용 5G에 '앱슬라이싱' 도입…업무·개인 데이터 통신망 분리",
+     "url": "https://n.news.naver.com/mnews/article/119/0003171109",
+     "source": "데일리안"
+    },
+    {
+     "title": "스마트폰 한 대로 사내망·인터넷 동시 접속…KT, 앱슬라이싱 도입",
+     "url": "https://n.news.naver.com/article/138/0002253509",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "“업무용 앱만 사내망에 연결”…KT, 앱슬라이싱 도입",
+     "url": "https://n.news.naver.com/mnews/article/009/0005783471",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "KT, 기업용 5G에 '앱슬라이싱' 도입…폰 한 대로 업무·개인망 분리",
+     "url": "https://n.news.naver.com/mnews/article/648/0000053845",
+     "source": "비즈워치"
+    },
+    {
+     "title": "KT, 기업용 무선에 '앱슬라이싱' 도입…업무·개인망 분리",
+     "url": "https://n.news.naver.com/mnews/article/001/0016522624",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "KT, 스마트폰 한 대로 업무·개인 통신망 분리… ‘앱슬라이싱’ 도입",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/VW7D2UXNBNCG5PZLJX6SVY6SFU/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "스마트폰 하나로 업무용·개인용 구분해 쓴다...KT, 앱 슬라이싱 기술 도입",
+     "url": "https://n.news.naver.com/mnews/article/014/0005625215",
+     "source": "파이낸셜뉴스"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280900_00000002",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 6,
+    "applied": false
+   },
+   "vs": 5.53,
+   "publishedAt": "2026-12-28 18:17"
+  },
+  {
+   "rank": 5,
+   "title": "“AI·K팝 광고서도 통했다”…CJ ENM, 국내외 시상식 휩쓸어",
+   "url": "https://www.ddaily.co.kr/page/view/2026122810542760036",
+   "source": "디지털데일리",
+   "sources": [
+    "ZDNet Korea",
+    "디지털데일리",
+    "전자신문"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "CJ ENM·메조미디어·DXE, 국내외 광고 시상식 12관왕",
+     "url": "https://zdnet.co.kr/view/?no=20261228093354",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "CJ ENM, 국내외 광고 시상식서 12개 부문 수상",
+     "url": "https://n.news.naver.com/mnews/article/030/0003501211",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280710_00000448",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.53,
+   "publishedAt": "2026-12-28 11:01"
+  },
+  {
+   "rank": 6,
+   "title": "카카오모빌리티, 서울시 자율주행 사업자 재선정…레벨4 무인 운행 준비",
+   "url": "https://zdnet.co.kr/view/?no=20261228095959",
+   "source": "ZDNet Korea",
+   "sources": [
+    "IT데일리",
+    "조선비즈",
+    "ZDNet Korea",
+    "테크M",
+    "AI타임스",
+    "노컷뉴스",
+    "매일경제IT",
+    "디지털데일리",
+    "이데일리",
+    "연합뉴스IT",
+    "파이낸셜뉴스"
+   ],
+   "outlets": 38,
+   "naverN": 38,
+   "ownN": 11,
+   "members": [
+    {
+     "title": "카카오모빌리티, 서울 자율주행 플랫폼 재선정…레벨4 대비한다",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218919",
+     "source": "AI타임스"
+    },
+    {
+     "title": "카카오모빌리티, 서울시 자율주행 플랫폼 재선정…레벨4 준비",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243995",
+     "source": "IT데일리"
+    },
+    {
+     "title": "카카오모빌리티, 서울시 자율주행 운송플랫폼 사업자 재선정",
+     "url": "https://n.news.naver.com/mnews/article/079/0004224416",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "농어촌·심야에 부르면 오는 자율주행차…내년부터 전국 50곳",
+     "url": "https://n.news.naver.com/mnews/article/079/0004224267",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "카카오모빌리티, 서울 자율주행 택시 호출 이어간다…\"무인화 속도\"",
+     "url": "https://n.news.naver.com/article/138/0002253552",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "카카오 모빌리티, 서울 자율주행 택시 호출 이어간다…\"무인화 속도\"",
+     "url": "https://www.ddaily.co.kr/page/view/2026122817105512915",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "3파전 된 로보택시… 카카오 모빌리티, 풀스택 역량으로 승부",
+     "url": "https://www.mk.co.kr/article/12244010",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+     "url": "https://n.news.naver.com/mnews/article/001/0016522706",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "버스 끊긴 심야·농어촌에 자율주행 호출차…2029년 완전 무인화",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431372",
+     "source": "이데일리"
+    },
+    {
+     "title": "미래 모빌리티 기술 선도할 경기 고교생 97명 배출",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431803",
+     "source": "이데일리"
+    },
+    {
+     "title": "카카오모빌리티, 서울시 자율주행 운송플랫폼 사업자 재선정",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/4FOA3FSJPVECFOGIZNHLCRSXAM/",
+     "source": "조선비즈"
+    },
+    {
+     "title": "카카오모빌리티, '서울시 자율주행' 민간사업자 재선정...접근성·기술력 인정",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158712",
+     "source": "테크M"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612231630_00000026",
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 8,
+    "applied": false
+   },
+   "vs": 5.5,
+   "publishedAt": "2026-12-28 10:04"
+  },
+  {
+   "rank": 7,
+   "title": "새해 첫 해돋이 독도서 7시 26분…서울은 21분 늦은 47분",
+   "url": "https://zdnet.co.kr/view/?no=20261228143515",
+   "source": "ZDNet Korea",
+   "sources": [
+    "디지털데일리",
+    "ZDNet Korea",
+    "kbc광주방송",
+    "경향신문",
+    "연합뉴스IT",
+    "한국일보",
+    "헤럴드경제",
+    "서울경제",
+    "뉴시스",
+    "노컷뉴스",
+    "한겨레"
+   ],
+   "outlets": 28,
+   "naverN": 28,
+   "ownN": 11,
+   "members": [
+    {
+     "title": "새해 '첫 해' 오전 7시 26분 독도서 뜬다…광주 7시 41분·서울 7시 47분",
+     "url": "https://n.news.naver.com/mnews/article/660/0000124575",
+     "source": "kbc광주방송"
+    },
+    {
+     "title": "새해 첫 일출 독도서 오전 7시26분…서울에선 7시47분",
+     "url": "https://n.news.naver.com/mnews/article/032/0003491586",
+     "source": "경향신문"
+    },
+    {
+     "title": "새해 첫 일출 오전 7시 26분 독도에서 가장 먼저 본다",
+     "url": "https://n.news.naver.com/mnews/article/079/0004224391",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "2027년 첫 해 서울 오전 7시47분 뜬다…독도 가장 빨라",
+     "url": "https://n.news.naver.com/mnews/article/003/0014409840",
+     "source": "뉴시스"
+    },
+    {
+     "title": "2027년 첫 해, 가장 먼저 볼 수 있는 곳은?",
+     "url": "https://n.news.naver.com/article/138/0002253504",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "정동진 오전 7시 39분·서울 7시 47분…2027년 해돋이 명소 일출 시각은",
+     "url": "https://n.news.naver.com/mnews/article/011/0004697022",
+     "source": "서울경제"
+    },
+    {
+     "title": "새해 '첫 해' 오전 7시 26분 독도서 가장 먼저 본다",
+     "url": "https://n.news.naver.com/mnews/article/001/0016522893",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "2027년 새해 첫 해…독도에서 아침 7시26분에 뜬다",
+     "url": "https://n.news.naver.com/mnews/article/028/0002838782",
+     "source": "한겨레"
+    },
+    {
+     "title": "새해 첫 해 독도서 7시 26분에 뜬다는데… 서울은 언제 볼 수 있을까",
+     "url": "https://n.news.naver.com/mnews/article/469/0000973932",
+     "source": "한국일보"
+    },
+    {
+     "title": "새해 첫 해, 7시 26분 ‘독도’서 뜬다",
+     "url": "https://n.news.naver.com/mnews/article/016/0002742074",
+     "source": "헤럴드경제"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280910_00000092",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-28 14:35"
+  },
+  {
+   "rank": 8,
+   "title": "웹젠 '디겜폭' 내년 상반기 글로벌 테스트...게임 IP 다각화로 글로벌 공략",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158722",
+   "source": "테크M",
+   "sources": [
+    "데일리시큐",
+    "디지털데일리",
+    "조선비즈",
+    "테크M",
+    "국민일보"
+   ],
+   "outlets": 12,
+   "naverN": 12,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "웹젠 ‘디펜스 게임의 폭군이 되었다: LAST STAGE’, 내년 상반기 CBT",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893842",
+     "source": "국민일보"
+    },
+    {
+     "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "웹젠 ‘뮤 모나크’·‘뮤 온라인’, 잇따라 개인정보 유출 발생",
+     "url": "https://n.news.naver.com/article/138/0002253460",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "웹젠 ‘디겜폭: 라스트 스테이지’, 내년 상반기 CBT 예고",
+     "url": "https://n.news.naver.com/article/138/0002253467",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "웹젠, ‘뮤 모나크’·‘뮤 온라인’ 이용자 개인정보 유출",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/OS3XMPGGBJDTVMCFTIJ7P4GO44/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281010_00000172",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 5.42,
+   "publishedAt": "2026-12-28 15:27"
+  },
+  {
+   "rank": 9,
+   "title": "AI가 낮춘 해킹 비용… 30달러로 닷새간 금융기관 서버 25곳 노려",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/28/6ROIHBBUWVCJHHWC2CMIWQAJGY/",
+   "source": "조선비즈",
+   "sources": [
+    "ZDNet Korea",
+    "디지털데일리",
+    "조선비즈",
+    "데일리시큐",
+    "SBS"
+   ],
+   "outlets": 12,
+   "naverN": 12,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "해커도 AI 비서 쓴다…금융기관 25곳 공격에 비용은 4만 원",
+     "url": "https://n.news.naver.com/mnews/article/055/0001413557",
+     "source": "SBS"
+    },
+    {
+     "title": "\"30달러면 금융기관 25곳 표적\"…AI 에이전트 악용한 사이버 공격 확산",
+     "url": "https://zdnet.co.kr/view/?no=20261228100808",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "마이크로소프트 \"공격자, AI 추론 비용 30달러로 금융기관 25곳 표적 삼았다\"",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210555",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "MS, 해커와 AI 에이전트 대화 들여다보니…금융기관 25곳 공격에 단돈 30달러",
+     "url": "https://n.news.naver.com/article/138/0002253447",
+     "source": "디지털데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280940_00000002",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5.3,
+   "publishedAt": "2026-12-28 13:40"
+  },
+  {
+   "rank": 10,
+   "title": "AI 비서 앱 주간 사용자 피클 314만 명…버드 2.6배로 90만 명",
+   "url": "https://zdnet.co.kr/view/?no=20261228214327",
+   "source": "ZDNet Korea",
+   "sources": [
+    "연합뉴스IT",
+    "테크M",
+    "AI타임스",
+    "매일경제IT",
+    "디지털타임스",
+    "ZDNet Korea",
+    "머니투데이",
+    "파이낸셜뉴스",
+    "노컷뉴스",
+    "뉴스1",
+    "뉴시스",
+    "아이뉴스24"
+   ],
+   "outlets": 15,
+   "naverN": 15,
+   "ownN": 12,
+   "members": [
+    {
+     "title": "AI 비서 '피클' 주간 이용자 300만 돌파...네이버 '버드' 약진 주목",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218930",
+     "source": "AI타임스"
+    },
+    {
+     "title": "AI 비서 피클 이용자 300만 돌파…네이버 버드도 급성장",
+     "url": "https://n.news.naver.com/mnews/article/079/0004224640",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "피클' 주간 이용자 300만 돌파…뮤즈·에이닷올·버드 급성장",
+     "url": "https://n.news.naver.com/mnews/article/421/0009367559",
+     "source": "뉴스1"
+    },
+    {
+     "title": "AI 비서 피클 이용자 300만 돌파…버드도 맹추격",
+     "url": "https://n.news.naver.com/mnews/article/003/0014409830",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[기획] 피클·버드 대약진… 'AI 비서' 토종의 반란",
+     "url": "https://www.dt.co.kr/article/12102835?ref=naver",
+     "source": "디지털타임스"
+    },
+    {
+     "title": "AI 비서 ‘피클’ 주간 이용자 300만 돌파… 네이버 ‘버드’ 약진",
+     "url": "https://www.mk.co.kr/article/12244155",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "피클 주간 이용자 300만 돌파…네이버 버드도 급성장",
+     "url": "https://n.news.naver.com/mnews/article/008/0005460732",
+     "source": "머니투데이"
+    },
+    {
+     "title": "피클, 주간 이용자 300만명 돌파⋯메타 뮤즈 172만명으로 추격",
+     "url": "https://n.news.naver.com/mnews/article/031/0001087428",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "AI 비서 '피클' 주간 이용자 300만명 돌파… 네이버 '버드' 약진",
+     "url": "https://www.yna.co.kr/view/AKR20261228074900017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "AI 비서 '피클' 주간 이용자 300만명 돌파…네이버 '버드' 약진",
+     "url": "https://n.news.naver.com/mnews/article/001/0016523123",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "네이버 '버드' 90만·'피클' 300만...AI 에이전트 시장 판 커진다",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158721",
+     "source": "테크M"
+    },
+    {
+     "title": "한국인 사로잡은 AI 비서…피클 300만명 뚫고 네이버도 급성장",
+     "url": "https://n.news.naver.com/mnews/article/014/0005625356",
+     "source": "파이낸셜뉴스"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612261900_00000274",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 6,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-28 21:43"
+  },
+  {
+   "rank": 11,
+   "title": "2030은 해운대, 60대 이상은 남포동…통신 데이터로 본 부산 핫플",
+   "url": "https://zdnet.co.kr/view/?no=20261228095526",
+   "source": "ZDNet Korea",
+   "sources": [
+    "ZDNet Korea",
+    "이데일리"
+   ],
+   "outlets": 15,
+   "naverN": 15,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "\"젊은층은 해운대, 외국인은 남포동\"…부산 방문지 달랐다",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431467",
+     "source": "이데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280910_00000014",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-28 10:07"
+  },
+  {
+   "rank": 12,
+   "title": "서울대 교수 \"클로드 안 쓰겠다\" 공개 선언한 이유",
+   "url": "https://n.news.naver.com/mnews/article/018/0006431895",
+   "source": "이데일리",
+   "sources": [
+    "조선일보",
+    "이데일리"
+   ],
+   "outlets": 6,
+   "naverN": 6,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "백신 설계 묻자 ‘작업 중단’… 서울대 교수가 클로드 끊은 이유",
+     "url": "https://n.news.naver.com/mnews/article/023/0004017930",
+     "source": "조선일보"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612270910_00000037",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 0,
+    "applied": false
+   },
+   "vs": 5.2,
+   "publishedAt": "2026-12-28 20:14"
+  },
+  {
+   "rank": 13,
+   "title": "지난해 국내 우주항공산업 매출 13.4조…전년比 19.9%↑",
+   "url": "https://www.etnews.com/20261228000111",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "조선비즈",
+    "이데일리",
+    "아이뉴스24",
+    "한국일보"
+   ],
+   "outlets": 19,
+   "naverN": 19,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "우주항공산업, 우주로 하늘로 날아오른다 [지금은 우주]",
+     "url": "https://n.news.naver.com/mnews/article/031/0001087408",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "우주항공 매출 13조 돌파…발사체 제작매출 169.9%↑",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431596",
+     "source": "이데일리"
+    },
+    {
+     "title": "지난해 국내 우주항공 기업 매출 13조4319억원… 1년 새 약 20% 늘어",
+     "url": "https://n.news.naver.com/mnews/article/366/0001214326",
+     "source": "조선비즈"
+    },
+    {
+     "title": "한국 우주항공산업 매출, 1년 새 20% 급증… \"민항기·위성 수요\"",
+     "url": "https://n.news.naver.com/mnews/article/469/0000973979",
+     "source": "한국일보"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281210_00000018",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 5.1,
+   "publishedAt": "2026-12-28 12:00"
+  },
+  {
+   "rank": 14,
+   "title": "원자력 안전·진흥 유공자 16명 포상… 김한곤 i-SMR 단장, 웅비장 수상",
+   "url": "https://biz.chosun.com/science-chosun/science/2026/12/28/WFADDWLWUBA4NMQ5YB6UXNO3DU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "조선비즈",
+   "sources": [
+    "조선비즈",
+    "경향신문",
+    "연합뉴스IT",
+    "전자신문",
+    "머니투데이"
+   ],
+   "outlets": 11,
+   "naverN": 11,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "한국형 SMR 개발 이끈 김한곤 단장, 과학기술훈장 웅비장",
+     "url": "https://n.news.naver.com/mnews/article/032/0003491755",
+     "source": "경향신문"
+    },
+    {
+     "title": "배경훈 \"AI 시대 원자력 중요성 커져…글로벌 SMR 핵심 거점 될 것\"",
+     "url": "https://n.news.naver.com/mnews/article/008/0005460852",
+     "source": "머니투데이"
+    },
+    {
+     "title": "한국형 SMR' 개발 주도 김한곤 단장, 과학기술훈장 웅비장",
+     "url": "https://n.news.naver.com/mnews/article/001/0016523346",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "배경훈 부총리 \"한국, 차세대 SMR 공급망 이끌 것\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228136000017?input=1195m",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "원자력 안전 및 진흥의 날'…정부, 글로벌 SMR 공급망 핵심 거점 육성",
+     "url": "https://www.etnews.com/20261228000158",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281410_00000003",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.1,
+   "publishedAt": "2026-12-28 15:36"
+  },
+  {
+   "rank": 15,
+   "title": "디스플레이협회 \"올해 승부처 '물량→기술' 전환… 내년 세계 시장 1296억...",
+   "url": "https://www.ddaily.co.kr/page/view/2026122809464144436",
+   "source": "디지털데일리",
+   "sources": [
+    "디지털데일리",
+    "조선비즈"
+   ],
+   "outlets": 7,
+   "naverN": 7,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "내년 세계 디스플레이 시장 제자리걸음… 반도체 가격 상승에 패널값 인하 압박",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/AXKL56I5VNBG7GIBMQGEIZURSQ/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281040_00000040",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 5.01,
+   "publishedAt": "2026-12-28 11:26"
+  },
+  {
+   "rank": 16,
+   "title": "먼지 속에서도 길 찾는 로봇…KAIST 창업기업, CES 최고혁신상",
+   "url": "https://www.hankyung.com/article/202612286832i",
+   "source": "한국경제IT",
+   "sources": [
+    "한국경제IT",
+    "매일경제IT",
+    "아이뉴스24",
+    "연합뉴스IT"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "신발에 AI 입힌 슈올즈…CES 2027 최고혁신상 2개 수상",
+     "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238728",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "[정구민의 톺아보기] CES 2027, 피지컬 AI와 AI 에이전트 상용화 경쟁",
+     "url": "http://www.inews24.com/view/9992742",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "[정구민의 톺아보기] CES 2027, 주목할 만한 혁신상 9선",
+     "url": "http://www.inews24.com/view/9992746",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "KAIST, 내달 6~9일 'CES 2027'서 단독 전시관 운영",
+     "url": "https://n.news.naver.com/mnews/article/001/0016523291",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280820_00001137",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 4,
+    "applied": false
+   },
+   "vs": 5,
+   "publishedAt": "2026-12-28 19:10"
+  },
+  {
+   "rank": 17,
+   "title": "내년 기업 R&D 투자 5년 만 반등…규모별 온도차",
+   "url": "https://www.etnews.com/20261228000214",
+   "source": "전자신문",
+   "sources": [
+    "전자신문",
+    "한국일보",
+    "매일경제IT"
+   ],
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "5년 만에 기업 R&D 투자 늘리지만...채용은 여전히 감소 전망",
+     "url": "https://n.news.naver.com/mnews/article/009/0005783682",
+     "source": "매일경제IT"
+    },
+    {
+     "title": "기업 R&D 투자 심리 5년 만에 회복… 연구인력 채용은 '먹구름'",
+     "url": "https://n.news.naver.com/mnews/article/469/0000974011",
+     "source": "한국일보"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281210_00000005",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 4.9,
+   "publishedAt": "2026-12-28 12:00"
+  },
+  {
+   "rank": 18,
+   "title": "\"한국인 21만명 건강정보 개방\" 만성질환 맞춤형 연구, 속도 낼까",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460769",
+   "source": "머니투데이",
+   "sources": [
+    "머니투데이",
+    "서울경제",
+    "SBS",
+    "뉴스1"
+   ],
+   "outlets": 10,
+   "naverN": 10,
+   "ownN": 4,
+   "members": [
+    {
+     "title": "국민 21만 명 임상·건강정보 연계자료 첫 개방…연구활성화 기대",
+     "url": "https://n.news.naver.com/mnews/article/055/0001413584",
+     "source": "SBS"
+    },
+    {
+     "title": "21만명 생활습관·진료기록 연결…만성질환 연구자료 첫 개방",
+     "url": "https://n.news.naver.com/mnews/article/421/0009367251",
+     "source": "뉴스1"
+    },
+    {
+     "title": "한국인 21만 명 생활습관·진료정보 첫 결합…만성질환 연구 속도 낸다",
+     "url": "https://n.news.naver.com/mnews/article/011/0004697062",
+     "source": "서울경제"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280950_00000052",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 0,
+    "applied": false
+   },
+   "vs": 4.85,
+   "publishedAt": "2026-12-28 11:22"
+  },
+  {
+   "rank": 19,
+   "title": "韓 스마트폰 10대 중 9대는 AI폰⋯글로벌 평균 두 배 웃돌아",
+   "url": "http://www.inews24.com/view/9992680",
+   "source": "아이뉴스24",
+   "sources": [
+    "아이뉴스24",
+    "연합뉴스IT",
+    "이데일리"
+   ],
+   "outlets": 7,
+   "naverN": 7,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "3분기 한국서 AI폰 판매 비중 90% 돌파…글로벌 평균 2배 넘어",
+     "url": "https://n.news.naver.com/mnews/article/001/0016523979",
+     "source": "연합뉴스IT"
+    },
+    {
+     "title": "한국 AI폰 비중 90%…삼성·애플, AI 탑재 넘어 서비스 경쟁",
+     "url": "https://n.news.naver.com/mnews/article/018/0006431824",
+     "source": "이데일리"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280710_00000330",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 1,
+    "applied": false
+   },
+   "vs": 4.85,
+   "publishedAt": "2026-12-28 17:28"
+  },
+  {
+   "rank": 20,
+   "title": "본에이아이, 7개사와 자율 무인체계 공급망 국산화 시동",
+   "url": "https://www.etnews.com/20261228000424",
+   "source": "전자신문",
+   "sources": [
+    "벤처스퀘어",
+    "전자신문",
+    "ZDNet Korea"
+   ],
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "[ZD SW 투데이] 본에이아이, 자율 무인체계 부품 국산화 추진",
+     "url": "https://zdnet.co.kr/view/?no=20261228173903",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "드론 핵심 부품 국산화 나선 본에이아이, 국내 7개사와 인도태평양 공급망 구축 추진",
+     "url": "https://www.venturesquare.net/1140328/",
+     "source": "벤처스퀘어"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280940_00000039",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4.75,
+   "publishedAt": "2026-12-28 17:42"
+  },
+  {
+   "rank": 21,
+   "title": "우주청, 오늘부터 ‘우주 고에너지’ 증가 시 경보 제공",
+   "url": "https://n.news.naver.com/mnews/article/056/0012321404",
+   "source": "KBS",
+   "sources": [
+    "연합뉴스IT",
+    "KBS"
+   ],
+   "outlets": 8,
+   "naverN": 8,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "오늘부터 '우주 고에너지' 증가 시 경보 제공",
+     "url": "https://n.news.naver.com/mnews/article/001/0016523191",
+     "source": "연합뉴스IT"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612281210_00000009",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 0,
+    "applied": false
+   },
+   "vs": 4.66,
+   "publishedAt": "2026-12-28 16:47"
+  },
+  {
+   "rank": 22,
+   "title": "박민우 대표 “2027년은 자율주행 가속의 해”… 개발 속도 높인다",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004293",
+   "source": "IT조선",
+   "sources": [
+    "전자신문",
+    "디지털데일리",
+    "AI타임스",
+    "IT조선",
+    "벤처스퀘어"
+   ],
+   "outlets": 5,
+   "naverN": 0,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "박민우 포티투닷 대표, \"테슬라에 뒤처졌다\" 비판 속 '자율주행 속도전' 강조",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218915",
+     "source": "AI타임스"
+    },
+    {
+     "title": "박민우 포티투닷 대표 \"2027년 자율주행 가속의 해…개발 속도·완성도 집중\"",
+     "url": "https://n.news.naver.com/article/138/0002253461",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "박민우 포티투닷 대표 “2027년은 자율주행 입증의 해”…엔비디아·자체 AI 투트랙 가속",
+     "url": "https://www.venturesquare.net/1140465/",
+     "source": "벤처스퀘어"
+    },
+    {
+     "title": "박민우 포티투닷 대표 “2027년 자율주행 경쟁력 반드시 입증”",
+     "url": "https://www.etnews.com/20261228000204",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 4.39,
+   "publishedAt": "2026-12-28 16:55"
+  },
+  {
+   "rank": 23,
+   "title": "조준희 KOSA 회장, 한국공학한림원 정회원 선정",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004276",
+   "source": "IT조선",
+   "sources": [
+    "벤처스퀘어",
+    "IT데일리",
+    "디지털데일리",
+    "전자신문",
+    "IT조선"
+   ],
+   "outlets": 5,
+   "naverN": 4,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "조준희 KOSA 회장, 2027년도 한국공학한림원 정회원 선정",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=244006",
+     "source": "IT데일리"
+    },
+    {
+     "title": "조준희 KOSA 회장, 2027년 한국공학한림원 정회원 선정",
+     "url": "https://n.news.naver.com/article/138/0002253445",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "조준희 KOSA 회장, 한국공학한림원 정회원 선정…AI 산업 육성과 민관 협력 주도",
+     "url": "https://www.venturesquare.net/1140339/",
+     "source": "벤처스퀘어"
+    },
+    {
+     "title": "조준희 KOSA 회장, 2027 한국공학한림원 정회원 선정…민관 AI 협력 견인",
+     "url": "https://www.etnews.com/20261228000333",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280930_00000066",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 4.33,
+   "publishedAt": "2026-12-28 17:42"
+  },
+  {
+   "rank": 24,
+   "title": "나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용 휴머노이드 상용화 추진",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=50315",
+   "source": "로봇신문",
+   "sources": [
+    "조선비즈",
+    "ZDNet Korea",
+    "로봇신문"
+   ],
+   "outlets": 4,
+   "naverN": 4,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "제논, 키페어와 양자내성암호 AI 플랫폼 공동 개발",
+     "url": "https://zdnet.co.kr/view/?no=20261228141631",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "제논, 키페어와 양자내성암호 기반 AI 플랫폼 공동 개발",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/S6PJDFW56RBU7BPI3FHN5OZSZQ/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": "c_202612280920_00000242",
+   "placement": "section",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4.2,
+   "publishedAt": "2026-12-29 01:55"
+  },
+  {
+   "rank": 25,
+   "title": "동원F&B 고객 번호 5168개 유출...콜센터 위탁업체 서버 해킹",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67472",
+   "source": "디일렉",
+   "sources": [
+    "디일렉",
+    "전자신문",
+    "디지털데일리",
+    "ZDNet Korea",
+    "데일리시큐",
+    "IT조선"
+   ],
+   "outlets": 6,
+   "naverN": 0,
+   "ownN": 6,
+   "members": [
+    {
+     "title": "동원F&B, 고객 전화번호 5168건 유출…콜센터 대행업체 서버 해킹",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004306",
+     "source": "IT조선"
+    },
+    {
+     "title": "동원F&B 고객 전화번호 5168개 유출…콜센터 대행사 해킹",
+     "url": "https://zdnet.co.kr/view/?no=20261228165902",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+     "source": "데일리시큐"
+    },
+    {
+     "title": "동원F&B 콜센터 위탁업체 해킹…고객 전화번호 5168개 유출",
+     "url": "https://n.news.naver.com/article/138/0002253553",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "동원F&B, 콜센터 위탁업체 해킹…고객 전화번호 5168개 유출",
+     "url": "https://www.etnews.com/20261228000417",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 6,
+    "applied": false
+   },
+   "vs": 4.15,
+   "publishedAt": "2026-12-28 17:23"
+  },
+  {
+   "rank": 26,
+   "title": "SGA솔루션즈, 제로트러스트 기술 국산화·국가 사이버안보 강화 공로로 대통령표창",
+   "url": "https://www.venturesquare.net/1140503/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "IT데일리",
+    "데일리시큐",
+    "벤처스퀘어"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=244001",
+     "source": "IT데일리"
+    },
+    {
+     "title": "SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창 수상",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210541",
+     "source": "데일리시큐"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4,
+   "publishedAt": "2026-12-28 17:19"
+  },
+  {
+   "rank": 27,
+   "title": "외국인 환자 진료비, 스테이블코인으로…헥토이노베이션, 병의원 9곳과 인프라 검증",
+   "url": "https://www.venturesquare.net/1140474/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "테크M",
+    "디지털데일리",
+    "벤처스퀘어"
+   ],
+   "outlets": 3,
+   "naverN": 0,
+   "ownN": 3,
+   "members": [
+    {
+     "title": "헥토이노베이션, 병의원 스테이블코인 결제 추진…의료기관 9곳과 협력",
+     "url": "https://n.news.naver.com/article/138/0002253477",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "헥토이노베이션, 병의원 스테이블코인 인프라 구축 추진",
+     "url": "https://www.techm.kr/news/articleView.html?idxno=158710",
+     "source": "테크M"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-ranking",
+   "unconf": {
+    "sources": 0,
+    "items": 3,
+    "applied": false
+   },
+   "vs": 4,
+   "publishedAt": "2026-12-28 17:09"
+  },
+  {
+   "rank": 28,
+   "title": "20대 10명 중 4명은 ‘지쿠’ 가입…대학가 심야 이용량 최대 29배 증가",
+   "url": "https://www.venturesquare.net/1140519/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "조선비즈",
+    "벤처스퀘어"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "20대 10명 중 4명 지쿠 가입…대학 학생총회 심야 이용량 29배↑",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/HFCZ35BSZJHNFL67HZVAYQDRCI/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 3.8,
+   "publishedAt": "2026-12-28 17:26"
+  },
+  {
+   "rank": 29,
+   "title": "누적 228만 명 참여한 캐시워크 ‘캐시로또’ 개편…5,000만원 특별등 신설",
+   "url": "https://www.venturesquare.net/1140260/",
+   "source": "벤처스퀘어",
+   "sources": [
+    "벤처스퀘어",
+    "전자신문"
+   ],
+   "outlets": 2,
+   "naverN": 0,
+   "ownN": 2,
+   "members": [
+    {
+     "title": "넛지헬스케어, 캐시워크 '캐시로또' 개편…5000만원 특별등 신설",
+     "url": "https://www.etnews.com/20261228000209",
+     "source": "전자신문"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": "home-featured",
+   "unconf": {
+    "sources": 0,
+    "items": 2,
+    "applied": false
+   },
+   "vs": 3.8,
+   "publishedAt": "2026-12-28 08:14"
+  },
+  {
+   "rank": 30,
+   "title": "한미반도체, 임직원 대상 암보험 지원",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67464",
+   "source": "디일렉",
+   "sources": [
+    "디지털데일리",
+    "디일렉",
+    "블로터",
+    "ZDNet Korea",
+    "조선비즈"
+   ],
+   "outlets": 5,
+   "naverN": 0,
+   "ownN": 5,
+   "members": [
+    {
+     "title": "한미반도체, 임직원 삼성생명 암보험 전액 지원",
+     "url": "https://zdnet.co.kr/view/?no=20261228152856",
+     "source": "ZDNet Korea"
+    },
+    {
+     "title": "한미반도체, 임직원에 최대 1억5000만원 규모 삼성생명 암보험 전액 지원",
+     "url": "https://n.news.naver.com/article/138/0002253507",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "한미반도체, 임직원 암보험까지 책임진다…최대 1.5억 보장",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=682528",
+     "source": "블로터"
+    },
+    {
+     "title": "한미반도체, 임직원 암보험료 전액 지원… 최대 1억5000만원 보장",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/28/UOXHN4CNL5BO7NXRO773CGMOFE/",
+     "source": "조선비즈"
+    }
+   ],
+   "scoop": null,
+   "naverCluster": null,
+   "placement": null,
+   "unconf": {
+    "sources": 0,
+    "items": 5,
+    "applied": false
+   },
+   "vs": 3.35,
+   "publishedAt": "2026-12-28 17:09"
+  }
+ ]
+}
